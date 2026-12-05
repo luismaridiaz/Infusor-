@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a0a0f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AreaIV">
+<meta name="application-name" content="AreaIV">
+<meta name="description" content="Calculadora de infusores parenterales para cuidados paliativos. Area-IV – Asturias.">
+<meta name="msapplication-TileColor" content="#1a0a0f">
+<meta name="msapplication-TileImage" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAACdUlEQVR42u3csU3DQBSAYftEidgAJIZgBBoGYggGomGEDIEUNkDpoUiHErD9zs4d7/tLhCPh+/Rsk0vGYYWu7x6+BjXXYb8ba7/mCAxQFwMEDkgjOIpAGsFRBFKBR5G1LvAosuYFHkXWvsCjiIECjyKICjyKICrwKIKoOC2KVEwfRaaQCaQ6E8j00ZIpZAIpPoFMHy2dQiaQ6j2FSQBp00b3PzKBBJAAEkASQAJIAAkgCSABJIAEkASQABJAAkgCSAAJIAGkrF05BcfuX19mH/P+9GwCobMMT+Q4gOCBCKB6i58ZUYFngAggASSABJAEkAASQAJIAkgACSABJAGkutmReKKbt9uTP/98/HByAJqH5tzvwHSs2y8ar7n/ZgqeLSZSj3usCzy3Fzl27b8LoMbxQNQhoNbwQNQRoFbxZEfk/0ACSABt1hqXry1eGyABJAEkgASQAOqzNd9Fz/gOvQkkgARQ95exrBvMugFUe7NVzQVfA08vm8u6mkAtIsqMp8tLWEuIsuPp9h6oBUTwHOt2U3203zZsLf1YT8YvHvexHk9UHuMFkAASQBJAAkgACSAJIAEkgASQBJAAEkAtVHvvTsa9QOknUK1Fz4rHJazC4mfGA1AQQXY8w5B4T7RMIAEkgASQBJAAEkACSAJIAAkgASQBJIAEkACSABJAAkj/A9BhvxudBi3psN+NJpBcwgSQegbkPkhL7n9MINW7hJlCmjt9TCDVvYk2hTRn+phAqv8Ybwpp6vQ5O4Eg0lQTZe4BgmfyPRBE+stAib6A8uKZ/BQGETwhQBDBc65FKHwxJzghQCCBUwUQSHnhVAUEVB4wP/sGoFTqDJq0is4AAAAASUVORK5CYII=">
+<title>Area-IV Paliativos</title>
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Apple touch icons -->
+<link rel="apple-touch-icon" sizes="152x152" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJgAAACYCAYAAAAYwiAhAAACfUlEQVR42u3dwU3DQBRF0cyIJaIDkCiCEthQEEVQEBtKSBFIoQOUPayBhFi2n+2xz10iJQhz9H8ijZOyC3V99/C1UzMdD/uSeN4ClZLYClRKYitgKQmtwqXk/7yApeQ0q3ApOc0qXEoiq3ApiazCpSSyCpeSyCpcSiKrLo2SVdNLySlW4VISmRWpaVak6aXEFDPBNO2LfGl0YNajUmvSBJMVqXYr1qNMMAEmASbABJgEmAATYBJgAkyASYAJMAkwASbAJMAEmACTABNg2lhXLsHf7l9fej/2/enZBTTBMrjGeDxgcEEG2PwoIAMsjgEywASYAJMAE2ACTAJMgAkwCTABJsAkwASYBJgmzJn8Dt283Z78+efjh4tzoea/SiZ1qO8cqnMlsbV8I0mFaziuvo+Z++8ErBFckK0M2BJxQbYSYEvGBdnKXoMtGUQSGWASYAKs0fVoTQImwASYBJgAE2BrLXkKwnEewASYALMmrUfApgMBV8PAkseHx4CRxtXa8ekmJ9hSkcG1ohW5NGRwnc5dRR2a+7a1lu8qah7Y0pFu/buLvIsUYAJMAkyACTAJMAEmwCTABJgAkwATYBJgAkyArabUocCtHzYELIgBLsBiKOACLIYDrp+56UMmmACTABNgAkwCTIAJMAkwASbAJMAEmASYABNgEmACTIBJgGmJwI6HfXEZlOh42BcTTFakGgdmTSqxHk0wWZFaCTBrUmOvRxNM065IU0xjTq+TEwwyjYXLitQ87yJNMY0xvf6dYJBpKK6LKxIyDcHV6TUYZBpio471RIKrNzDI1NdCLzQ+mRqsrtWpfpG2h6v3BDPNwJoMGGxQTQYMNqh+9w2m8+8Df04ZfwAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAGXklEQVR42u3da2jVZRzA8d85WhtuczYvYXSzC05auF5oV4Msu1hRFBlUREFG0AWEiEqiIKiM7hehQqiIil6IQVlhSlRSNiqlAntRxrIkrbW5c4a+Wb3qtGNq0+2cnf95Pp9X2znbCZ5+3//zHPN/ysUYaD56zl8Beyh0d+Wq/c/MGXhSDiJn6Ek5hpyhJ+UY8oafrBnNWcsZfFLeDfKGn5R3g5zBJ+XdIG/4SXk3yBt+Uo4gb/hJOYK84SflCPKGn5QjyBt+Uo4gb4lIWd7Vn5R3gbzhJ+UIHIFwBHL1J9VdIG/4STkCRyAcgSD5ABx/SPEYZAfADgBJB+D4Q6rHIDsAdgAQACQo5/yPHQAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAACAAEAGNnvCWovBmrHz3o392y8C4LWEE+G7RGB18IjkCGv4KvhwAyM/wiEEDywy8CAYAAUr762wUEAAIAAYAAQAAgABAACAAEAAIAAYAAQAAgABAACAAEgAAgXT4Yq8omrjlqv8/vXPCzRRJAeoO/588JoTqS/WS4at1YPtzBr4UdIcVPn0sugGp+osJIh3+sjkUphZA3/LU9/KP9WrW2TgIw/CIQgOEXgQAyrxoDWu0IBODqn7R6Xz87QAavzHYBAYAAUrz62wUEAAIAAYAAQAAgABAACKC6xuLuLXeMCQAEkOIu4OovABDAcFTz/tZqXJndHyyAZI9Cjj4CyMRVrBKDOhbDn8KnQySzA2Q5AsMvgGQjMPyV5ZPhquRAb2Ax+AKoy6hG68NxUxzWSvDhuFXmT3K8BwABgABAACAAEAAIAAQAAgABgABAACAAEAAIAAQAAgABgABAAGOnWjequyFeACCAFHcBV38BJBuB4RdAshEY/srwyXBVMJKPYTT4AgBHIBAACAAEAAIAAYAAQAAgABAACAAEAAKAffH/CR4Fy195N9omT93rc4ODg1Es9scvP2+JTV9+FmvfXxU7+/7c7+s1Nk6IeedcGB2dc2PGCe3RMnFSHHpoQwwU+2PbL92x+buN8dknH8aWHzZb/BHy16ErHMCe+vv74pllS+ObjV/s9fn5F1wW1954RzQ1t/zvaz3/xAPxybrV/gU4AmVHS0tr3HnfYzH18On/ee7GW+6Mm29fOqzhj4hobGi0oI5AtefVl56M1W+/ERERk9qmxIWXLorLr7qh9HxDQ2NcfNk18fKLj5ceO/+Sq+KCSxaVvU7PHzti5Zsr4uuu9dHX2xNNzS3RflJnnHfRFXFy51wLLYDa19vze7z5yvKYOWt2zOo4pfR4+5CvJzQ1x9XX3VL2e79t2xr337U4ev/8o/RYX29PbFi/LjasXxennnlujBs3zgILIBu2dv9YFkDLxNbS16edde5/jj0vPfdw2fDvacP6tRbVe4DsOOqY48vfDO/sK33dMXtO2XO/b98W327qsmh2gOz75z1A+0mdZY9v/m5j6eup044oe27LD99bOAFk1/WLl8T1i5fs8/ndu3fF6lWvl75vam4ue35goGgRBVCfioX+eHrZvbH9t1+HPFYo+5kJE5oslADqw+DgYAwUC/Hr1p9i01efx4fvrYy+3p7yM/+ObXFie0fp+xnHz7RwAsiuof8dYDi+3dgVp89bUPp+yrTp0TF7jjfCVZAvdHflLMPY+vzTtVEs9Jc9tvi2e2LSYZP3+Tunnjk/zjj7fIs3AoXurpw/Bq2F9wXF/njrtRfKHjt8+pHx0FOvxnkXXRFtU6bFuPHjo3VSW8w945xY+uCzseSeR6KpqdniOQLVhw/eeSuOPHpGLFh4ZemxtslT46Zb77Y4lTwCWYLasWL5sljx/CNRLPYP6+d37d5l0UZjByh0d/lr0TVizXsr49OP3o958xfGyZ1z49jjZkZLa2scckhDDAwU/r0f4OM17gcY4fk/IqL0BlgApBiAIxDeAwwtAlK5+tsBsANYAgTgGESCx5+97gAiIJXhdwTCEWi4pUC9Xf33uwOIgHoffkcgHIEOthzI+tV/WDuACKjX4R/2EUgE1OPwH9B7ABFQb8N/wG+CRUA9Df8BByAC6mn4I4bcEHMw3ERDVgf/oHcAuwH1Mvwj3gHsBmR18EdlB7AbkOXhH9UdwI5AVoa+KgGIgSycKsbk2CIIauUY/Te8dxsavAbOPQAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" sizes="512x512" href="data:image/png;base64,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">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="96x96"  href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAABt0lEQVR42u3dzU3DQBCG4V0rR0QHIFEEJXChIIqgIC6UkCKQQgcodzjlRH7X9o4ned5jFEv2987sOpO/Whq4e3z+LfjHdrOulx5TBR8rogo+VkQVfKyIQfjzcyzLQfixEgbhx0oYhB8rYRBJLIPqj+0CHbCEDlD9cV2gA4Kpqn8hmzAIIAAEEAACCAABBIAAAkAAASDgqlllO+Gnj/eTz/l6fUtzPWneDzgn+IwiLEEEzFP9Y44jQAeAAAJAAAEggADMySrjSd9/Pux9/OflO921hM6CWl6pHgp/rISouVGIgDmCzyrCHnBrm3CP6m89pvX8rroDWoMceywBliAQQAAIICCWMeOFDKOJFB3QEmSWuVB3AUv/rE7v80szDd1V9FzDuCjSTUOPSRgT/k1NQ3uJyrDkuQ0lgAAQQAAIIAAEEAACpns160t6OEm6n630PWFYgggAAQSAAAJAAAEggAAQQAAISCmg5W+4MQ3bzbrqgCUsQbogpvrtAUvahHVB/+rXAUu7DdUFfat/bweQ0C/8g0sQCX3CP7oHkDB/+KWUclbIPjs0ffAXCSBi+uCbBBAxXfA7/gDEJJsG5uoo6wAAAABJRU5ErkJggg==">
+<!-- Apple splash screens (portrait) -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root {
+  /* Paleta: Carmesí oscuro + Oro + Crema */
+  --bg:#1a0a0f;--bg2:#200d13;--surface:#2a1018;--surface2:#35151f;
+  --card:#2e1219;--card2:#391620;--border:rgba(220,80,100,0.18);--border2:rgba(220,80,100,0.32);
+  --blue:#e8956d;--blue-dim:rgba(232,149,109,0.13);
+  --teal:#f0c060;--teal-dim:rgba(240,192,96,0.13);
+  --amber:#f0c060;--amber-dim:rgba(240,192,96,0.15);
+  --red:#f87171;--red-dim:rgba(248,113,113,0.13);
+  --green:#6ee7b7;--green-dim:rgba(110,231,183,0.13);
+  --purple:#c084fc;--cyan:#67e8f9;--pink:#fb7185;--orange:#fb923c;
+  --text:#fdf0e8;--text2:#c9967a;--text3:#7a4a38;
+  --acc:#dc6464;--acc2:#f0c060;
+  --font:'Georgia',serif;--mono:'Courier New',monospace;
+  --r:14px;--r2:10px;--r3:7px;
+}
+/* ── MODO CLARO ─────────────────────────────────────── */
+body.light-mode {
+  --bg:#f7f3ef;--bg2:#ede8e2;--surface:#ffffff;--surface2:#f0ebe4;
+  --card:#ffffff;--card2:#f7f2ec;--border:rgba(160,90,70,0.18);--border2:rgba(160,90,70,0.32);
+  --blue:#b84c3a;--blue-dim:rgba(184,76,58,0.10);
+  --teal:#c07828;--teal-dim:rgba(192,120,40,0.12);
+  --amber:#c07828;--amber-dim:rgba(192,120,40,0.12);
+  --red:#dc2626;--red-dim:rgba(220,38,38,0.10);
+  --green:#16a34a;--green-dim:rgba(22,163,74,0.10);
+  --text:#1c1008;--text2:#5c3820;--text3:#9a6a50;
+  --acc:#b84c3a;--acc2:#c07828;
+}
+body.light-mode::before{background:radial-gradient(ellipse at 10% 5%,rgba(184,76,58,0.06) 0%,transparent 45%),radial-gradient(ellipse at 90% 95%,rgba(192,120,40,0.05) 0%,transparent 45%);}
+body.light-mode .app-header{background:rgba(247,243,239,0.97);border-bottom-color:rgba(160,90,70,0.2);box-shadow:0 1px 8px rgba(0,0,0,0.08);}
+body.light-mode .app-nav{background:#ffffff;border-bottom-color:rgba(160,90,70,0.18);box-shadow:0 1px 4px rgba(0,0,0,0.06);}
+body.light-mode .card{background:#ffffff;border-color:rgba(160,90,70,0.15);box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+body.light-mode .drug-item{background:#f7f2ec;border-color:rgba(160,90,70,0.18);}
+body.light-mode .infusor-tile{background:#f0ebe4;border-color:rgba(160,90,70,0.2);}
+body.light-mode .infusor-tile.sel{background:rgba(192,120,40,0.12);border-color:var(--acc2);}
+body.light-mode input[type="number"],body.light-mode input[type="text"],body.light-mode select{background:#f7f2ec;border-color:rgba(160,90,70,0.25);}
+body.light-mode .result-box{background:linear-gradient(160deg,#fffdf8,#fff8f0);box-shadow:0 4px 20px rgba(0,0,0,0.08);border-color:rgba(192,120,40,0.35);}
+body.light-mode .result-header{background:rgba(192,120,40,0.08);border-bottom-color:rgba(192,120,40,0.2);}
+body.light-mode .rdr-row{background:#f7f2ec;border-color:rgba(160,90,70,0.12);}
+body.light-mode .rdr-name{color:#1c1008;}
+body.light-mode .result-sep{border-top-color:rgba(160,90,70,0.12);}
+body.light-mode .prep-steps{background:#f7f2ec;border-color:rgba(160,90,70,0.15);color:var(--text2);}
+body.light-mode .ramsay-item{background:#f0ebe4;border-color:rgba(160,90,70,0.15);}
+body.light-mode .conv-box{background:#f7f2ec;border-color:rgba(160,90,70,0.2);}
+body.light-mode .range-pill{background:#ede8e2;border-color:rgba(160,90,70,0.2);}
+body.light-mode .co{background:rgba(22,163,74,0.12);color:#15803d;}
+body.light-mode .cw{background:rgba(192,120,40,0.12);color:#92400e;}
+body.light-mode .ce{background:rgba(220,38,38,0.10);color:#b91c1c;}
+body.light-mode .cn{background:rgba(0,0,0,0.04);color:#9a6a50;}
+body.light-mode .disc-box{background:rgba(220,38,38,0.07);border-color:rgba(220,38,38,0.25);color:#991b1b;}
+body.light-mode .infusor-detail{background:#f0ebe4;border-color:rgba(160,90,70,0.2);}
+
+/* ── BOTÓN TOGGLE ────────────────────────────────────── */
+.theme-toggle{
+  position:fixed;bottom:20px;right:16px;z-index:500;
+  display:flex;align-items:center;gap:7px;
+  background:var(--card);border:1.5px solid var(--border);
+  border-radius:30px;padding:8px 14px;
+  font-family:var(--font);font-size:12px;font-weight:700;
+  color:var(--text2);cursor:pointer;
+  box-shadow:0 4px 16px rgba(0,0,0,0.25);
+  transition:all .25s;
+  -webkit-tap-highlight-color:transparent;
+}
+.theme-toggle:active{transform:scale(0.96);}
+.theme-toggle .tt-icon{font-size:15px;line-height:1;}
+body.light-mode .theme-toggle{background:#ffffff;border-color:rgba(160,90,70,0.25);color:var(--text2);box-shadow:0 4px 16px rgba(0,0,0,0.12);}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{height:100%;-webkit-text-size-adjust:100%;}
+body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;}
+input,select,button{font-family:inherit;}
+button{cursor:pointer;border:none;background:none;}
+
+/* HEADER */
+.app-header{position:sticky;top:0;z-index:200;background:rgba(26,10,15,0.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,80,100,0.25);padding:0 16px;display:flex;align-items:center;height:56px;gap:10px;}
+.header-logo{display:flex;align-items:center;gap:9px;flex:1;min-width:0;}
+.logo-mark{width:36px;height:36px;border-radius:10px;flex-shrink:0;background:linear-gradient(135deg,#c0392b,#e8956d);display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 2px 12px rgba(192,57,43,0.5);}
+.logo-name{font-size:16px;font-weight:700;color:var(--text);letter-spacing:0.5px;font-family:'Georgia',serif;}
+.logo-ver{font-size:10px;color:var(--acc2);font-weight:700;letter-spacing:1px;margin-left:5px;vertical-align:middle;}
+.sespa-pill{font-size:9px;font-weight:700;letter-spacing:1.2px;color:var(--acc2);border:1px solid rgba(240,192,96,0.45);padding:3px 9px;border-radius:20px;text-transform:uppercase;flex-shrink:0;}
+
+/* NAV */
+.app-nav{position:sticky;top:56px;z-index:190;background:var(--surface);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none;display:flex;}
+.app-nav::-webkit-scrollbar{display:none;}
+.nav-btn{flex:1;min-width:60px;display:flex;flex-direction:column;align-items:center;padding:9px 4px 7px;color:var(--text3);font-size:9px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;gap:3px;border-bottom:2px solid transparent;transition:color .18s,border-color .18s,background .18s;white-space:nowrap;}
+.nav-btn .ni{font-size:17px;line-height:1;}
+.nav-btn.active{color:var(--acc2);border-bottom-color:var(--acc2);}
+.nav-btn:active{background:var(--teal-dim);}
+
+/* PANES */
+main{flex:1;}
+.pane{display:none;}
+.pane.active{display:block;}
+.wrap{max-width:680px;margin:0 auto;padding:14px 14px 90px;display:flex;flex-direction:column;gap:12px;}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:15px;position:relative;z-index:1;}
+.card-head{display:flex;align-items:center;gap:7px;margin-bottom:12px;}
+.card-head-bar{width:3px;height:14px;border-radius:2px;background:linear-gradient(to bottom,var(--acc),var(--acc2));flex-shrink:0;}
+.card-head-label{font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--acc2);}
+
+/* FORMS */
+.field{display:flex;flex-direction:column;gap:5px;}
+.field>label{font-size:10px;font-weight:700;letter-spacing:0.9px;text-transform:uppercase;color:var(--text3);}
+input[type="number"],input[type="text"],select{background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--r2);color:var(--text);font-family:var(--font);font-size:16px;padding:10px 12px;outline:none;-webkit-appearance:none;transition:border-color .15s,box-shadow .15s;width:100%;}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%237a4a38'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 11px center;padding-right:32px;}
+input:focus,select:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(220,100,100,0.18);}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--r2);font-size:13px;font-weight:700;padding:10px 16px;transition:all .15s;width:100%;letter-spacing:0.2px;}
+.btn-primary{background:linear-gradient(135deg,#c0392b,#922b21);color:#fff;box-shadow:0 3px 14px rgba(192,57,43,0.4);}
+.btn-primary:active{transform:scale(0.98);box-shadow:none;}
+.btn-calc{background:linear-gradient(135deg,#c0392b,#e8956d);color:#fff;font-size:15px;padding:13px;font-weight:800;letter-spacing:0.5px;box-shadow:0 4px 18px rgba(192,57,43,0.45);}
+.btn-outline{background:transparent;color:var(--acc2);border:1.5px solid var(--acc2);}
+.btn-ghost{background:var(--teal-dim);color:var(--acc2);}
+.btn-add{background:rgba(240,192,96,0.1);color:var(--acc2);border:1.5px dashed rgba(240,192,96,0.4);}
+.btn-sm{padding:6px 11px;font-size:11px;width:auto;}
+
+/* INFUSOR TILES */
+.infusor-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;}
+@media(min-width:400px){.infusor-grid{grid-template-columns:repeat(4,1fr);}}
+.infusor-tile{border:2px solid var(--border);border-radius:var(--r2);padding:10px 8px 9px;text-align:center;background:var(--surface2);cursor:pointer;transition:border-color .15s,background .15s;}
+.infusor-tile.sel{border-color:var(--acc2);background:rgba(240,192,96,0.1);}
+.it-icon{font-size:20px;margin-bottom:4px;}
+.it-name{font-size:11px;font-weight:700;color:var(--text);}
+.it-sub{font-size:9px;color:var(--text3);margin-top:2px;}
+.infusor-detail{background:var(--surface2);border-radius:var(--r2);padding:9px 12px;font-size:12px;color:var(--text2);border:1px solid var(--border);margin-top:10px;display:none;}
+.infusor-detail.show{display:block;}
+
+/* DRUG ITEMS */
+.drug-item{background:var(--card2);border:1px solid var(--border);border-radius:var(--r2);padding:11px 12px;animation:fadeDown .2s ease;margin-bottom:8px;}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-5px);}to{opacity:1;transform:translateY(0);}}
+.di-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:9px;}
+.di-name{font-size:14px;font-weight:700;color:var(--acc2);}
+.di-sub{font-size:10px;color:var(--text3);margin-top:2px;}
+.di-remove{width:22px;height:22px;border-radius:50%;background:rgba(239,68,68,0.12);color:var(--red);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;transition:background .15s;}
+.di-remove:active{background:rgba(239,68,68,0.3);}
+.range-pill{display:inline-flex;align-items:center;background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:2px 8px;font-size:11px;color:var(--text3);height:100%;white-space:nowrap;}
+
+/* ALERTS */
+.alert{display:flex;align-items:flex-start;gap:8px;border-radius:var(--r2);padding:10px 12px;font-size:12px;line-height:1.55;border-left-width:3px;border-left-style:solid;}
+.alert-icon{font-size:14px;flex-shrink:0;margin-top:1px;}
+.alert-red{background:var(--red-dim);border-left-color:var(--red);color:#fca5a5;}
+.alert-amber{background:var(--amber-dim);border-left-color:var(--amber);color:#fcd34d;}
+.alert-green{background:var(--green-dim);border-left-color:var(--green);color:#86efac;}
+.alert-blue{background:rgba(232,149,109,0.1);border-left-color:var(--blue);color:#e8a07a;}
+
+/* RESULT BOX */
+.result-box{border:1.5px solid rgba(240,192,96,0.4);border-radius:var(--r);background:linear-gradient(160deg,rgba(26,10,15,0.97),rgba(46,18,25,0.97));box-shadow:0 0 28px rgba(220,80,80,0.1);overflow:hidden;}
+.result-header{background:rgba(240,192,96,0.1);border-bottom:1px solid rgba(240,192,96,0.22);padding:12px 16px;display:flex;align-items:center;gap:8px;}
+.result-title{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--acc2);}
+.result-meta{font-size:10px;color:var(--text3);margin-left:auto;text-align:right;}
+.result-body{padding:14px 16px;display:flex;flex-direction:column;gap:8px;}
+.rdr-row{display:flex;justify-content:space-between;align-items:stretch;background:rgba(255,255,255,0.04);border-radius:var(--r3);padding:10px 12px;gap:8px;border:1px solid rgba(255,255,255,0.06);}
+.rdr-left{flex:1;min-width:0;}
+.rdr-name{font-size:14px;font-weight:700;color:var(--text);}
+.rdr-detail{font-size:11px;color:var(--text3);margin-top:2px;line-height:1.5;}
+.rdr-right{text-align:right;flex-shrink:0;}
+.rdr-vol{font-size:22px;font-weight:800;color:var(--acc2);font-family:var(--mono);line-height:1.1;}
+.rdr-unit{font-size:10px;color:var(--text3);}
+.rdr-amps{font-size:10px;color:var(--amber);margin-top:2px;font-family:var(--mono);}
+.result-sep{border:none;border-top:1px solid rgba(255,255,255,0.08);}
+.sum-row{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:3px 0;}
+.sum-row .lbl{color:var(--text3);}
+.sum-row .val{font-weight:600;color:var(--text);font-family:var(--mono);}
+.sum-row.big .lbl{color:var(--text);font-weight:700;font-size:15px;}
+.sum-row.big .val{color:var(--acc2);font-size:17px;font-weight:800;}
+.sum-row.hl .lbl{color:var(--acc);font-weight:700;}
+.sum-row.hl .val{color:var(--acc);font-family:var(--mono);font-weight:700;font-size:15px;}
+.prep-steps{background:rgba(255,255,255,0.03);border-radius:var(--r2);padding:11px 13px;font-size:12px;color:var(--text3);line-height:1.9;border:1px solid rgba(255,255,255,0.06);}
+.prep-steps strong{color:var(--text);}
+
+/* EMPTY */
+.empty{text-align:center;padding:30px 20px;color:var(--text3);font-size:13px;}
+.empty-icon{font-size:36px;margin-bottom:8px;opacity:0.5;}
+
+/* DRUG REF */
+.drug-ref{background:var(--card2);border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;margin-bottom:8px;}
+.dr-head{padding:12px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;transition:background .15s;}
+.dr-head:active{background:var(--blue-dim);}
+.dr-name{font-size:14px;font-weight:700;color:var(--text);}
+.dr-trade{font-size:10px;color:var(--text3);margin-top:1px;}
+.dr-body{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.dr-body.open{max-height:800px;border-top:1px solid var(--border);}
+.dr-body-inner{padding:12px 14px;}
+.cat-pill{font-size:9px;font-weight:700;letter-spacing:0.5px;padding:3px 8px;border-radius:20px;white-space:nowrap;text-transform:uppercase;flex-shrink:0;}
+.c-opioide{background:rgba(239,68,68,0.2);color:#f87171;}
+.c-sedante{background:rgba(167,139,250,0.2);color:var(--purple);}
+.c-antiem{background:rgba(34,197,94,0.2);color:#4ade80;}
+.c-anticol{background:rgba(245,158,11,0.2);color:#fbbf24;}
+.c-antipsi{background:rgba(244,114,182,0.2);color:var(--pink);}
+.c-cortic{background:rgba(34,211,238,0.2);color:var(--cyan);}
+.c-aine{background:rgba(251,146,60,0.2);color:var(--orange);}
+.c-analg{background:rgba(251,146,60,0.2);color:var(--orange);}
+.c-hormonal{background:rgba(167,139,250,0.2);color:var(--purple);}
+.info-grid{display:grid;grid-template-columns:42% 58%;gap:0;}
+.ig-k,.ig-v{padding:5px 4px;font-size:12px;border-bottom:1px solid rgba(255,255,255,0.05);}
+.ig-k{color:var(--text3);font-weight:600;}
+.ig-v{color:var(--text);}
+
+/* CONVERSOR */
+.conv-box{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r2);padding:12px 14px;margin-top:10px;}
+.conv-title{font-size:11px;font-weight:700;color:var(--acc2);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.8px;}
+.conv-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:13px;}
+.conv-row:last-child{border-bottom:none;}
+.conv-lbl{color:var(--text3);flex:1;}
+.conv-val{font-family:var(--mono);font-weight:700;color:var(--acc2);font-size:14px;}
+.conv-unit{font-size:10px;color:var(--text3);margin-left:3px;}
+.eq-table{width:100%;border-collapse:collapse;}
+.eq-table th{background:var(--surface2);color:var(--text3);font-size:10px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:7px 10px;text-align:left;}
+.eq-table td{padding:7px 10px;font-size:12px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--text);}
+.eq-table td:last-child{color:var(--acc2);font-family:var(--mono);font-weight:600;}
+.eq-table tr:last-child td{border-bottom:none;}
+
+/* COMPAT */
+.compat-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px;}
+.compat-tbl{border-collapse:separate;border-spacing:3px;min-width:100%;font-size:11px;}
+.compat-tbl th{background:var(--surface2);color:var(--text3);padding:6px 7px;text-align:center;font-size:9.5px;font-weight:700;border-radius:var(--r3);white-space:nowrap;}
+.compat-tbl th:first-child{text-align:left;}
+.compat-tbl td{padding:6px 7px;text-align:center;border-radius:var(--r3);font-size:13px;}
+.compat-tbl td:first-child{text-align:left;color:var(--text);font-weight:700;font-size:10px;white-space:nowrap;background:var(--surface2);border-radius:var(--r3);}
+.co{background:rgba(34,197,94,0.17);color:#4ade80;}
+.cw{background:rgba(245,158,11,0.17);color:#fbbf24;}
+.ce{background:rgba(239,68,68,0.17);color:#f87171;}
+.cn{background:rgba(255,255,255,0.04);color:var(--text3);}
+.compat-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;}
+.cl-item{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3);}
+.cl-dot{width:9px;height:9px;border-radius:50%;}
+
+/* RAMSAY */
+.ramsay-item{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:var(--r2);margin-bottom:6px;background:var(--surface2);border:1px solid var(--border);}
+.ramsay-num{font-size:22px;font-weight:800;font-family:var(--mono);min-width:28px;text-align:center;}
+.ramsay-desc{font-size:13px;color:var(--text2);line-height:1.3;}
+.ramsay-target{font-size:11px;color:var(--acc2);background:rgba(240,192,96,0.12);border-radius:var(--r2);padding:7px 11px;margin-top:6px;display:flex;align-items:center;gap:6px;border:1px solid rgba(240,192,96,0.3);}
+
+/* PROTO */
+.proto-box{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r2);padding:11px 13px;margin-bottom:8px;}
+.proto-title{font-size:12px;font-weight:700;color:var(--text);margin-bottom:5px;}
+.proto-body{font-size:12px;color:var(--text2);line-height:1.8;}
+
+/* SECTION LABEL */
+.section-label{font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--acc2);display:flex;align-items:center;gap:7px;padding-left:2px;}
+.section-label::after{content:'';flex:1;height:1px;background:linear-gradient(to right,rgba(240,192,96,0.35),transparent);}
+
+/* INFO */
+.info-h3{font-size:13px;font-weight:700;color:var(--acc2);margin:4px 0 7px;}
+.info-p{font-size:12px;color:var(--text2);line-height:1.75;margin-bottom:6px;}
+.disc-box{background:rgba(239,68,68,0.09);border:1.5px solid rgba(239,68,68,0.3);border-radius:var(--r2);padding:14px;font-size:12px;color:#fca5a5;line-height:1.8;}
+.ver-tag{text-align:center;font-size:10px;color:var(--text3);letter-spacing:0.8px;margin-top:10px;padding:6px;}
+
+.infusor-tile.lt-tile{border-color:rgba(245,158,11,0.35);background:rgba(245,158,11,0.07);}
+.infusor-tile.lt-tile.sel{border-color:var(--amber);background:rgba(245,158,11,0.15);}
+
+/* GUÍA INFUSORES */
+.gi-calc-box{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r2);padding:14px;}
+.gi-result-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px;}
+.gi-result-row:last-child{border-bottom:none;}
+.gi-result-lbl{color:var(--text3);}
+.gi-result-val{font-family:var(--mono);font-weight:700;color:var(--teal);font-size:15px;}
+.gi-result-val.warn{color:var(--amber);}
+.gi-result-val.err{color:var(--red);}
+
+/* Globito animado */
+.globito-wrap{display:flex;justify-content:center;align-items:flex-end;gap:24px;padding:18px 0 10px;}
+.globito{position:relative;cursor:pointer;transition:transform .2s;}
+.globito:active{transform:scale(0.95);}
+.globo-svg{display:block;}
+.globo-label{text-align:center;font-size:10px;color:var(--text3);margin-top:4px;font-weight:700;letter-spacing:0.5px;}
+.globo-badge{text-align:center;font-size:9px;margin-top:2px;color:var(--text3);}
+
+/* Decision tree */
+.dtree{display:flex;flex-direction:column;gap:8px;}
+.dtree-q{background:var(--card2);border:1px solid var(--border2);border-radius:var(--r2);padding:11px 13px;}
+.dtree-q-text{font-size:13px;font-weight:700;color:var(--text);margin-bottom:8px;}
+.dtree-opts{display:flex;flex-direction:column;gap:6px;}
+.dtree-opt{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:var(--r3);border:1px solid var(--border);background:var(--surface2);cursor:pointer;transition:all .15s;font-size:12px;color:var(--text2);}
+.dtree-opt:active{background:var(--blue-dim);border-color:var(--blue);}
+.dtree-opt .dot{width:8px;height:8px;border-radius:50%;background:var(--border2);flex-shrink:0;transition:background .15s;}
+.dtree-opt.sel{border-color:var(--teal);background:var(--teal-dim);color:var(--teal);}
+.dtree-opt.sel .dot{background:var(--teal);}
+.dtree-rec{background:linear-gradient(135deg,rgba(45,212,191,0.1),rgba(59,143,220,0.08));border:1.5px solid rgba(45,212,191,0.35);border-radius:var(--r2);padding:14px;margin-top:4px;}
+.dtree-rec-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--teal);margin-bottom:8px;}
+.dtree-rec-body{font-size:13px;color:var(--text);line-height:1.8;}
+.dtree-rec-body strong{color:var(--teal);}
+
+/* Reglas visuales */
+.rule-card{background:var(--card2);border-radius:var(--r2);padding:12px 14px;border-left:3px solid var(--border);}
+.rule-card.rc-green{border-left-color:var(--green);}
+.rule-card.rc-amber{border-left-color:var(--amber);}
+.rule-card.rc-red{border-left-color:var(--red);}
+.rule-card.rc-blue{border-left-color:var(--blue);}
+.rule-card.rc-teal{border-left-color:var(--teal);}
+.rule-title{font-size:12px;font-weight:700;color:var(--text);margin-bottom:5px;display:flex;align-items:center;gap:6px;}
+.rule-body{font-size:12px;color:var(--text2);line-height:1.75;}
+
+/* PRINT */
+@media print {
+  .app-header,.app-nav,.btn,.di-remove,#drug-list,.card:not(#print-include){display:none!important;}
+  body{background:#fff!important;color:#000!important;font-size:11pt;}
+  .result-box{border:2px solid #333!important;background:#fff!important;box-shadow:none!important;}
+  .rdr-vol,.rdr-name,.sum-row .val{color:#000!important;}
+  .rdr-detail,.sum-row .lbl,.prep-steps,.result-meta,.result-title{color:#333!important;}
+  .print-header{display:flex!important;justify-content:space-between;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:14px;}
+  #result-area{display:block!important;}
+}
+.print-header{display:none;}
+</style>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-logo">
+    <div class="logo-mark">💊</div>
+    <div><span class="logo-name">Area-IV</span><span class="logo-ver">Paliativos</span></div>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" id="theme-btn" style="position:static;box-shadow:none;padding:6px 10px;bottom:auto;right:auto;">
+    <span class="tt-icon">☀️</span>
+  </button>
+</header>
+
+<nav class="app-nav">
+  <button class="nav-btn active" id="nb-calc"      onclick="tab('calc')">     <span class="ni">🧮</span>Calcular</button>
+  <button class="nav-btn"        id="nb-conversor"  onclick="tab('conversor')"> <span class="ni">🔄</span>Conversor</button>
+  <button class="nav-btn"        id="nb-farmacos"   onclick="tab('farmacos')">  <span class="ni">💊</span>Fármacos</button>
+  <button class="nav-btn"        id="nb-compat"     onclick="tab('compat')">    <span class="ni">🔬</span>Compat.</button>
+  <button class="nav-btn"        id="nb-sedacion"   onclick="tab('sedacion')">  <span class="ni">🩺</span>Sedación</button>
+  <button class="nav-btn"        id="nb-guia"       onclick="tab('guia')">      <span class="ni">🫧</span>Globitos</button>
+  <button class="nav-btn"        id="nb-info"       onclick="tab('info')">      <span class="ni">ℹ️</span>Info</button>
+</nav>
+
+<main>
+
+<!-- CALCULADORA -->
+<div id="pane-calc" class="pane active">
+<div class="wrap">
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Datos del Paciente</div></div>
+    <div class="row2" style="margin-bottom:10px;">
+      <div class="field"><label>Peso (kg)</label><input type="text" inputmode="decimal" id="peso" placeholder="65" style="font-size:16px;" oninput="updateKetaminaHint()"></div>
+      <div class="field"><label>Duración infusión</label>
+        <select id="duracion">
+          <option value="24" selected>24 horas</option>
+          <option value="48">48 horas</option>
+          <option value="12">12 horas</option>
+          <option value="120">120 horas (5 días · Easypump LT)</option>
+        </select>
+      </div>
+    </div>
+    <div class="field"><label>Diluyente</label>
+      <select id="diluyente">
+        <option value="SF">SF 0,9% — Suero Fisiológico (recomendado)</option>
+        <option value="SG5">SG5% — Suero Glucosado 5%</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Tipo de Infusor</div></div>
+    <div class="infusor-grid" id="infusor-grid"></div>
+    <div class="infusor-detail" id="infusor-detail"></div>
+  </div>
+
+  <div class="section-label">💉 Fármacos en la mezcla</div>
+  <div id="drug-list"></div>
+
+  <div class="card" style="background:var(--teal-dim);border-color:rgba(45,212,191,0.25);border-style:dashed;">
+    <div class="row2" style="align-items:flex-end;">
+      <div class="field"><label>Añadir fármaco</label><select id="drug-sel"></select></div>
+      <button class="btn btn-add" onclick="addDrug()" style="height:42px;">＋ Añadir</button>
+    </div>
+  </div>
+
+  <button class="btn btn-calc" onclick="calculate()">🧮 Calcular Infusión</button>
+  <div id="result-area"></div>
+</div>
+</div>
+
+<!-- CONVERSOR -->
+<div id="pane-conversor" class="pane">
+<div class="wrap">
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Conversor de Opioides</div></div>
+    <div class="alert alert-blue" style="margin-bottom:12px;">
+      <span class="alert-icon">ℹ️</span>
+      <span>Introduce el opioide actual y la dosis para obtener equivalencias de cambio de vía o fármaco (factores SECPAL / Palliative Drugs).</span>
+    </div>
+    <div class="row2" style="margin-bottom:10px;">
+      <div class="field">
+        <label>Opioide origen</label>
+        <select id="conv-drug" onchange="runConverter()">
+          <option value="morfina_oral">Morfina oral</option>
+          <option value="morfina_sc">Morfina SC</option>
+          <option value="morfina_iv">Morfina IV</option>
+          <option value="oxicodona_oral">Oxicodona oral</option>
+          <option value="fentanilo_tts">Fentanilo TTS (µg/h)</option>
+          <option value="buprenorfina_tts">Buprenorfina TTS (µg/h)</option>
+          <option value="tramadol_oral">Tramadol oral</option>
+          <option value="tramadol_iv">Tramadol SC/IV</option>
+          <option value="tapentadol_oral">Tapentadol oral</option>
+          <option value="hidromorfona_oral">Hidromorfona oral</option>
+          <option value="hidromorfona_sc">Hidromorfona SC</option>
+          <option value="metadona_oral">Metadona oral</option>
+        </select>
+      </div>
+      <div class="field">
+        <label id="conv-dose-label">Dosis / 24h</label>
+        <input type="number" id="conv-dose" placeholder="60" step="5" oninput="runConverter()">
+      </div>
+    </div>
+    <div id="conv-result"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Calculadora de Rescates</div></div>
+    <div class="field" style="margin-bottom:10px;">
+      <label>Dosis total morfina SC / 24h (mg)</label>
+      <input type="number" id="resc-dose" placeholder="Ej: 60" step="5" oninput="calcRescues()">
+    </div>
+    <div id="resc-result"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Tabla de Equivalencias Opioides</div></div>
+    <div style="overflow-x:auto;">
+      <table class="eq-table">
+        <thead><tr><th>Opioide · dosis</th><th>≡ Morfina oral / 24h</th></tr></thead>
+        <tbody>
+          <tr><td>Morfina oral 10 mg</td><td>10 mg</td></tr>
+          <tr><td>Morfina SC 10 mg</td><td>20 mg</td></tr>
+          <tr><td>Morfina IV 10 mg</td><td>30 mg</td></tr>
+          <tr><td>Oxicodona oral 10 mg</td><td>20 mg</td></tr>
+          <tr><td>Tapentadol oral 100 mg</td><td>≈ 33 mg</td></tr>
+          <tr><td>Tramadol oral 100 mg</td><td>≈ 10 mg</td></tr>
+          <tr><td>Hidromorfona oral 4 mg</td><td>≈ 20 mg</td></tr>
+          <tr><td>Fentanilo TTS 12,5 µg/h</td><td>≈ 30 mg / 24h</td></tr>
+          <tr><td>Fentanilo TTS 25 µg/h</td><td>≈ 60 mg / 24h</td></tr>
+          <tr><td>Fentanilo TTS 50 µg/h</td><td>≈ 120 mg / 24h</td></tr>
+          <tr><td>Fentanilo TTS 75 µg/h</td><td>≈ 180 mg / 24h</td></tr>
+          <tr><td>Fentanilo TTS 100 µg/h</td><td>≈ 240 mg / 24h</td></tr>
+          <tr><td>Buprenorfina TTS 35 µg/h</td><td>≈ 60 mg / 24h</td></tr>
+          <tr><td>Buprenorfina TTS 52,5 µg/h</td><td>≈ 90 mg / 24h</td></tr>
+          <tr><td>Buprenorfina TTS 70 µg/h</td><td>≈ 120 mg / 24h</td></tr>
+          <tr><td>Metadona oral 10 mg</td><td>Variable (1:4 → 1:12)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="font-size:11px;color:var(--text3);margin-top:8px;line-height:1.7;">
+      Factor oral→SC: ×0,5 &nbsp;·&nbsp; Factor oral→IV: ×0,33 &nbsp;·&nbsp; Factor SC→oral: ×2<br>
+      Metadona: ratio variable según dosis morfina previa (tabla Narabayashi).
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FÁRMACOS -->
+<div id="pane-farmacos" class="pane">
+<div class="wrap">
+  <div class="alert alert-blue">
+    <span class="alert-icon">📋</span>
+    <span>Toca cada fármaco para ver la ficha completa. Dosis orientativas según protocolos Asturias / SECPAL. Verificar siempre historia clínica y función renal.</span>
+  </div>
+  <div id="drug-ref-list"></div>
+</div>
+</div>
+
+<!-- COMPATIBILIDADES -->
+<div id="pane-compat" class="pane">
+<div class="wrap">
+  <div class="alert alert-blue">
+    <span class="alert-icon">🔬</span>
+    <span>Compatibilidades a concentraciones habituales en SF 0,9%. Verificar ante concentraciones extremas o diluyentes alternativos.</span>
+  </div>
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Matriz de Compatibilidades</div></div>
+    <div class="compat-scroll"><table class="compat-tbl" id="compat-tbl"></table></div>
+    <div class="compat-legend">
+      <div class="cl-item"><div class="cl-dot" style="background:var(--green)"></div>Compatible</div>
+      <div class="cl-item"><div class="cl-dot" style="background:var(--amber)"></div>Precaución</div>
+      <div class="cl-item"><div class="cl-dot" style="background:var(--red)"></div>Incompatible</div>
+      <div class="cl-item"><div class="cl-dot" style="background:rgba(255,255,255,0.12)"></div>Sin datos</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Notas Clínicas</div></div>
+    <div style="display:flex;flex-direction:column;gap:7px;" id="compat-notes"></div>
+  </div>
+</div>
+</div>
+
+<!-- SEDACIÓN -->
+<div id="pane-sedacion" class="pane">
+<div class="wrap">
+  <div class="alert alert-red">
+    <span class="alert-icon">⚕️</span>
+    <span>Protocolo orientativo SECPAL. Requiere <strong>consentimiento informado</strong> y documentación en historia clínica. Siempre en el contexto de sufrimiento refractario.</span>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Escala de Ramsay</div></div>
+    <div id="ramsay-list"></div>
+    <div class="ramsay-target">🎯 Objetivo en sedación paliativa: <strong>Ramsay 4–5</strong></div>
+  </div>
+
+  <div class="section-label" style="margin-top:4px;">Protocolo Sedación · Pasos</div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar" style="background:var(--amber)"></div>
+    <div class="card-head-label" style="color:var(--amber)">Paso 1 · Indicación y Consentimiento</div></div>
+    <div class="proto-body">Documentar síntoma refractario (agitación, disnea, dolor, delirium). Confirmar irreversibilidad. Informar familia y registrar consentimiento en historia clínica. Avisar enfermería.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar" style="background:var(--amber)"></div>
+    <div class="card-head-label" style="color:var(--amber)">Paso 2 · Inducción Midazolam SC</div></div>
+    <div class="proto-body">
+      <strong style="color:var(--text)">Dosis de inducción:</strong> 5 mg SC (5–10 mg si tomaba BZD). Repetir cada 10 min hasta sedación (Guía de Sedación Paliativa en Asturias, 2025).<br>
+      <strong style="color:var(--text)">Evaluación a 10–15 min:</strong> Si no Ramsay 4, repetir una dosis igual a la de inducción. Esperar otros 10–15 min.<br>
+      <strong style="color:var(--text)">Rescate:</strong> 1/6 de la dosis diaria cada 4h si agitación.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar" style="background:var(--amber)"></div>
+    <div class="card-head-label" style="color:var(--amber)">Paso 3 · Mantenimiento en Infusor</div></div>
+    <div class="proto-body">
+      <strong style="color:var(--text)">Fórmula (Guía Asturias 2025, SC e IV):</strong> dosis de inducción final × 6 = mg midazolam / 24h. Rescate = dosis de inducción; después, 1/6 de la nueva dosis total. <span style="font-size:11px;color:var(--text3)">(OMC-SECPAL 2021 para SC suma las dosis de 24 h: las guías difieren.)</span><br>
+      <strong style="color:var(--text)">Máximo inicial:</strong> 240 mg/24h. Agitación paradójica posible desde 160 mg; si hace falta más de 240 mg, asociar levomepromazina.<br>
+      <strong style="color:var(--text)">Asociar siempre:</strong> Butilescopolamina 20–40 mg cada 8 h para secreciones (máx 120 mg/24h; Guía Asturias 2025).<br>
+      <strong style="color:var(--text)">Opioide previo:</strong> Mantener la misma dosis. No suspender.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar" style="background:var(--red)"></div>
+    <div class="card-head-label" style="color:var(--red)">Paso 4 · Sedación Refractaria (2ª / 3ª línea)</div></div>
+    <div class="proto-body">
+      <strong style="color:var(--text)">Levomepromazina (de elección en delirium; asociar si no responde al midazolam):</strong> inducción 12,5–25 mg SC cada 20–30 min; infusión = inducción final × 3 (habitualmente 100–150 mg/24h), máximo 300 mg/24h (Guía Asturias 2025).<br>
+      <strong style="color:var(--text)">3ª línea — Propofol IV (uso hospitalario):</strong> tercera opción de la Guía de Asturias 2025 si no hay respuesta a midazolam + levomepromazina, tras descartar globo vesical y fecaloma. Inducción 1–1,5 mg/kg; infusión 2–4 mg/kg/h. Solo vía IV, con monitorización; no mezclar con otros fármacos.<br>
+      <strong style="color:var(--text)">3ª línea — Fenobarbital (uso hospitalario):</strong> no figura en la Guía de Asturias 2025 para adultos; pauta de otras fuentes (OMC-SECPAL / Andalucía): 100–200 mg de inducción y 400–800 mg/24h. <strong style="color:var(--red)">En jeringa/infusor separado y solo. No mezclar.</strong> Hasta 2400 mg/24h en casos excepcionales.<br>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Calculadora Sedación (Midazolam)</div></div>
+    <div class="field" style="margin-bottom:10px;">
+      <label>Dosis de inducción final de midazolam (mg SC)</label>
+      <input type="number" id="sed-induct" placeholder="Ej: 10" step="2.5" oninput="calcSed()">
+    </div>
+    <div id="sed-result"></div>
+  </div>
+</div>
+</div>
+
+<!-- GUÍA INFUSORES ELASTOMÉRICOS -->
+<div id="pane-guia" class="pane">
+<div class="wrap">
+
+  <div class="alert alert-blue" style="margin-bottom:0;">
+    <span style="font-size:16px;flex-shrink:0;">🫧</span>
+    <span>Guía práctica para elegir el infusor elastomérico ("globito") correcto en paliativos. El volumen y el tiempo son los dos pilares para garantizar el confort del paciente.</span>
+  </div>
+
+  <!-- CALCULADORA GLOBITO -->
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Calculadora de Caudal y Volumen</div></div>
+    <div class="row2" style="margin-bottom:10px;">
+      <div class="field">
+        <label>Duración deseada (h)</label>
+        <select id="gi-horas" onchange="calcGlobito()">
+          <option value="12">12 horas</option>
+          <option value="24" selected>24 horas</option>
+          <option value="48">48 horas</option>
+          <option value="72">72 horas</option>
+          <option value="96">96 horas</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Infusor / caudal (ml/h)</label>
+        <select id="gi-flujo">
+          <option value="1.5">Baxter LV1.5 · 1,5 ml/h</option>
+          <option value="2" selected>Baxter LV2 · 2 ml/h</option>
+          <option value="5">Baxter LV5 · 5 ml/h</option>
+          <option value="10">Baxter LV10 · 10 ml/h</option>
+          <option value="2.25">B.Braun Easypump LT · 2,25 ml/h (5 días)</option>
+          <option value="custom">Otro caudal…</option>
+        </select>
+      </div>
+    </div>
+    <div id="gi-custom-flujo" style="display:none;margin-bottom:10px;">
+      <div class="field">
+        <label>Caudal personalizado (ml/h)</label>
+        <input type="number" id="gi-flujo-val" placeholder="Ej: 3" step="0.5" min="0.5" oninput="calcGlobito()">
+      </div>
+    </div>
+    <div class="gi-calc-box" id="gi-result">
+      <div style="font-size:12px;color:var(--text3);text-align:center;padding:8px;">Selecciona duración y caudal para calcular</div>
+    </div>
+  </div>
+
+  <!-- GLOBITO VISUAL -->
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Estado del Globito — Interpretación Visual</div></div>
+    <p style="font-size:11px;color:var(--text3);margin-bottom:14px;">Toca cada globo para ver qué significa su estado durante la infusión.</p>
+    <div class="globito-wrap" id="globito-row"></div>
+    <div id="globito-info" style="display:none;margin-top:10px;"></div>
+  </div>
+
+  <!-- ÁRBOL DE DECISIÓN -->
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">¿Qué infusor necesito? — Árbol de Decisión</div></div>
+    <div class="dtree" id="dtree-container"></div>
+    <div id="dtree-rec" style="margin-top:10px;display:none;"></div>
+  </div>
+
+  <!-- REGLAS PRÁCTICAS -->
+  <div class="section-label">📐 Reglas prácticas clave</div>
+
+  <div class="rule-card rc-blue">
+    <div class="rule-title">📐 La fórmula fundamental</div>
+    <div class="rule-body">
+      <strong style="color:var(--text)">Volumen a cargar = Caudal (ml/h) × Horas</strong><br>
+      Ejemplo: Caudal 2 ml/h para 48h → cargar <strong style="color:var(--teal)">96 ml</strong> de mezcla.<br>
+      Comprueba que el volumen cabe en el infusor y que no queda por debajo de su mínimo de llenado (Baxter: 90 % del nominal).
+    </div>
+  </div>
+
+  <div class="rule-card rc-teal">
+    <div class="rule-title">⏱️ ¿Cada cuánto cambiar?</div>
+    <div class="rule-body">
+      • <strong style="color:var(--text)">Cada 24h:</strong> Paciente inestable, ajustes frecuentes de dosis, fármacos inestables (haloperidol, levomepromazina) o riesgo de intoxicación.<br>
+      • <strong style="color:var(--text)">Cada 48–72h:</strong> Paciente estable, domicilio, reducir manipulaciones. Mezcla segura (morfina + escopolamina). Mayor autonomía.
+    </div>
+  </div>
+
+  <div class="rule-card rc-amber">
+    <div class="rule-title">⚠️ Caudal demasiado rápido (&gt;10 ml/h)</div>
+    <div class="rule-body">
+      Riesgo de <strong style="color:var(--amber)">edema o sobrecarga hídrica</strong> en pacientes con insuficiencia renal o cardíaca. En domicilio, evitar caudales &gt;5 ml/h salvo indicación médica expresa.
+    </div>
+  </div>
+
+  <div class="rule-card rc-red">
+    <div class="rule-title">🚫 Caudal demasiado lento (&lt;1 ml/h)</div>
+    <div class="rule-body">
+      Riesgo de <strong style="color:var(--red)">obstrucción del catéter</strong> por heparina insuficiente o cristalización de fármacos (haloperidol especialmente). Si se usa 1 ml/h, vigilar permeabilidad. Considerar heparinización del catéter.
+    </div>
+  </div>
+
+  <div class="rule-card rc-green">
+    <div class="rule-title">💧 Estabilidad y concentración</div>
+    <div class="rule-body">
+      Cuanto mayor el volumen del infusor, menor la concentración de cada fármaco. Las mezclas más diluidas suelen ser más estables y menos irritantes para el tejido subcutáneo. A igual dosis y menor caudal → <strong style="color:var(--green)">mayor concentración</strong>: comprobar límites de solubilidad, especialmente con haloperidol y levomepromazina.
+    </div>
+  </div>
+
+  <div class="rule-card rc-amber">
+    <div class="rule-title">🌡️ Temperatura y estabilidad</div>
+    <div class="rule-body">
+      Conservar el infusor preparado a <strong style="color:var(--amber)">2–8°C</strong> hasta su colocación. Una vez en uso, puede estar a temperatura ambiente &lt;25°C. Proteger de la luz solar directa. Desechar si se observa turbidez, precipitado o cambio de color.<br>
+      <strong style="color:var(--text)">Tiempo máximo en uso:</strong> 24h en general; algunas mezclas validadas hasta 48–72h a temperatura controlada.
+    </div>
+  </div>
+
+  <div class="rule-card rc-blue">
+    <div class="rule-title">📍 Lugar de punción subcutánea</div>
+    <div class="rule-body">
+      • <strong style="color:var(--text)">1ª elección:</strong> Zona infraclavicular anterior, abdomen lateral, deltoides.<br>
+      • <strong style="color:var(--text)">Evitar:</strong> Zonas edematosas, irradiadas, con lipodistrofia o infección.<br>
+      • <strong style="color:var(--text)">Rotar zona</strong> cada 72h o antes si endurecimiento, eritema o fuga.<br>
+      • <strong style="color:var(--text)">Vigilar catéter:</strong> Extraer y reponer si dolor intenso, eritema &gt;2 cm o induración.
+    </div>
+  </div>
+
+  <div class="rule-card rc-teal">
+    <div class="rule-title">🏠 Consejos específicos para domicilio</div>
+    <div class="rule-body">
+      • Infusor de 48–72h si paciente estable → menos visitas de enfermería.<br>
+      • Enseñar a la familia a identificar si el globo <strong style="color:var(--teal)">no se va aplanando</strong> (posible obstrucción) o se aplana muy deprisa (fuga o infusión rápida).<br>
+      • Tener siempre dosis de rescate SC disponible en domicilio (jeringa precargada con 1/6 dosis diaria).<br>
+      • Número de contacto 24h del equipo de paliativos visible para la familia.
+    </div>
+  </div>
+
+  <!-- EASYPUMP LT -->
+  <div class="section-label" style="margin-top:4px;">🟣 Infusor de larga duración · 5 días</div>
+
+  <div class="alert alert-amber" style="margin-bottom:0;">
+    <span class="alert-icon">⚠️</span>
+    <span>No es estándar en paliativos domiciliarios convencionales. Reservado para situaciones muy concretas. El caudal viene <strong>fijado de fábrica</strong> — nunca rellenar un infusor de 48h para que dure 5 días.</span>
+  </div>
+
+  <div class="card" style="border-color:rgba(245,158,11,0.35);">
+    <div class="card-head">
+      <div class="card-head-bar" style="background:var(--amber)"></div>
+      <div class="card-head-label" style="color:var(--amber)">B. Braun Easypump LT270-132A</div>
+      <span style="font-size:9px;font-weight:700;color:var(--amber);border:1px solid rgba(245,158,11,0.4);padding:2px 7px;border-radius:10px;margin-left:auto;">5 DÍAS</span>
+    </div>
+    <div style="display:grid;grid-template-columns:42% 58%;gap:0;">
+      <div class="ig-k">Fabricante</div><div class="ig-v">B. Braun</div>
+      <div class="ig-k">Modelo</div><div class="ig-v">Easypump LT270-132A</div>
+      <div class="ig-k">Duración</div><div class="ig-v" style="color:var(--amber);font-weight:700;">120 horas (5 días)</div>
+      <div class="ig-k">Volumen total</div><div class="ig-v">270 ml</div>
+      <div class="ig-k">Caudal (fijo)</div><div class="ig-v">≈ 2,25 ml/h (fijado de fábrica)</div>
+      <div class="ig-k">Vía habitual</div><div class="ig-v">IV / SC</div>
+      <div class="ig-k">Gama</div><div class="ig-v">LT – Long Term</div>
+    </div>
+  </div>
+
+  <div class="rule-card rc-amber">
+    <div class="rule-title">🔒 Caudal fijo de fábrica — por qué importa</div>
+    <div class="rule-body">
+      El flujo elastomérico está determinado por un <strong style="color:var(--text)">restrictor interno calibrado</strong> para el volumen y duración del dispositivo. Si se intenta usar un infusor de 24h o 48h con más líquido para alargar la duración, el restrictor no cambia y el dispositivo se vaciará antes de lo esperado. Nunca intercambiar volumen y duración entre modelos distintos.
+    </div>
+  </div>
+
+  <div class="rule-card rc-blue">
+    <div class="rule-title">✅ Cuándo usar el Easypump LT en paliativos</div>
+    <div class="rule-body">
+      • <strong style="color:var(--text)">Pauta absolutamente estable:</strong> sin previsión de ajuste de dosis en 5 días (antiespasmódicos, ansiolíticos a dosis fija).<br>
+      • <strong style="color:var(--text)">Antibióticos de larga duración:</strong> infecciones complicadas en domicilio (ej. osteomielitis, endocarditis).<br>
+      • <strong style="color:var(--text)">Quimioterapia ambulatoria:</strong> antineoplásicos en infusión continua (ej. 5-FU, capecitabina IV).<br>
+      • <strong style="color:var(--text)">Reducción de visitas:</strong> pacientes muy frágiles donde cada manipulación supone un riesgo o una carga.
+    </div>
+  </div>
+
+  <div class="rule-card rc-red">
+    <div class="rule-title">❌ Cuándo NO usar el Easypump LT en paliativos</div>
+    <div class="rule-body">
+      • Sedación paliativa activa (requiere ajuste diario de midazolam).<br>
+      • Fármacos inestables: haloperidol, levomepromazina, ketamina (estabilidad &lt;24–48h).<br>
+      • Paciente en situación de últimas horas (cambios frecuentes de pauta).<br>
+      • Cualquier situación clínica que pueda requerir modificación de dosis en los próximos 5 días.
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- INFO -->
+<div id="pane-info" class="pane">
+<div class="wrap">
+  <div class="disc-box">
+    ⚠️ <strong>AVISO MÉDICO LEGAL</strong><br><br>
+    Esta aplicación es una <strong>herramienta de apoyo</strong> para profesionales sanitarios titulados. Las dosis y protocolos son orientativos y deben <strong>verificarse siempre</strong> con la ficha técnica, vademécum actualizado, función renal/hepática e historia clínica del paciente. <strong>No sustituye al juicio clínico del profesional.</strong>
+  </div>
+  <div class="card">
+    <div class="card-head"><div class="card-head-bar"></div><div class="card-head-label">Acerca de PaliaCalc v2</div></div>
+    <div class="info-h3">¿Qué es?</div>
+    <p class="info-p">Calculadora PWA para médicos de Atención Primaria y Paliativos del Área IV (Principado de Asturias). Orientada al cálculo de infusiones continuas parenterales en situación de últimos días.</p>
+    <div class="info-h3">Infusores compatibles</div>
+    <p class="info-p"><strong style="color:var(--text)">Elastoméricos Baxter:</strong> LV1.5 (1,5 ml/h · 252 ml · 7 días), LV2 (2 ml/h · 240 ml · 5 días), LV5 (5 ml/h · 240 ml · 2 días), LV10 (10 ml/h · 240 ml · 1 día). Volumen mínimo de llenado: 90 % del nominal (Baxter Canadá, Elastomerics Clinician Guide, nov. 2023).</p>
+    <p class="info-p"><strong style="color:var(--text)">Bombas de jeringa:</strong> McKinley T34, Perfusor Compact, Graseby MS26 — jeringa 50 ml, 24h.</p>
+    <div class="info-h3">Novedades v2</div>
+    <p class="info-p">✅ Fenobarbital (sedación refractaria)<br>✅ Paracetamol IV y Dexketoprofeno SC<br>✅ Conversor opioide completo (12 opioides)<br>✅ Botón "Aplicar en calculadora" desde conversor<br>✅ Hoja imprimible mejorada<br>✅ Alertas de incompatibilidad más visibles<br>✅ Protocolo sedación actualizado</p>
+    <div class="info-h3">Cómo instalar como app (PWA)</div>
+    <p class="info-p">📱 <strong style="color:var(--text)">iPhone/iPad:</strong> Abrir en Safari → botón compartir ↑ → "Añadir a pantalla de inicio"</p>
+    <p class="info-p">🤖 <strong style="color:var(--text)">Android:</strong> Chrome mostrará automáticamente un aviso para instalar, o usa menú ⋮ → "Instalar app"</p>
+    <!-- Botón instalación Android/Chrome -->
+    <button id="install-btn" onclick="installApp()" class="btn btn-primary" style="display:none;margin-top:6px;gap:8px;">
+      <span style="font-size:16px;">📲</span> Instalar PaliaCalc en este dispositivo
+    </button>
+    <div class="info-h3">Referencias</div>
+    <p class="info-p">• Guía Cuidados Paliativos SESPA – Principado de Asturias<br>• SECPAL – Guía de Cuidados Paliativos (3ª ed.)<br>• Palliative Drugs.com – Drug Information<br>• Protocolo Sedación Paliativa HUCA / SESPA<br>• Guía Farmacológica Paliativos – Consejería Sanidad Asturias</p>
+  </div>
+  <div class="ver-tag">Area-IV Paliativos · Asturias · Solo para profesionales sanitarios</div>
+</div>
+</div>
+
+</main>
+
+<script id="motor">
+'use strict';
+/* ═══ MOTOR DE CÁLCULO — sin DOM ═══
+   Funciones puras: reciben números y devuelven números/estructuras. La interfaz solo los muestra.
+   Lee los catálogos (INFUSORES, DRUGS, CM, CONV_FACTORS) del script principal en el momento de la llamada.
+   UMBRAL y R se exponen para que el autotest pueda mutarlos. */
+const Motor=(function(){
+  const UMBRAL={flujoAmber:3,flujoRojo:7,horasMax:72,llenadoBaxter:0.9,llenadoGenerico:0.6,caudalMax:10,caudalMin:1,sedAmber:160,sedMax:240};
+  const R={amp:Math.ceil};
+
+  function calcMezcla(p){
+    const base=INFUSORES.find(i=>i.id===p.infusorId);
+    const inf=Object.assign({},base);            // copia: el motor no modifica el catálogo
+    const diluente=p.diluente;
+    let volTotal=inf.vol;
+    if(p.infusorId==='custom'){
+      volTotal=parseFloat(p.customVol)||100;
+      const flujoCustom=parseFloat(p.customFlujo)||2;
+      inf.flujo=flujoCustom;
+      inf.dur=parseFloat((volTotal/flujoCustom).toFixed(1));
+    }
+    const infDur=BOMBAS_DUR.includes(p.infusorId)?(parseFloat(p.durBomba)||24):(inf.dur||24);
+    const subTxt=BOMBAS_DUR.includes(p.infusorId)?inf.sub.replace('24h',infDur+'h'):inf.sub;
+    const results=[];let totalVol=0;let alerts=[];
+
+    if(inf.longTerm){
+      alerts.push({type:'amber',msg:`🟣 Easypump LT (5 días / 120h): caudal fijo de fábrica ${inf.flujo} ml/h. Verificar que la mezcla es estable durante 120h. Solo para pauta fija sin ajustes. Volumen total del infusor: ${inf.vol} ml.`});
+    }
+    const INESTABLES=['haloperidol','levomepromazina','ketamina','clonazepam'];
+    const inest=p.drugs.filter(x=>INESTABLES.includes(x.drug.id)&&x.dose>0).map(x=>x.drug.nombre);
+    if(!inf.longTerm&&infDur>UMBRAL.horasMax) alerts.push({type:'amber',msg:`Duración del infusor ${infDur} h: supera el máximo de 72 h de estabilidad indicado en la app. Verificar estabilidad de la mezcla o usar un infusor más corto.`});
+    if(infDur>24&&inest.length) alerts.push({type:'amber',msg:`${inest.join(', ')}: estabilidad limitada (<24–48 h). Con este infusor (${infDur} h) la app recomienda cambio cada 24 h; no mantener la mezcla preparada más tiempo.`});
+    const flujoCalc=inf.flujo||(volTotal/infDur);
+    if(flujoCalc>UMBRAL.flujoRojo) alerts.push({type:'red',msg:`Caudal ${flujoCalc.toFixed(1)} ml/h: por encima de 7 ml/h, fuera incluso del margen ampliado (5–7 ml/h) citado en la GPC ACIS.`});
+    else if(flujoCalc>UMBRAL.flujoAmber) alerts.push({type:'amber',msg:`Caudal ${flujoCalc.toFixed(1)} ml/h: la GPC ACIS recomienda no pasar de 3 ml/h por vía SC (algunos autores amplían a 5–7 ml/h).`});
+
+    for(const {drug,dose,selConc} of p.drugs){
+      if(!dose||dose<=0){alerts.push({type:'red',msg:`${drug.nombre}: dosis vacía o 0 — NO incluido en el cálculo`});continue;}
+      if(drug.id==='paracetamol'){alerts.push({type:'blue',msg:'Paracetamol IV: no se incluye en el infusor; frasco independiente (15 min).'});continue;}
+      const presIdx=(selConc!=null&&selConc!=='')?parseInt(selConc):0;
+      const pres=drug.presentaciones?drug.presentaciones[presIdx]:null;
+      const concActiva=pres?pres.conc:drug.conc;
+      const ampVolActivo=pres?pres.ampVol:null;
+      const mgPerAmpActivo=pres?pres.mgPerAmp:null;
+
+      const doseInf=dose*infDur/24;
+      const vol=doseInf/concActiva;
+      totalVol+=vol;
+
+      if(dose>drug.dMax) alerts.push({type:'red',  msg:drug.id==='ketamina'?`Ketamina: ${dose} mg/24h supera el rango habitual (100–300 mg/24h). Solo con indicación y supervisión de un especialista en dolor o paliativos.`:`${drug.nombre}: dosis supera máximo recomendado (${drug.dMax} ${drug.unidad}/24h)`});
+      if(dose<drug.dMin) alerts.push({type:'amber', msg:`${drug.nombre}: dosis inferior al mínimo orientativo (${drug.dMin} ${drug.unidad}/24h)`});
+      if(diluente==='SG5'&&!drug.sg5Ok) alerts.push({type:'amber',msg:`${drug.nombre}: no recomendado en SG5%. Usar SF 0,9%.`});
+      if(drug.id==='fenobarbital') alerts.push({type:'red', msg:'⚠️ Fenobarbital: preparar en JERINGA SEPARADA. No mezclar con otros fármacos.'});
+      if(drug.id==='paracetamol')  alerts.push({type:'blue',msg:'Paracetamol IV: administrar en frasco independiente (15 min). No incluir en infusor continuo.'});
+
+      let numAmps=null;let ampDesc='';
+      if(ampVolActivo&&ampVolActivo>0){
+        numAmps=R.amp(vol/ampVolActivo);
+        ampDesc=`${ampVolActivo} ml · ${mgPerAmpActivo||''} ${mgPerAmpActivo?drug.unidad:''}`.trim();
+      } else if(mgPerAmpActivo){
+        numAmps=R.amp(doseInf/mgPerAmpActivo);
+        ampDesc=`${mgPerAmpActivo} ${drug.unidad}`;
+      } else {
+        const m=drug.ampola.match(/amp\s+([\d,\.]+)\s*ml/i);
+        const av=m?parseFloat(m[1].replace(',','.')):null;
+        if(av){numAmps=R.amp(vol/av);ampDesc=`${av} ml`;}
+      }
+      results.push({drug,dose,doseInf,vol,numAmps,ampDesc,concActiva,pres});
+    }
+    const compatA=checkCompat(p.drugs.map(x=>x.drug).filter(d=>d.id!=='paracetamol'));
+    alerts=[...compatA,...alerts];
+    const volDil=volTotal-totalVol;
+    const flujo=inf.flujo||(volTotal/infDur);
+    return {results,volTotal,totalVol,volDil,flujo,inf,infDur,alerts,diluente,subTxt};
+  }
+
+  // Factores IV exactos (decisión 2026-12: fracciones exactas, se redondea solo al mostrar, a 0,5 mg).
+  // Morfina oral→IV = 1/3 (3:1; Asturias 2025 p. 17; SEFH p. 29). Rescate IV = 2/3 del rescate SC (= 1/6 de la dosis IV).
+  const FACTOR_IV=1/3, RESCATE_IV=2/3;
+  // Fentanilo TTS: dos factores según el sentido, ambos de la ficha técnica AEMPS (Durogesic Matrix, CIMA reg. 61959, 4.2).
+  //  parche→morfina oral: 2,4 mg por µg/h (proporción 100:1, tabla 3: 25 µg/h ≈ 60 mg/día).
+  //  morfina oral→parche: tabla 2 (proporción 150:1, rotación de opioides).
+  // NO se usa el 4,8 que implica la tabla de SEFH p. 32 (12,5 µg/h ↔ 60 mg orales): duplica el factor de la ficha técnica AEMPS.
+  const TTS_A_MORFINA=2.4;
+  const TTS_T2=[[90,12],[135,25],[225,50],[315,75],[405,100],[495,125],[585,150],[675,175],[765,200],[855,225],[945,250],[1035,275],[1125,300]];
+  // Tabla 3 (100:1, paciente estable): límite superior exclusivo → µg/h.
+  const TTS_T3=[[45,12],[90,25],[150,50],[210,75],[270,100],[330,125],[390,150],[450,175],[510,200],[570,225],[630,250],[690,275],[750,300]];
+  function morfinaAParche(mgOral){const f=TTS_T2.find(r=>mgOral<r[0]);return f?f[1]:null;}
+  function morfinaAParche3(mgOral){const f=TTS_T3.find(r=>mgOral<r[0]);return f?f[1]:null;}
+  // Tabla 1 de la ficha técnica Durogesic Matrix (4.2): SOLO para el cálculo hacia el parche (opioide previo → morfina oral).
+  // No se usa para rotaciones generales, que mantienen los factores de CONV_FACTORS. Mezclar ambos daría una cadena sin respaldo.
+  const TABLA1_AEMPS={morfina_oral:1,morfina_sc:3,morfina_iv:3,oxicodona_oral:1.5,tramadol_oral:0.25,tramadol_iv:0.3,tapentadol_oral:0.4,hidromorfona_oral:4,hidromorfona_sc:20};
+  function parcheDesde(type,dosis){
+    const f=TABLA1_AEMPS[type]; if(f===undefined)return null;
+    const meq=dosis*f; return {meq,factor:f,t2:morfinaAParche(meq),t3:morfinaAParche3(meq)};
+  }
+  const disp05=x=>Math.round(x*2)/2;
+  function convertir(type,rawDose){
+    const cf=CONV_FACTORS[type];
+    let me;
+    if(cf.tts)me=cf.ttsConv(rawDose);
+    else if(cf.meta){me=rawDose<=(20)?rawDose*4:rawDose<=60?rawDose*8:rawDose*12;}
+    else me=rawDose*cf.factor;
+    const rows=[
+      {label:'Morfina oral / 24h',val:me,unit:'mg'},
+      {label:'Morfina SC / 24h',val:me*0.5,unit:'mg'},
+      {label:'Morfina IV / 24h',val:me*FACTOR_IV,unit:'mg',r05:true},
+      {label:'Fentanilo SC / 24h',val:me*0.5*10,unit:'µg',note:'(morfina SC mg × 10 = µg)'},
+      {label:'Oxicodona oral / 24h',val:me*0.5,unit:'mg'},
+      {label:'Rescate oral (1/6)',val:me/6,unit:'mg',note:'morfina oral inmediata'},
+      {label:'Rescate SC (1/6)',val:me*0.5/6,unit:'mg',note:'morfina SC'},
+      {label:'Rescate IV (1/6)',val:me*FACTOR_IV/6,unit:'mg',note:'morfina IV',r05:true},
+    ];
+    const pd=parcheDesde(type,rawDose);
+    if(pd){
+      const n1=`AEMPS Durogesic: tabla 1 (×${pd.factor} → ${pd.meq.toFixed(1)} mg morfina oral/día)`;
+      rows.push({label:'Parche fentanilo, rotación (µg/h)',val:pd.t2===null?NaN:pd.t2,unit:'µg/h',note:n1+', tabla 2 (150:1)',noDec:true});
+      rows.push({label:'Parche fentanilo, paciente estable (µg/h)',val:pd.t3===null?NaN:pd.t3,unit:'µg/h',note:n1+', tabla 3 (100:1)',noDec:true});
+    }
+    const rot={mSC:[me*0.5*0.70,me*0.5*0.75],fent:[me*0.5*10*0.70,me*0.5*10*0.75]};
+    return {me,rows,rot,cf};
+  }
+
+  function rescates(d){return {oral:d/6*2,sc:d/6,iv:d*RESCATE_IV/6};}
+
+  function sedacion(d){
+    const mant=d*6;
+    return {mant,vel:mant/24,rescate:mant/6,aviso:mant>UMBRAL.sedMax?'max':mant>UMBRAL.sedAmber?'amber':null};
+  }
+
+  function globito(flujo,h){
+    const volCarga=flujo*h;
+    const infusores=[
+      {label:'Infusor 24 h (48 ml)',vol:48,flujo:2},
+      {label:'Baxter LV1.5 (252ml)',vol:252,flujo:1.5},
+      {label:'Baxter LV2 (240ml)',vol:240,flujo:2},
+      {label:'Baxter LV5 (240ml)',vol:240,flujo:5},
+      {label:'Baxter LV10 (240ml)',vol:240,flujo:10},
+      {label:'B.Braun Easypump LT (270ml)',vol:270,flujo:2.25,longTerm:true},
+    ];
+    const caudal=flujo>UMBRAL.caudalMax?'red':flujo<UMBRAL.caudalMin?'amber':null;
+    const cand=infusores.filter(i=>Math.abs(i.flujo-flujo)<0.01);
+    const match=cand.filter(i=>i.vol>=volCarga).sort((a,b)=>a.vol-b.vol)[0]||cand.sort((a,b)=>b.vol-a.vol)[0]||null;
+    const out={volCarga,caudal,match,dur:null,ok:null,excede:null,llenado:null,pct:null};
+    if(match){
+      out.dur=(match.vol/flujo).toFixed(0);
+      out.ok=Math.abs(parseInt(out.dur)-h)<=h*0.15;
+      out.excede=volCarga>match.vol;
+      const esBaxter=/^Baxter/.test(match.label);
+      if(volCarga<=match.vol&&volCarga/match.vol<(esBaxter?UMBRAL.llenadoBaxter:UMBRAL.llenadoGenerico)){
+        out.llenado=esBaxter?'baxter':'generico';
+        out.pct=(volCarga/match.vol*100).toFixed(0);
+      }
+    }
+    return out;
+  }
+
+  function ketaminaKg(p){return {min:(1*p).toFixed(0),max:(2.5*p).toFixed(0)};}
+
+  return {UMBRAL,R,FACTOR_IV,RESCATE_IV,TTS_A_MORFINA,morfinaAParche,morfinaAParche3,TTS_T2,TTS_T3,TABLA1_AEMPS,parcheDesde,calcMezcla,convertir,rescates,sedacion,globito,ketaminaKg};
+})();
+</script>
+
+<script>
+'use strict';
+
+const INFUSORES=[
+  {id:'d24',    label:'Infusor 24 h',    sub:'2 ml/h · 48 ml · 24 h',   vol:48,  flujo:2,    dur:24,  icon:'⏱️', warning:null},
+  {id:'lv15',   label:'Baxter LV1.5',    sub:'1,5 ml/h · 252 ml · 168h (7 d)', vol:252, flujo:1.5, dur:168, icon:'🔴', warning:null},
+  {id:'lv2',    label:'Baxter LV2',      sub:'2 ml/h · 240 ml · 120h (5 d)',  vol:240, flujo:2,   dur:120, icon:'🔵', warning:null},
+  {id:'lv5',    label:'Baxter LV5',      sub:'5 ml/h · 240 ml · 48h',         vol:240, flujo:5,   dur:48,  icon:'🟢', warning:null},
+  {id:'lv10',   label:'Baxter LV10',     sub:'10 ml/h · 240 ml · 24h',        vol:240, flujo:10,  dur:24,  icon:'🟡', warning:null},
+  {id:'easypump',label:'B.Braun Easypump LT',sub:'2,25 ml/h · 270ml · 120h (5 días)',vol:270,flujo:2.25,dur:120,icon:'🟣',
+    warning:'⚠️ Uso especializado: caudal fijo de fábrica (2,25 ml/h). Solo para pauta estable sin ajustes. Mezcla debe ser estable 120h. No usar en sedación activa ni con fármacos inestables.',
+    longTerm:true},
+  {id:'mckinley',label:'McKinley T34',   sub:'Jeringa 50ml · 24h',     vol:48,  flujo:null, dur:24,  icon:'⚙️', warning:null},
+  {id:'perfusor',label:'Perfusor',       sub:'Jeringa 50ml · 24h',     vol:48,  flujo:null, dur:24,  icon:'🔧', warning:null},
+  {id:'graseby', label:'Graseby MS26',   sub:'Jeringa 50ml · SC · 24h',vol:48,  flujo:null, dur:24,  icon:'🔩', warning:null},
+  {id:'custom',  label:'Personalizado',  sub:'Vol. / Flujo manual',            vol:null,flujo:null, dur:24,  icon:'✏️', warning:null},
+];
+
+const DRUGS=[
+  {id:'morfina',nombre:'Morfina HCl',comercial:'Morfina Braun / MST',cat:'opioide',catLabel:'Opioide',conc:10,unidad:'mg',
+    presentaciones:[
+      {label:'10 mg/1 ml  (10 mg/ml)',conc:10,ampVol:1,mgPerAmp:10},
+      {label:'40 mg/2 ml  (20 mg/ml)',conc:20,ampVol:2,mgPerAmp:40},
+    ],
+    ampola:'10 mg/ml · amp 1 ml (10 mg) | 20 mg/ml · amp 2 ml (40 mg)',dMin:20,dMax:300,dInicial:30,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Opioide de referencia en paliativos. Iniciar 20–30 mg/24h naive. Titular +33–50% si >3 rescates/24h. Factor SC/oral=0,5.',renal:'⚠️ Reducir en IRC grave (acúmulo M6G). Valorar cambio a fentanilo.',ficha:{'Inicio SC':'15–30 min','Pico SC':'60–90 min','Duración SC':'4–6 h','Rescate':'1/6 dosis 24h SC','Titulación':'+33–50% si >3 rescates/día','Conv. SC/oral':'×0,5 (30 mg oral = 15 mg SC)','Presentaciones':'10 mg/ml amp 1 ml · 20 mg/ml amp 2 ml (40 mg)'}},
+  {id:'midazolam',nombre:'Midazolam',comercial:'Dormicum / Midazolam Normon',cat:'sedante',catLabel:'Sedante/BZD',conc:5,unidad:'mg',ampola:'5 mg/ml · amp 3 ml (15 mg)',dMin:10,dMax:240,dInicial:20,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'BZD de elección en sedación paliativa. Iniciar 10–20 mg/24h. Titular según efecto. Máx inicial 240 mg/24h.',renal:'✅ Sin restricción relevante en IRC.',ficha:{'Inducción':'5 mg SC · evaluar a 10–15 min','Mantenimiento':'Dosis de inducción final ×6 = mg/24h (Guía Asturias 2025). OMC-SECPAL 2021 suma las dosis de 24 h por vía SC','Rango':'20–100 mg/24h SC','Máximo':'240 mg/24h inicial · agitación paradójica desde 160 mg · >240 asociar levomepromazina','Rescate':'Igual a la dosis de inducción; luego 1/6 de la dosis total diaria'}},
+  {id:'haloperidol',nombre:'Haloperidol',comercial:'Haloperidol Esteve / Haldol',cat:'antipsi',catLabel:'Antipsicótico',conc:5,unidad:'mg',ampola:'5 mg/ml · amp 1 ml (5 mg)',dMin:2.5,dMax:30,dInicial:5,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'1ª línea delirium/agitación y náuseas. Antiemético 1–3 mg/24h. Monitorizar QTc.',renal:'✅ Sin restricción. Precaución demencia.',ficha:{'Antiemético':'1–3 mg/24h SC','Delirium':'5–15 mg/24h SC','Máximo':'30 mg/24h','Rescate':'2,5 mg SC','QTc':'ECG si riesgo previo'}},
+  {id:'buscapina',nombre:'Butilescopolamina',comercial:'Buscapina Compositum N',cat:'anticol',catLabel:'Anticolinérgico',conc:20,unidad:'mg',ampola:'20 mg/ml · amp 1 ml (20 mg)',dMin:60,dMax:120,dInicial:100,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Elección para estertores terminales. No cruza BHE. Sin sedación. Rescate 20 mg SC.',renal:'⚠️ Precaución IR grave.',ficha:{'Estertores':'20–40 mg cada 8 h SC/IV (Guía Asturias 2025)','Cólico':'20 mg SC/IV (repetir 20 min)','Máximo':'120 mg/24h (Guía Asturias 2025)','Evitar':'Glaucoma ángulo cerrado, megacolon'}},
+  {id:'levomepromazina',nombre:'Levomepromazina',comercial:'Sinogan / Nozinan',cat:'antipsi',catLabel:'Antipsicótico',conc:25,unidad:'mg',ampola:'25 mg/ml · amp 1 ml (25 mg)',dMin:6.25,dMax:300,dInicial:100,via:'SC / IV',sfOk:true,sg5Ok:false,notas:'Sedante potente, antiemético y analgésico. 2ª línea sedación refractaria. INCOMPATIBLE con dexametasona.',renal:'✅ Sin ajuste relevante.',ficha:{'Antiemético':'6,25–12,5 mg/24h','Sedación':'25–200 mg/24h','Máximo':'300 mg/24h','INCOMPAT.':'Dexametasona (precipita)'}},
+  {id:'fenobarbital',nombre:'Fenobarbital',comercial:'Luminal / Gardenal',cat:'sedante',catLabel:'Barbitúrico',conc:200,unidad:'mg',ampola:'200 mg/ml · amp 1 ml (200 mg) | 100 mg/ml',dMin:100,dMax:2400,dInicial:400,via:'SC / IV lento',sfOk:true,sg5Ok:true,notas:'Barbitúrico para sedación refractaria (3ª línea). ADMINISTRAR EN JERINGA SEPARADA. No mezclar con otros fármacos.',renal:'⚠️ Reducir en IRC. Monitorizar.',ficha:{'Indicación':'Sedación refractaria 3ª línea','Inducción':'100–200 mg SC/IV lento (20 min)','Mantenimiento':'400–800 mg/24h SC/IV','Máximo':'2400 mg/24h','¡CRÍTICO!':'Jeringa SEPARADA. No mezclar.','Monitorizar':'Nivel sedación y FR/2h al inicio'}},
+  {id:'dexametasona',nombre:'Dexametasona',comercial:'Fortecortín / Dexametasona Kern',cat:'cortic',catLabel:'Corticoide',conc:4,unidad:'mg',ampola:'4 mg/ml · amp 1 ml (4 mg) | 8 mg/2 ml',dMin:4,dMax:24,dInicial:8,via:'SC / IV',sfOk:true,sg5Ok:false,notas:'Útil en HIC, compresión medular, náuseas, obstrucción. MUCHAS incompatibilidades — PREFERIR VÍA SEPARADA.',renal:'✅ Sin ajuste.',ficha:{'HIC':'8–16 mg/24h SC','Comp. medular':'16–24 mg/24h SC','Náuseas':'4–8 mg/24h SC','Máximo':'24 mg/24h','INCOMPAT.':'Haloperidol, Levomepromazina, Midazolam conc., Buscapina','Recomendación':'Vía SC separada siempre'}},
+  {id:'fentanilo',nombre:'Fentanilo',comercial:'Fentanest / Fentanilo Kern',cat:'opioide',catLabel:'Opioide',conc:0.05,unidad:'mg',ampola:'50 µg/ml · amp 10 ml (500 µg)',dMin:0.3,dMax:10,dInicial:0.6,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Elección en IRC grave. Morfina SC (mg/24h) × 10 = fentanilo SC (µg/24h); reducir 25–30 % al rotar. El parche libera µg/h × 24 al día (25 µg/h = 600 µg/24h): es lo que libera, NO una dosis de rotación. Para rotar usar el conversor (25 µg/h ≈ 300 µg SC/24h, con reducción 25–30 %).',renal:'✅ ELECCIÓN en IRC. Sin metabolitos activos.',ficha:{'TTS 12,5µg/h':'libera 0,3 mg/24h (no es dosis de rotación)','TTS 25µg/h':'libera 0,6 mg/24h (no es dosis de rotación)','TTS 50µg/h':'libera 1,2 mg/24h (no es dosis de rotación)','TTS 75µg/h':'libera 1,8 mg/24h (no es dosis de rotación)','TTS 100µg/h':'libera 2,4 mg/24h (no es dosis de rotación)','Ratio SC':'Morfina SC (mg/24h) × 10 = fentanilo SC (µg/24h) · reducir 25–30 % al rotar · ¡mg vs µg!'}},
+  {id:'metoclopramida',nombre:'Metoclopramida',comercial:'Primperan',cat:'antiem',catLabel:'Antiemético',conc:5,unidad:'mg',ampola:'5 mg/ml · amp 2 ml (10 mg)',dMin:30,dMax:120,dInicial:30,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Antiemético procinético. Gastroparesia. INCOMPATIBLE con ciclizina y dexametasona concentrada.',renal:'⚠️ Reducir 50% si ClCr <40 ml/min.',ficha:{'Dosis':'30–60 mg/24h SC','Máximo':'120 mg/24h','INCOMPAT.':'Ciclizina, Dexametasona (conc.)','Precaución':'Síntomas extrapiramidales'}},
+  {id:'ketamina',nombre:'Ketamina',comercial:'Ketolar / Ketamina Pfizer',cat:'analg',catLabel:'Analgésico NMDA',conc:50,unidad:'mg',ampola:'50 mg/ml · amp 10 ml (500 mg)',dMin:50,dMax:300,dInicial:100,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'NMDA en dolor neuropático/óseo refractario. Asociar midazolam. Reducir opioides 25–50% al inicio.',renal:'✅ Sin ajuste en IRC.',ficha:{'Presentación (CIMA)':'50 mg/ml; vial de 10 ml = 500 mg (Ketolar, reg. 47034, FT apartados 2 y 6.5; prospecto apartado 6). La guía SEFH p. 36 lo expresa como «50 mg/10 mL»; la ficha técnica confirma 50 mg/ml (500 mg por vial)','Inicio':'1–2,5 mg/kg/24h SC; en la práctica ≈ 100 mg/24h (LOROS 2018)','Titulación':'Si hace falta, subir 50–100 mg al día (LOROS 2018)','Rango habitual':'100–300 mg/24h (LOROS 2018). Las guías escocesas dan como habitual hasta 600 mg/24h','Intervalo de infusión (FarmaElx/SEFH)':'0,125–0,3 mg/kg/h (≈ 3–7 mg/kg/24 h), SEFH p. 36: más alto que el inicio; la app lo interpreta como rango hasta el que titula el especialista (criterio de la app; FarmaElx no lo especifica). Puede superar 300 mg/24h a pesos habituales. Dosis IV = dosis SC','Uso':'Solo por indicación y con supervisión de un especialista en dolor o paliativos (Quibell 2015, J Pain Symptom Manage; SEFH). Diluir en el mayor volumen posible de SF 0,9 % (irritante)','Asociar':'Midazolam (reduce disforia)','Reducir opioide':'25–50% al inicio'}},
+  {id:'clonazepam',nombre:'Clonazepam',comercial:'Rivotril',cat:'sedante',catLabel:'Benzodiacepina',conc:1,unidad:'mg',ampola:'1 mg/ml · amp 1 ml',dMin:1,dMax:8,dInicial:2,via:'SC / IV',sfOk:true,sg5Ok:false,notas:'BZD larga duración. Mioclonías por morfina, convulsiones, ansiedad refractaria.',renal:'⚠️ Precaución. Monitorizar sedación.',ficha:{'Ansiolítico':'1–2 mg/24h SC','Anticonvulsivante':'2–4 mg/24h SC','Máximo':'8 mg/24h','Indicación diferencial':'Mioclonías por morfina'}},
+  {id:'paracetamol',nombre:'Paracetamol IV',comercial:'Perfalgan / Paracetamol Fresenius',cat:'analg',catLabel:'Analgésico',conc:10,unidad:'mg',ampola:'10 mg/ml · frasco 100 ml (1000 mg)',dMin:1000,dMax:4000,dInicial:3000,via:'IV (frasco independiente)',sfOk:true,sg5Ok:true,notas:'1ª escalera analgésica. Administrar en frasco propio (no mezclar en infusor continuo). Infundir en 15 min.',renal:'⚠️ Reducir dosis/frecuencia si ClCr <10. Cada 8h.',ficha:{'Adulto >50kg':'1 g / 6–8h (máx 4 g/día)','<50kg / hepatopatía':'0,5–0,75 g / 6h (máx 3 g/día)','Vía':'Frasco independiente · 15 min','Contraindicado':'Hepatopatía grave, alcoholismo activo'}},
+  {id:'dexketoprofeno',nombre:'Dexketoprofeno',comercial:'Ketesse / Dexketoprofeno Normon',cat:'aine',catLabel:'AINE',conc:25,unidad:'mg',ampola:'25 mg/ml · amp 2 ml (50 mg)',dMin:50,dMax:150,dInicial:75,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'AINE parenteral. Dolor óseo/neuropático. Contraindicado en IRC. Valorar siempre beneficio/carga.',renal:'❌ CONTRAINDICADO IRC moderada-grave.',ficha:{'Dosis':'25–50 mg/8h SC ó 75 mg/24h en infusor','Máximo':'150 mg/24h','Duración':'Mínima necesaria (no >5–7 días)','Contraindicado':'IRC, UGD activa, sangrado, embarazo'}},
+  {id:'ketorolaco',nombre:'Ketorolaco',comercial:'Toradol / Droal',cat:'aine',catLabel:'AINE',conc:30,unidad:'mg',ampola:'30 mg/ml · amp 1 ml (30 mg)',dMin:30,dMax:90,dInicial:60,via:'SC / IV',sfOk:true,sg5Ok:false,notas:'AINE parenteral. Útil en dolor óseo, metastásico, cólico. Máx 90 mg/24h adultos, 60 mg ancianos (GPC Huesca 2021). Vía exclusiva, solo SF 0,9 %. CONTRAINDICADO en IRC.',renal:'❌ CONTRAINDICADO IRC moderada-grave.',ficha:{'Dosis':'30–60 mg/24h SC','Máximo':'90 mg/24h adultos · 60 mg ancianos (GPC Huesca 2021)','Duración máxima':'≤3 semanas en infusión continua (riesgo de sangrado local); duración mínima necesaria','Mezclas':'NO mezclar con ningún fármaco; vía exclusiva, SF 0,9 % (FarmaElx 2014; GPC Huesca 2021)','Contraindicado':'IRC, UGD activa, plaquetopenia <50.000'}},
+  {id:'octreotida',nombre:'Octreotida',comercial:'Sandostatina / Octreotida Kern',cat:'hormonal',catLabel:'Análogo Somatost.',conc:0.1,unidad:'mg',ampola:'0,1 mg/ml · amp 1 ml (100 µg)',dMin:0.3,dMax:1,dInicial:0.3,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Obstrucción intestinal maligna inoperable. Reduce secreciones GI y vómitos en 24–48h. No mezclar con otros fármacos (GPC Huesca 2021, p. 55); las guías del Ministerio 2021 y FarmaElx 2014 sí recogen fentanilo + butilescopolamina + octreótido.',renal:'✅ Sin ajuste relevante.',ficha:{'Indicación':'Obstrucción intestinal maligna','Dosis':'0,3–0,6 mg/24h SC (algunos casos hasta 1 mg/24h)','Máximo':'1 mg/24h (GPC Huesca 2021)','Mezclas':'No mezclar con otros fármacos (Huesca); única mezcla publicada: fentanilo + butilescopolamina + octreótido','Resultado':'Reducción vómitos en 24–48h'}},
+  {id:'tramadol',nombre:'Tramadol',comercial:'Adolonta / Zytram / Tradonal',cat:'opioide',catLabel:'Opioide débil',conc:50,unidad:'mg',ampola:'50 mg/ml · amp 2 ml (100 mg)',dMin:100,dMax:600,dInicial:200,via:'SC / IV',sfOk:true,sg5Ok:true,notas:'Opioide débil. Preferir morfina en paliativos avanzados. Evitar con ISRS (síndrome serotoninérgico).',renal:'⚠️ Reducir dosis. Evitar si ClCr <10.',ficha:{'Dosis':'200–400 mg/24h SC','Máximo':'600 mg/24h','Equivalencia':'100 mg = 10 mg morfina oral','EVITAR con':'ISRS, IMAO, linezolid'}},
+];
+
+const CM_NAMES=['Morfina','Midazolam','Haloperidol','Buscapina','Levomepromazina','Dexametasona','Ketamina','Metoclopramida','Fenobarbital','Ketorolaco'];
+const CM=[
+  ['N', 'O', 'O', 'O', 'O', 'W', 'O', 'O', 'E', 'E'],  // Morfina
+  ['O', 'N', 'O', 'O', 'O', 'E', 'O', 'W', 'E', 'E'],  // Midazolam
+  ['O', 'O', 'N', 'O', 'O', 'E', 'O', 'O', 'E', 'E'],  // Haloperidol
+  ['O', 'O', 'O', 'N', 'O', 'W', 'O', 'O', 'E', 'E'],  // Buscapina
+  ['O', 'O', 'O', 'O', 'N', 'E', 'W', 'W', 'E', 'E'],  // Levomepromazina
+  ['W', 'E', 'E', 'W', 'E', 'N', 'W', 'E', 'E', 'E'],  // Dexametasona
+  ['O', 'O', 'O', 'O', 'W', 'W', 'N', 'O', 'E', 'E'],  // Ketamina
+  ['O', 'W', 'O', 'O', 'W', 'E', 'O', 'N', 'E', 'E'],  // Metoclopramida
+  ['E', 'E', 'E', 'E', 'E', 'E', 'E', 'E', 'N', 'E'],  // Fenobarbital
+  ['E', 'E', 'E', 'E', 'E', 'E', 'E', 'E', 'E', 'N'],  // Ketorolaco
+];
+
+const COMPAT_NOTES=[
+  {col:'green',text:'<strong>Morfina + Midazolam:</strong> Compatible. Mezcla de referencia en sedación paliativa.'},
+  {col:'green',text:'<strong>Morfina + Haloperidol:</strong> Compatible a dosis habituales en SF.'},
+  {col:'green',text:'<strong>Morfina + Butilescopolamina:</strong> Compatible. Frecuente en situación agónica.'},
+  {col:'amber',text:'<strong>Morfina + Dexametasona:</strong> Precaución a concentraciones altas. Preferir vía separada.'},
+  {col:'red',  text:'<strong>Dexametasona + Haloperidol:</strong> INCOMPATIBLES. Siempre en vía separada.'},
+  {col:'red',  text:'<strong>Dexametasona + Levomepromazina:</strong> INCOMPATIBLES. Precipitan.'},
+  {col:'amber',text:'<strong>Ketamina + Midazolam:</strong> Compatible a dosis estándar. Monitorizar.'},
+  {col:'red',  text:'<strong>Fenobarbital:</strong> Jeringa SEPARADA siempre. No mezclar con ningún otro fármaco en el mismo infusor.'},
+  {col:'red',text:'<strong>Ketorolaco + Morfina:</strong> NO mezclar con haloperidol, levomepromazina, midazolam ni morfina (FarmaElx 2014); vía exclusiva por riesgo de precipitación (GPC Huesca 2021; Scottish Palliative Care Guidelines). Ketorolaco en bomba o vía aparte, en SF 0,9 %.'},
+  {col:'amber',text:'<strong>Ketorolaco + Butilescopolamina:</strong> Sin datos publicados. No mezclar; vía aparte.'},
+  {col:'red',text:'<strong>Ketorolaco + Dexametasona:</strong> Precaución. Ambos pueden irritar la mucosa gástrica. Vigilar. Valorar vía separada.'},
+];
+
+const CONV_FACTORS={
+  morfina_oral:{factor:1,label:'Dosis oral 24h (mg)',tts:false},
+  morfina_sc:{factor:2,label:'Dosis SC 24h (mg)',tts:false},
+  morfina_iv:{factor:3,label:'Dosis IV 24h (mg)',tts:false},
+  oxicodona_oral:{factor:2,label:'Dosis oral 24h (mg)',tts:false},
+  fentanilo_tts:{factor:null,label:'Potencia parche (µg/h)',tts:true,ttsConv:d=>d*Motor.TTS_A_MORFINA},
+  buprenorfina_tts:{factor:null,label:'Potencia parche (µg/h)',tts:true,ttsConv:d=>d*1.7},
+  tramadol_oral:{factor:0.1,label:'Dosis oral 24h (mg)',tts:false},
+  tramadol_iv:{factor:0.15,label:'Dosis SC/IV 24h (mg)',tts:false},
+  tapentadol_oral:{factor:0.33,label:'Dosis oral 24h (mg)',tts:false},
+  hidromorfona_oral:{factor:5,label:'Dosis oral 24h (mg)',tts:false},
+  hidromorfona_sc:{factor:10,label:'Dosis SC 24h (mg)',tts:false},
+  metadona_oral:{factor:null,label:'Dosis oral 24h (mg)',tts:false,meta:true},
+};
+
+const RAMSAY=[
+  {n:1,desc:'Ansioso, agitado o inquieto',col:'var(--red)'},
+  {n:2,desc:'Tranquilo, cooperador y orientado',col:'var(--green)'},
+  {n:3,desc:'Responde solo a órdenes verbales',col:'var(--green)'},
+  {n:4,desc:'Respuesta rápida a estímulo físico ligero',col:'var(--amber)'},
+  {n:5,desc:'Respuesta lenta a estímulo físico',col:'var(--amber)'},
+  {n:6,desc:'Sin respuesta a estímulos',col:'var(--text3)'},
+];
+
+const catCls={opioide:'c-opioide',sedante:'c-sedante',antiem:'c-antiem',anticol:'c-anticol',antipsi:'c-antipsi',cortic:'c-cortic',aine:'c-aine',analg:'c-analg',hormonal:'c-hormonal'};
+
+let selInfusor='d24';
+let drugs=[];
+let toastT;
+
+document.addEventListener('DOMContentLoaded',()=>{
+  buildInfusorGrid();
+  buildDrugSelect();
+  buildDrugRef();
+  buildCompatTable();
+  buildCompatNotes();
+  buildRamsay();
+  addDrugById('morfina');
+  // Globitos
+  buildGlobitoRow();
+  buildDtree();
+  calcGlobito();
+  document.getElementById('gi-flujo').addEventListener('change',function(){
+    document.getElementById('gi-custom-flujo').style.display=this.value==='custom'?'block':'none';
+    calcGlobito();
+  });
+});
+
+function tab(id){
+  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('pane-'+id).classList.add('active');
+  document.getElementById('nb-'+id).classList.add('active');
+  window.scrollTo(0,0);
+}
+
+function buildInfusorGrid(){
+  const g=document.getElementById('infusor-grid');
+  g.innerHTML=INFUSORES.map(i=>`
+    <div class="infusor-tile ${i.id===selInfusor?'sel':''} ${i.longTerm?'lt-tile':''}" onclick="selInf('${i.id}')">
+      <div class="it-icon">${i.icon}</div>
+      <div class="it-name">${i.label}</div>
+      <div class="it-sub">${i.sub}</div>
+      ${i.longTerm?'<div style="font-size:8px;color:var(--amber);font-weight:700;margin-top:3px;letter-spacing:0.5px;">LARGA DURACIÓN</div>':''}
+    </div>`).join('');
+  const inf=INFUSORES.find(i=>i.id===selInfusor);
+  const d=document.getElementById('infusor-detail');
+  d.innerHTML=`<strong style="color:var(--teal)">${inf.label}</strong> · ${inf.sub}${inf.flujo?` · Flujo fijo: ${inf.flujo} ml/h`:' · Flujo programable'}${inf.vol?` · Vol: ${inf.vol} ml`:' · Introducir volumen'}
+  ${selInfusor==='custom'?`<div style="margin-top:8px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+    <div><label style="font-size:10px;color:var(--text3);font-weight:700;text-transform:uppercase;display:block;margin-bottom:4px;">Volumen (ml)</label><input type="number" id="custom-vol" value="100" min="10" max="500" oninput="recalcCustom()" style="width:100%;font-size:14px;background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--r2);color:var(--text);padding:8px 10px;-webkit-appearance:none;"></div>
+    <div><label style="font-size:10px;color:var(--text3);font-weight:700;text-transform:uppercase;display:block;margin-bottom:4px;">Flujo (ml/h)</label><input type="number" id="custom-flujo" value="2" min="0.5" max="20" step="0.5" oninput="recalcCustom()" style="width:100%;font-size:14px;background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--r2);color:var(--text);padding:8px 10px;-webkit-appearance:none;"></div>
+    <div><label style="font-size:10px;color:var(--text3);font-weight:700;text-transform:uppercase;display:block;margin-bottom:4px;">Duración infusión</label><div id="custom-dur-display" style="background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--r2);color:var(--teal);padding:8px 10px;font-size:14px;font-weight:700;text-align:center;">50 h</div></div>
+  </div>`:''}`;
+  if(inf.warning){
+    d.innerHTML+=`<div class="alert alert-amber" style="margin-top:8px;"><span class="alert-icon">⚠️</span><span>${inf.warning}</span></div>`;
+  }
+  d.classList.add('show');
+  syncDuracion();
+}
+const BOMBAS_DUR=['mckinley','perfusor','graseby'];
+function syncDuracion(){
+  const sel=document.getElementById('duracion'); if(!sel) return;
+  if(BOMBAS_DUR.includes(selInfusor)){
+    const prev=sel.value;
+    sel.innerHTML='<option value="12">12 horas</option><option value="24">24 horas</option><option value="48">48 horas</option>';
+    sel.value=['12','24','48'].includes(prev)?prev:'24';
+    sel.disabled=false;
+  } else {
+    const inf=INFUSORES.find(i=>i.id===selInfusor);
+    let dur=inf.dur;
+    if(selInfusor==='custom'){const v=parseFloat(document.getElementById('custom-vol')?.value)||100,f=parseFloat(document.getElementById('custom-flujo')?.value)||2;dur=+(v/f).toFixed(1);}
+    sel.innerHTML='<option value="'+dur+'">Fijada por el infusor: '+dur+' h</option>';
+    sel.disabled=true;
+  }
+}
+function selInf(id){
+  selInfusor=id;
+  buildInfusorGrid();
+  // Tras renderizar, activar el cálculo de duración si es custom
+  if(id==='custom') setTimeout(recalcCustom, 50);
+}
+
+function recalcCustom(){
+  var vol=parseFloat(document.getElementById('custom-vol')?.value)||100;
+  var flujo=parseFloat(document.getElementById('custom-flujo')?.value)||2;
+  var dur=(vol/flujo);
+  var durText=dur%1===0 ? dur+'h' : dur.toFixed(1)+'h';
+  var el=document.getElementById('custom-dur-display');
+  if(el) el.textContent=durText;
+  syncDuracion();
+}
+
+function buildDrugSelect(){
+  document.getElementById('drug-sel').innerHTML=DRUGS.map(d=>`<option value="${d.id}">${d.nombre} (${d.catLabel})</option>`).join('');
+}
+
+function addDrug(){addDrugById(document.getElementById('drug-sel').value);}
+function addDrugById(id){
+  if(drugs.find(x=>x.drug.id===id)){showToast(DRUGS.find(d=>d.id===id)?.nombre+' ya está en la mezcla');return;}
+  const d=DRUGS.find(d=>d.id===id);
+  if(!d)return;
+  // selConc: índice de presentación activa (0 = primera)
+  drugs.push({drug:d, dose:d.dInicial, selConc:0});
+  renderDrugList();
+}
+function removeDrug(id){
+  drugs=drugs.filter(x=>x.drug.id!==id);
+  renderDrugList();
+  document.getElementById('result-area').innerHTML='';
+}
+function updateDose(id,val){const item=drugs.find(x=>x.drug.id===id);if(item)item.dose=parseFloat(val)||0;}
+function updateSelConc(id,idx){const item=drugs.find(x=>x.drug.id===id);if(item){item.selConc=parseInt(idx);renderDrugList();}}
+
+function renderDrugList(){
+  const c=document.getElementById('drug-list');
+  if(!drugs.length){c.innerHTML=`<div class="empty"><div class="empty-icon">💉</div>Añade fármacos para calcular</div>`;return;}
+  c.innerHTML=drugs.map(({drug,dose,selConc})=>{
+    const hasPres=drug.presentaciones&&drug.presentaciones.length>1;
+    const pres=hasPres?drug.presentaciones[selConc||0]:null;
+    const concLabel=pres?pres.label:drug.ampola.split('|')[0].trim();
+    const presSelect=hasPres?`
+      <div class="field" style="grid-column:1/-1;margin-bottom:4px;">
+        <label>Presentación / Ampolla</label>
+        <select onchange="updateSelConc('${drug.id}',this.value)">
+          ${drug.presentaciones.map((p,i)=>`<option value="${i}" ${i===(selConc||0)?'selected':''}>${p.label}</option>`).join('')}
+        </select>
+      </div>`:'';
+    return `
+    <div class="drug-item">
+      <div class="di-top">
+        <div>
+          <div class="di-name">${drug.nombre}</div>
+          <div class="di-sub">${drug.via} · ${concLabel}</div>
+        </div>
+        <button class="di-remove" onclick="removeDrug('${drug.id}')">✕</button>
+      </div>
+      <div class="row2" style="align-items:center;flex-wrap:wrap;">
+        ${presSelect}
+        <div class="field">
+          <label>Dosis / 24h (${drug.unidad})</label>
+          <input type="number" value="${dose}" min="0" step="${step(drug)}" oninput="updateDose('${drug.id}',this.value)">
+        </div>
+        <div class="field">
+          <label>Rango orientativo</label>
+          <div class="range-pill">${drug.dMin}–${drug.dMax} ${drug.unidad}</div>
+        </div>
+      </div>
+      ${drug.id==='ketamina'?`<div id="ketamina-kg-hint" style="margin-top:8px;font-size:11px;padding:7px 10px;background:rgba(240,192,96,0.1);border-radius:var(--r3);border:1px solid rgba(240,192,96,0.25);color:var(--acc2);">⚖️ Inicio por peso: <span id="ketamina-kg-range">${(function(){const p=getPeso()||null;return p?`<strong>${Motor.ketaminaKg(p).min}–${Motor.ketaminaKg(p).max} mg/24h</strong> (inicio 1–2,5 mg/kg/24h × ${p} kg) · en la práctica ≈ 100 mg/24h · habitual 100–300 mg/24h`:'Introduce el peso para ver el inicio por kg';})()}</span><br>Solo por indicación y con supervisión de un especialista en dolor o paliativos. Si hace falta se sube 50–100 mg al día. Para empezar, usa la dosis de inicio de LOROS (1–2,5 mg/kg/24 h). El intervalo de FarmaElx (0,125–0,3 mg/kg/h, unos 3–7 mg/kg/24 h) es más alto; en esta app se interpreta como el rango hasta el que el especialista puede titular, no como dosis de inicio (criterio de la app; FarmaElx no lo especifica). A pesos habituales ese intervalo puede superar los 300 mg/24 h. Diluir en el mayor volumen posible de SF 0,9 % (irritante). La dosis IV es igual a la subcutánea.<details style="margin-top:5px;"><summary style="cursor:pointer;">Fuentes</summary><div style="margin-top:4px;line-height:1.5;">1. Quibell R, Fallon M, Mihalyo M, Twycross R, Wilcock A. «Ketamine». J Pain Symptom Manage 2015, DOI 10.1016/j.jpainsymman.2015.06.002, «Dose and use»: «prescription of ketamine as an analgesic should be restricted to specialists in pain or palliative care»; «Because ketamine is irritant, dilute to the largest volume possible, and consider the use of 0.9% saline as the diluent».<br>2. Feathers L, Waterhouse E, Clarke C. «Palliative Care Prescribing: Guidelines for the use of ketamine». LOROS, enero 2018, «Continuous Subcutaneous Infusion»: «Start at 1 to 2.5mg/kg/24hours. Typically 100 to 300mg over 24 hours. If necessary increase by 50-100mg daily».<br>3. Matoses Chirivella C et al. Guía de administración de medicamentos por vía subcutánea en cuidados paliativos (Guías FarmaElx, vol. 2, 2014; SEFH), ficha de ketamina, p. 36: «Dosis: 0.125-0.3mg/kg/h»; «Administrar bajo supervisión de un especialista»; «Dosis IV = dosis subcutánea». Mismo texto en Farm Hosp 2015;39(2):71-79, DOI 10.7399/fh.2015.39.2.7544, tabla 1.</div></details></div>`:''}
+    </div>`;
+  }).join('');
+}
+function getPeso(){return parseFloat(String(document.getElementById('peso').value||'').replace(',','.'));}
+function step(d){if(d.conc<0.1)return 0.05;if(d.dMax<10)return 0.25;if(d.dMax<50)return 1;return 5;}
+
+function updateKetaminaHint(){
+  const p=getPeso()||null;
+  const el=document.getElementById('ketamina-kg-range');
+  if(!el) return;
+  if(p){
+    const min=Motor.ketaminaKg(p).min;
+    const max=Motor.ketaminaKg(p).max;
+    el.innerHTML=`<strong>${min}–${max} mg/24h</strong> (inicio 1–2,5 mg/kg/24h × ${p} kg) · en la práctica ≈ 100 mg/24h · habitual 100–300 mg/24h`;
+  } else {
+    el.textContent='Introduce el peso para ver el inicio por kg';
+  }
+}
+
+function calculate(){
+  if(!drugs.length){showToast('Añade al menos un fármaco');return;}
+  const inf=INFUSORES.find(i=>i.id===selInfusor);
+  const diluente=document.getElementById('diluyente').value;
+  const peso=getPeso()||null;
+  const r=Motor.calcMezcla({
+    infusorId:selInfusor,diluente:diluente,drugs:drugs,
+    durBomba:document.getElementById('duracion').value,
+    customVol:document.getElementById('custom-vol')?.value,
+    customFlujo:document.getElementById('custom-flujo')?.value
+  });
+  if(selInfusor==='custom'){inf.flujo=r.inf.flujo;inf.dur=r.inf.dur;}   // conserva el comportamiento anterior
+  renderResult({results:r.results,volTotal:r.volTotal,totalVol:r.totalVol,volDil:r.volDil,flujo:r.flujo,inf:inf,infDur:r.infDur,alerts:r.alerts,diluente:diluente,peso:peso,subTxt:r.subTxt});
+}
+
+// Mapa id → índice en la matriz de compatibilidad
+const CM_ID_MAP={
+  morfina:0, midazolam:1, haloperidol:2, buscapina:3,
+  levomepromazina:4, dexametasona:5, ketamina:6,
+  metoclopramida:7, fenobarbital:8, ketorolaco:9
+};
+
+// Pares fuera de la matriz con compatibilidad publicada (FarmaElx 2014; GPC Huesca 2021; GPC Ministerio 2021, anexo 9)
+const PAIR_OK={};
+['buscapina','dexametasona','haloperidol','ketamina','levomepromazina','metoclopramida','midazolam','octreotida'].forEach(x=>{PAIR_OK['fentanilo|'+x]=1;});
+['buscapina','haloperidol','metoclopramida','midazolam'].forEach(x=>{PAIR_OK['tramadol|'+x]=1;});
+PAIR_OK['octreotida|buscapina']=1;
+function checkCompat(drugArr){
+  const al=[];
+  const idxs=drugArr.map(d=>CM_ID_MAP[d.id]??-1);
+  for(let a=0;a<idxs.length;a++){for(let b=a+1;b<idxs.length;b++){
+    if(idxs[a]<0||idxs[b]<0){
+      const ia=drugArr[a].id, ib=drugArr[b].id;
+      const key=ia+'|'+ib, key2=ib+'|'+ia;
+      if(PAIR_OK[key]||PAIR_OK[key2])continue;
+      if(ia==='dexketoprofeno'||ib==='dexketoprofeno'){al.push({type:'red',msg:`Dexketoprofeno muy irritante: NO MEZCLAR (GPC Ministerio 2021, anexo 9) — ${drugArr[a].nombre} + ${drugArr[b].nombre}`});continue;}
+      al.push({type:'amber',msg:`Sin datos de compatibilidad: ${drugArr[a].nombre} + ${drugArr[b].nombre} — NO MEZCLAR sin fuente; usar vía/jeringa separada`});
+      continue;
+    }
+    const r=CM[idxs[a]][idxs[b]];
+    if(r==='E')al.push({type:'red',  msg:`INCOMPATIBILIDAD QUÍMICA: ${CM_NAMES[idxs[a]]} + ${CM_NAMES[idxs[b]]} — NO MEZCLAR`});
+    else if(r==='W')al.push({type:'amber',msg:`Precaución: ${CM_NAMES[idxs[a]]} + ${CM_NAMES[idxs[b]]} — verificar concentraciones`});
+  }}
+  const ids=drugArr.map(d=>d.id);
+  if(ids.includes('octreotida')&&ids.length>1)al.push({type:'blue',msg:'Octreótido: documentada como mezcla triple en el anexo 9 de la GPC del SNS (p. 159); FarmaElx 2014 (p. 43) y la GPC de Huesca 2021 (p. 54) recomiendan no mezclar octreótido con otros fármacos.'});
+  return al;
+}
+
+function renderResult({results,volTotal,totalVol,volDil,flujo,inf,infDur,alerts,diluente,peso,subTxt}){
+  const ra=document.getElementById('result-area');
+  const today=new Date().toLocaleDateString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric'});
+  const time=new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+  const ok=volDil>=0;
+  const hasErr=alerts.some(a=>a.type==='red');
+  const hasWarn=alerts.some(a=>a.type==='amber');
+  const si=hasErr?'🔴':hasWarn?'🟡':'🟢';
+
+  const drugsHTML=results.map(r=>{
+    const presLabel=r.pres?` · <span style="color:var(--amber);font-size:10px;">${r.pres.label}</span>`:'';
+    const ampsHTML=r.numAmps
+      ? `<div class="rdr-amps">≈ ${r.numAmps} amp${r.ampDesc?' ('+r.ampDesc+')':''}</div>`
+      : '';
+    return `
+    <div class="rdr-row">
+      <div class="rdr-left">
+        <div class="rdr-name">${r.drug.nombre}</div>
+        <div class="rdr-detail">
+          ${r.doseInf.toFixed(2)} ${r.drug.unidad}/${infDur}h · ${r.concActiva} ${r.drug.unidad}/ml${presLabel} · ${r.drug.via}
+        </div>
+      </div>
+      <div class="rdr-right">
+        <div class="rdr-vol">${r.vol.toFixed(2)}</div>
+        <div class="rdr-unit">ml</div>
+        ${ampsHTML}
+      </div>
+    </div>`;
+  }).join('');
+
+  const aHTML=alerts.length
+    ?alerts.map(a=>`<div class="alert alert-${a.type}"><span class="alert-icon">${a.type==='red'?'⛔':a.type==='amber'?'⚠️':a.type==='blue'?'ℹ️':'✅'}</span><span>${a.msg}</span></div>`).join('')
+    :`<div class="alert alert-green"><span class="alert-icon">✅</span><span>Sin incompatibilidades detectadas. Verificar siempre en clínica.</span></div>`;
+
+  const overflow=!ok?`<div class="alert alert-red"><span class="alert-icon">⛔</span><span>Vol. fármacos (${totalVol.toFixed(1)} ml) supera capacidad del infusor (${volTotal} ml). Selecciona infusor mayor o reduce dosis.</span></div>`:'';
+
+  ra.innerHTML=`
+    <div class="print-header">
+      <div><strong>Area-IV Paliativos · Asturias</strong><br><small>Infusión parenteral paliativa</small></div>
+      <div style="text-align:right"><strong>${today} ${time}</strong>${peso?`<br>Peso: ${peso} kg`:''}</div>
+    </div>
+    <div class="result-box">
+      <div class="result-header">
+        <span style="font-size:16px;">${si}</span>
+        <div class="result-title">Prescripción Infusor · ${inf.label}</div>
+        <div class="result-meta">${today}<br>${time}</div>
+      </div>
+      <div class="result-body">
+        <div style="font-size:11px;color:var(--text3);background:rgba(255,255,255,0.03);border-radius:6px;padding:8px 10px;border:1px solid rgba(255,255,255,0.06);">
+          📦 <strong style="color:var(--text2)">${inf.label}</strong> · ${subTxt} ·
+          Flujo: ${inf.flujo?`${inf.flujo} ml/h (fijo)`:`${flujo.toFixed(1)} ml/h (programar)`} ·
+          Diluyente: <strong style="color:var(--text2)">${diluente}</strong>
+          ${peso?` · Peso: <strong style="color:var(--text2)">${peso} kg`+`</strong>`:''}
+        </div>
+        ${drugsHTML}
+        <hr class="result-sep">
+        <div class="sum-row"><span class="lbl">Total fármacos</span><span class="val">${totalVol.toFixed(2)} ml</span></div>
+        <div class="sum-row hl"><span class="lbl">💧 ${diluente} a añadir</span><span class="val">${ok?volDil.toFixed(2):'⚠️ Exceso'} ml</span></div>
+        <div class="sum-row big" style="margin-top:4px;"><span class="lbl">Volumen total infusor</span><span class="val">${volTotal} ml</span></div>
+        <div class="sum-row" style="margin-top:2px;"><span class="lbl" style="color:var(--text3)">Velocidad infusión</span><span class="val" style="color:var(--text2)">${inf.flujo?`${inf.flujo} ml/h FIJO`:`${flujo.toFixed(1)} ml/h PROGRAMAR`}</span></div>
+        <hr class="result-sep">
+        ${overflow}${aHTML}
+        <hr class="result-sep">
+        <div class="prep-steps">
+          <strong>Instrucciones de preparación:</strong><br>
+          1. Lavado de manos. Técnica aséptica.<br>
+          2. Extraer cada fármaco en jeringa individual según volumen indicado.<br>
+          3. Cargar en el infusor. Añadir <strong>${diluente}</strong> hasta completar <strong>${volTotal} ml</strong>.<br>
+          4. Agitar suavemente. Verificar ausencia de precipitado o turbidez.<br>
+          5. ${inf.flujo?`Infusor elastomérico: flujo fijo ${inf.flujo} ml/h. No requiere programación.`:`Programar bomba: ${flujo.toFixed(1)} ml/h · duración ${infDur}h.`}<br>
+          6. <strong>Etiqueta obligatoria:</strong> Paciente · Fármacos y dosis · Volumen · Velocidad · Fecha/hora · Profesional.<br>
+          7. Conservar refrigerado (2–8°C) hasta uso. Desechar resto no utilizado tras ${infDur}h.
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-outline" onclick="window.print()" style="margin-top:4px;">🖨️ Imprimir / Guardar PDF</button>`;
+
+  setTimeout(()=>ra.scrollIntoView({behavior:'smooth',block:'start'}),80);
+}
+
+const disp05=x=>Math.round(x*2)/2;
+function runConverter(){
+  const type=document.getElementById('conv-drug').value;
+  const rawDose=parseFloat(document.getElementById('conv-dose').value);
+  const cf=CONV_FACTORS[type];
+  document.getElementById('conv-dose-label').textContent=cf.label;
+  const cr=document.getElementById('conv-result');
+  if(!rawDose||rawDose<=0){cr.innerHTML='';return;}
+  if(cf.meta){cr.innerHTML='<div class="alert alert-red"><span class="alert-icon">⛔</span><span><strong>Metadona: sin conversión automática.</strong> El ratio (1:4 a 1:12) depende de la dosis de morfina previa y de la tolerancia, y no es simétrico entre morfina→metadona y metadona→morfina. La rotación requiere pauta individualizada (equipo de paliativos / dolor).</span></div><div class="conv-box"><div class="conv-title">Referencia para el especialista</div><table class="eq-table"><thead><tr><th>Morfina oral previa</th><th>Ratio morfina : metadona</th></tr></thead><tbody><tr><td>30–90 mg/día</td><td>4 : 1</td></tr><tr><td>90–300 mg/día</td><td>8 : 1</td></tr><tr><td>&gt;300 mg/día</td><td>12 : 1</td></tr></tbody></table><div style="font-size:11px;color:var(--text3);margin-top:6px;line-height:1.6;">Método de Ripamonti (SEOM): dosis repartida cada 8 h, rescate 1/6, ajuste cada 72 h. Solo referencia: la app no calcula la dosis.</div></div>';return;}
+  const cv=Motor.convertir(type,rawDose);
+  const me=cv.me;
+  const rows=cv.rows;
+  const fam=type.startsWith('morfina');
+  const redBox=`<div class="conv-box" style="border-color:rgba(240,192,96,0.5);">
+      <div class="conv-title">Dosis de inicio sugerida al rotar (−25 a −30 %)</div>
+      ${fam?'':`<div class="conv-row"><span class="conv-lbl">Morfina SC / 24h</span><span><span class="conv-val">${cv.rot.mSC[0].toFixed(1)}–${cv.rot.mSC[1].toFixed(1)}</span><span class="conv-unit">mg</span></span></div>`}
+      <div class="conv-row"><span class="conv-lbl">Fentanilo SC / 24h</span><span><span class="conv-val">${Math.round(cv.rot.fent[0])}–${Math.round(cv.rot.fent[1])}</span><span class="conv-unit">µg</span></span></div>
+      <div style="font-size:11px;color:var(--text3);margin-top:6px;line-height:1.6;">Tolerancia cruzada incompleta: cubrir las primeras 12–24 h sobre todo con rescates y titular después.</div>
+    </div>`;
+  const ttsAlert=type==='fentanilo_tts'?`<div class="alert alert-amber" style="margin-top:6px;"><span class="alert-icon">⚠️</span><span>Al retirar el parche, el fentanilo en sangre tarda al menos 20 h en bajar a la mitad: cambio gradual, empezar con dosis baja y cubrir las primeras 12–24 h sobre todo con rescates. No usar nunca la liberación del parche (µg/h × 24) como dosis de inicio.</span></div>`:'';
+  cr.innerHTML=`
+    <div class="conv-box">
+      <div class="conv-title">≡ Equivalencias (100 %, sin reducir)</div>
+      ${rows.map(r=>`<div class="conv-row">
+        <span class="conv-lbl">${r.label}${r.note?` <span style="font-size:10px;opacity:0.7">${r.note}</span>`:''}</span>
+        <span><span class="conv-val">${isNaN(r.val)?'—':r.noDec?r.val:(r.r05?disp05(r.val):r.val).toFixed(1)}</span><span class="conv-unit">${r.unit}</span></span>
+      </div>`).join('')}
+    </div>
+    ${redBox}${ttsAlert}
+    <button class="btn btn-ghost btn-sm" style="margin-top:8px;width:auto;" onclick="applyConv(${me},${fam?0:1})">➕ Aplicar morfina SC en calculadora${fam?'':' (−25 %)'}</button>`;
+}
+
+function applyConv(me,rot){
+  const sc=parseFloat((me*0.5*(rot?0.75:1)).toFixed(1));
+  const ex=drugs.find(x=>x.drug.id==='morfina');
+  if(ex){ex.dose=sc;renderDrugList();}
+  else{addDrugById('morfina');setTimeout(()=>{const i=drugs.find(x=>x.drug.id==='morfina');if(i){i.dose=sc;renderDrugList();}},50);}
+  tab('calc');
+  showToast(`Morfina SC ${sc} mg/24h aplicada${rot?' (−25 %)':''}`);
+}
+
+function calcRescues(){
+  const d=parseFloat(document.getElementById('resc-dose').value);
+  const c=document.getElementById('resc-result');
+  if(!d||d<=0){c.innerHTML='';return;}
+  const rq=Motor.rescates(d);
+  c.innerHTML=`
+    <div class="conv-box">
+      <div class="conv-title">Rescates calculados</div>
+      <div class="conv-row"><span class="conv-lbl">Rescate oral (1/6)</span><span><span class="conv-val">${rq.oral.toFixed(1)}</span><span class="conv-unit">mg morfina oral</span></span></div>
+      <div class="conv-row"><span class="conv-lbl">Rescate SC (1/6)</span><span><span class="conv-val">${rq.sc.toFixed(1)}</span><span class="conv-unit">mg morfina SC</span></span></div>
+      <div class="conv-row"><span class="conv-lbl">Rescate IV (1/6 de la dosis IV)</span><span><span class="conv-val">${disp05(rq.iv).toFixed(1)}</span><span class="conv-unit">mg morfina IV</span></span></div>
+    </div>
+    <div style="font-size:11px;color:var(--text3);margin-top:6px;">Si >3 rescates/24h → incrementar dosis diaria 30–50%.<br>Rescate IV = 1/6 de la dosis diaria IV (la dosis diaria debe estar ya en equivalentes IV). En paciente frágil, mayor o con insuficiencia renal puede usarse 1/10.</div>`;
+}
+
+function calcSed(){
+  const d=parseFloat(document.getElementById('sed-induct').value);
+  const c=document.getElementById('sed-result');
+  if(!d||d<=0){c.innerHTML='';return;}
+  const sd=Motor.sedacion(d);
+  const mant=sd.mant;
+  c.innerHTML=`
+    <div class="conv-box">
+      <div class="conv-title">Midazolam sedación — resultado</div>
+      <div class="conv-row"><span class="conv-lbl">Dosis de inducción final</span><span><span class="conv-val">${d}</span><span class="conv-unit">mg SC</span></span></div>
+      <div class="conv-row"><span class="conv-lbl">Infusión 24h (inducción final ×6)</span><span><span class="conv-val">${mant}</span><span class="conv-unit">mg/24h</span></span></div>
+      <div class="conv-row"><span class="conv-lbl">Velocidad (mg/h)</span><span><span class="conv-val">${sd.vel.toFixed(2)}</span><span class="conv-unit">mg/h</span></span></div>
+      <div class="conv-row"><span class="conv-lbl">Rescate (1/6 de dosis 24h)</span><span><span class="conv-val">${sd.rescate.toFixed(1)}</span><span class="conv-unit">mg SC</span></span></div>
+    </div>
+    ${sd.aviso?`<div class="alert alert-amber" style="margin-top:6px;"><span class="alert-icon">⚠️</span><span>${sd.aviso==='max'?'Más de 240 mg/24h: asociar levomepromazina (Guía Asturias 2025).':'Desde 160 mg/24h puede haber agitación paradójica. Si se necesitan más de 240 mg, asociar levomepromazina.'}</span></div>`:''}
+    <button class="btn btn-ghost btn-sm" style="margin-top:8px;width:auto;" onclick="applySedMidaz(${mant})">➕ Aplicar en calculadora</button>`;
+}
+function applySedMidaz(dose){
+  const ex=drugs.find(x=>x.drug.id==='midazolam');
+  if(ex){ex.dose=dose;renderDrugList();}
+  else{addDrugById('midazolam');setTimeout(()=>{const i=drugs.find(x=>x.drug.id==='midazolam');if(i){i.dose=dose;renderDrugList();}},50);}
+  tab('calc');showToast(`Midazolam ${dose} mg/24h aplicado`);
+}
+
+function buildDrugRef(){
+  document.getElementById('drug-ref-list').innerHTML=DRUGS.map(d=>`
+    <div class="drug-ref">
+      <div class="dr-head" onclick="toggleRef('dr-${d.id}')">
+        <div style="flex:1;min-width:0;"><div class="dr-name">${d.nombre}</div><div class="dr-trade">${d.comercial}</div></div>
+        <span class="cat-pill ${catCls[d.cat]||''}">${d.catLabel}</span>
+      </div>
+      <div class="dr-body" id="dr-${d.id}">
+        <div class="dr-body-inner">
+          <div class="info-grid">
+            <div class="ig-k">Presentación</div><div class="ig-v">${d.ampola}</div>
+            <div class="ig-k">Concentración</div><div class="ig-v">${d.conc} ${d.unidad}/ml</div>
+            <div class="ig-k">Vía</div><div class="ig-v">${d.via}</div>
+            <div class="ig-k">Dosis / 24h</div><div class="ig-v">${d.dMin}–${d.dMax} ${d.unidad}</div>
+            ${Object.entries(d.ficha||{}).map(([k,v])=>`<div class="ig-k">${k}</div><div class="ig-v">${v}</div>`).join('')}
+            <div class="ig-k">Notas</div><div class="ig-v">${d.notas}</div>
+            <div class="ig-k">Insuf. renal</div><div class="ig-v">${d.renal||'—'}</div>
+            <div class="ig-k">SF compatible</div><div class="ig-v">${d.sfOk?'✅ Sí':'❌ No'}</div>
+            <div class="ig-k">SG5% compatible</div><div class="ig-v">${d.sg5Ok?'✅ Sí':'⚠️ No recomendado'}</div>
+          </div>
+          <button class="btn btn-add btn-sm" style="margin-top:10px;width:100%;" onclick="addFromRef('${d.id}')">➕ Añadir a calculadora</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+function toggleRef(id){document.getElementById(id).classList.toggle('open');}
+function addFromRef(id){addDrugById(id);tab('calc');setTimeout(()=>document.getElementById('drug-list').scrollIntoView({behavior:'smooth'}),200);}
+
+function buildCompatTable(){
+  const abbr=['Morf','Midaz','Halo','Busc','Levom','Dexa','Keta','Metoclo','Fenob','Ketor'];
+  let h=`<thead><tr><th>Fármaco</th>${abbr.map(a=>`<th>${a}</th>`).join('')}</tr></thead><tbody>`;
+  CM.forEach((row,i)=>{
+    h+=`<tr><td>${CM_NAMES[i]}</td>`;
+    row.forEach(c=>{const cl=c==='O'?'co':c==='W'?'cw':c==='E'?'ce':'cn';const s=c==='O'?'✓':c==='W'?'⚠':c==='E'?'✗':'—';h+=`<td class="${cl}">${s}</td>`;});
+    h+='</tr>';
+  });
+  h+='</tbody>';
+  document.getElementById('compat-tbl').innerHTML=h;
+}
+function buildCompatNotes(){
+  document.getElementById('compat-notes').innerHTML=COMPAT_NOTES.map(n=>`
+    <div class="alert alert-${n.col}"><span class="alert-icon">${n.col==='red'?'⛔':n.col==='amber'?'⚠️':'✅'}</span><span>${n.text}</span></div>`).join('');
+}
+function buildRamsay(){
+  document.getElementById('ramsay-list').innerHTML=RAMSAY.map(r=>`
+    <div class="ramsay-item">
+      <span class="ramsay-num" style="color:${r.col}">${r.n}</span>
+      <span class="ramsay-desc">${r.desc}</span>
+    </div>`).join('');
+}
+
+/* ═══ GUÍA GLOBITOS ═══ */
+
+function calcGlobito(){
+  const h=parseInt(document.getElementById('gi-horas').value)||24;
+  const sel=document.getElementById('gi-flujo').value;
+  let flujo;
+  if(sel==='custom'){
+    flujo=parseFloat(document.getElementById('gi-flujo-val')?.value)||null;
+    if(!flujo){document.getElementById('gi-result').innerHTML='<div style="font-size:12px;color:var(--text3);text-align:center;padding:8px;">Introduce el caudal personalizado</div>';return;}
+  } else {
+    flujo=parseFloat(sel);
+  }
+  const g=Motor.globito(flujo,h);
+  const volCarga=g.volCarga;
+
+  // Alertas de caudal
+  let caudalAlerta='';
+  if(g.caudal==='red') caudalAlerta=`<div class="alert alert-red" style="margin-top:8px;"><span class="alert-icon">⛔</span><span>Caudal ${flujo} ml/h excede 10 ml/h. Riesgo de sobrecarga hídrica en pacientes frágiles.</span></div>`;
+  else if(g.caudal==='amber') caudalAlerta=`<div class="alert alert-amber" style="margin-top:8px;"><span class="alert-icon">⚠️</span><span>Caudal ${flujo} ml/h inferior a 1 ml/h. Riesgo de obstrucción del catéter. Vigilar permeabilidad.</span></div>`;
+
+  let infRec='';
+  const matchInf=g.match;
+  if(matchInf){
+    const dur=g.dur;
+    const ok=g.ok;
+    infRec=`<div style="font-size:11px;color:var(--text3);margin-top:6px;">ℹ️ ${matchInf.label} a ${flujo} ml/h → dura exactamente <strong style="color:${ok?'var(--green)':'var(--amber)'}">${dur}h</strong> lleno al 100%.${g.excede?` Vol. necesario (${volCarga} ml) supera capacidad → usa infusor mayor o reduce duración.`:''}</div>`;
+    if(g.llenado){
+      const pct=g.pct;
+      infRec+=g.llenado==='baxter'
+        ?`<div class="alert alert-amber" style="margin-top:6px;"><span class="alert-icon">⚠️</span><span><strong>Infusor Baxter: volumen mínimo de llenado.</strong> Llenado de ${volCarga.toFixed(0)} ml = ${pct} % del volumen nominal (${matchInf.vol} ml). No llenar por debajo del volumen mínimo rotulado en la carcasa (90 % del nominal; en el LV2, LV5 o LV10 de 240 ml, 216 ml): si va menos lleno, infunde más rápido y se vacía antes. Otros modelos tienen su propio mínimo: mirar su ficha.<details style="margin-top:6px;font-size:10.5px;"><summary style="cursor:pointer;">Fuentes</summary><div style="margin-top:4px;line-height:1.5;">1. BC Cancer Pharmacy, «Pharmacy FAQ: Infusor Selection», preg. 2 y tabla: «Minimum Volume 216 mL. Defined as the minimum fill volume (90% of the nominal volume) recommended to allow 5 mL/hour flow rate».<br>2. Baxter Canada, «Elastomerics Clinician Guide» (rev. nov. 2023), apdo. 5 «The impact of fill volume» (p. 4): «Filling under the minimum fill volume will result in a faster infusion rate and decreased delivery time. Do not fill with less than the minimum fill volume».</div></details></span></div>`
+        :`<div class="alert alert-amber" style="margin-top:6px;"><span class="alert-icon">⚠️</span><span>Llenado de ${volCarga.toFixed(0)} ml = ${pct} % de la capacidad nominal (${matchInf.vol} ml). Un infusor poco lleno puede infundir más rápido: comprobar el llenado mínimo en la ficha del modelo.</span></div>`;
+    }
+    if(matchInf.longTerm){
+      infRec+=`<div class="alert alert-amber" style="margin-top:6px;"><span class="alert-icon">⚠️</span><span>Easypump LT: caudal fijado de fábrica. Solo para pauta estable. Mezcla debe ser estable 120h. No usar en sedación activa.</span></div>`;
+    }
+  }
+
+  const volValor=volCarga.toFixed(0);
+  const valCls=flujo>10||flujo<1?'err':volCarga>100?'warn':'';
+
+  document.getElementById('gi-result').innerHTML=`
+    <div class="gi-result-row"><span class="gi-result-lbl">Duración deseada</span><span class="gi-result-val">${h} h</span></div>
+    <div class="gi-result-row"><span class="gi-result-lbl">Caudal del infusor</span><span class="gi-result-val ${flujo>10||flujo<1?'err':''}">${flujo} ml/h</span></div>
+    <div class="gi-result-row"><span class="gi-result-lbl">📦 Volumen a cargar</span><span class="gi-result-val ${valCls}" style="font-size:20px;">${volValor} ml</span></div>
+    <div class="gi-result-row"><span class="gi-result-lbl">Flujo horario real</span><span class="gi-result-val">${flujo} ml/h</span></div>
+    ${infRec}
+    ${caudalAlerta}
+  `;
+}
+
+/* ═══ GLOBITOS VISUALES ═══ */
+const GLOBOS=[
+  {id:'lleno',  label:'Lleno',    badge:'Normal al inicio',   color:'#3b8fdc', fill:0.92, msg:'<strong style="color:var(--teal)">Estado normal al inicio.</strong> El globo está a máxima expansión. La presión interna empuja el fluido a través del catéter al ritmo de diseño del infusor.'},
+  {id:'medio',  label:'A medias', badge:'Avance normal',       color:'#2dd4bf', fill:0.5,  msg:'<strong style="color:var(--teal)">Avance correcto.</strong> El globo se va aplanando progresivamente. Es la señal de que la infusión está funcionando bien. Verificar que el ritmo de vaciado coincide con el tiempo esperado.'},
+  {id:'plano',  label:'Plano',    badge:'Infusión completada', color:'#22c55e', fill:0.08, msg:'<strong style="color:var(--green)">Infusión completada.</strong> El globo está vacío. Retirar o cambiar según la pauta. Si se ha vaciado antes de lo esperado: puede haber habido infusión más rápida de lo previsto, fuga o error de preparación.'},
+  {id:'rapido', label:'Rápido',   badge:'⚠️ Se vacía antes',   color:'#f59e0b', fill:0.2,  msg:'<strong style="color:var(--amber)">Atención: se vacía más rápido de lo previsto.</strong> Causas posibles: temperatura ambiental alta (acelera el flujo elastomérico), fuga en la conexión, catéter mal posicionado (intravascular en vez de SC). Comprobar conexiones y valorar cambio de vía.'},
+  {id:'obst',   label:'Parado',   badge:'⛔ Posible obstrucción',color:'#ef4444',fill:0.85, msg:'<strong style="color:var(--red)">Posible obstrucción o problema de vía.</strong> El globo no se aplana en el tiempo esperado. Causas: catéter obstruido (cristalización, coágulo), acodamiento del tubo, posición incorrecta, nudo en el tubo. Comprobar el catéter, permeabilidad y considerar recambio.'},
+];
+
+function buildGlobitoRow(){
+  const row=document.getElementById('globito-row');
+  row.innerHTML=GLOBOS.map(g=>{
+    const ry=28+(26*(1-g.fill));
+    const rh=52*g.fill;
+    const srx=10*g.fill+4;
+    const brillo=(0.12*g.fill).toFixed(3);
+    const clr=lighten(g.color);
+    return `<div class="globito" onclick="showGlobitoInfo('${g.id}')">
+      <svg class="globo-svg" width="52" height="70" viewBox="0 0 52 70">
+        <defs>
+          <radialGradient id="grad-${g.id}" cx="38%" cy="30%">
+            <stop offset="0%" stop-color="${clr}" stop-opacity="${g.fill}"/>
+            <stop offset="100%" stop-color="${g.color}" stop-opacity="${(g.fill*0.85).toFixed(2)}"/>
+          </radialGradient>
+          <clipPath id="clip-${g.id}">
+            <ellipse cx="26" cy="28" rx="22" ry="26"/>
+          </clipPath>
+        </defs>
+        <ellipse cx="26" cy="63" rx="${srx.toFixed(1)}" ry="3" fill="rgba(0,0,0,0.18)"/>
+        <ellipse cx="26" cy="28" rx="22" ry="26" fill="rgba(255,255,255,0.04)" stroke="${g.color}" stroke-width="1.5" stroke-opacity="0.4"/>
+        <rect x="4" y="${ry.toFixed(1)}" width="44" height="${rh.toFixed(1)}" clip-path="url(#clip-${g.id})" fill="url(#grad-${g.id})"/>
+        <ellipse cx="19" cy="18" rx="5" ry="7" fill="rgba(255,255,255,${brillo})"/>
+        <path d="M24 54 Q26 58 28 54" stroke="${g.color}" stroke-width="1.5" fill="none" stroke-opacity="0.6"/>
+        <line x1="26" y1="56" x2="26" y2="66" stroke="${g.color}" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="2,2"/>
+      </svg>
+      <div class="globo-label">${g.label}</div>
+      <div class="globo-badge">${g.badge}</div>
+    </div>`;
+  }).join('');
+}
+
+function lighten(hex){
+  const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);
+  return `rgb(${Math.min(255,r+60)},${Math.min(255,g+60)},${Math.min(255,b+60)})`;
+}
+
+let activeGlobo=null;
+function showGlobitoInfo(id){
+  const g=GLOBOS.find(x=>x.id===id);
+  const box=document.getElementById('globito-info');
+  if(activeGlobo===id){box.style.display='none';activeGlobo=null;return;}
+  activeGlobo=id;
+  box.style.display='block';
+  box.innerHTML=`<div class="alert" style="background:rgba(${hexToRgb(g.color)},0.1);border-left:3px solid ${g.color};border-radius:var(--r2);padding:10px 12px;font-size:12px;color:var(--text2);line-height:1.65;">
+    <span style="font-size:16px;flex-shrink:0;">🫧</span>
+    <span>${g.msg}</span>
+  </div>`;
+}
+function hexToRgb(hex){
+  const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);
+  return `${r},${g},${b}`;
+}
+
+/* ═══ ÁRBOL DE DECISIÓN ═══ */
+const DTREE=[
+  {id:'q1',text:'¿El paciente está estable (dosis sin cambiar en 48h)?',opts:[{label:'Sí, estable',val:'estable'},{label:'No, dosis cambiando',val:'inestable'}]},
+  {id:'q2',text:'¿El paciente está en domicilio?',opts:[{label:'Sí, domicilio',val:'domicilio'},{label:'No, hospital/residencia',val:'hospital'}]},
+  {id:'q3',text:'¿La mezcla incluye fármacos inestables? (haloperidol, levomepromazina, ketamina)',opts:[{label:'Sí',val:'inestable_mix'},{label:'No (morfina + buscapina)',val:'estable_mix'}]},
+];
+
+const DTREE_RECS={
+  'inestable':{
+    icon:'⏱️',
+    title:'Recomendación: bomba de jeringa 24 h',
+    text:'Con dosis en ajuste activo, la mejor opción es la <strong>bomba de jeringa a 24 h</strong>: permite cambiar el ritmo sin tirar la mezcla. Alternativa: <strong>infusor de 24 h (48 ml · 2 ml/h)</strong>, sabiendo que cada ajuste obliga a cambiar el dispositivo.',
+    extra:'Con el elastomérico puesto no se puede cambiar ni la medicación ni el ritmo. Caudales >3 ml/h quedan fuera de la recomendación ACIS (algunos autores admiten 5–7 ml/h).'
+  },
+  'estable+domicilio+inestable_mix':{
+    icon:'🏠',
+    title:'Recomendación: infusor de 24 h',
+    text:'Paciente estable en domicilio pero con mezcla compleja. Preferir <strong>infusor de 24 h (48 ml · 2 ml/h)</strong> o bomba de jeringa 24 h. La inestabilidad de algunos fármacos limita el tiempo de infusión seguro.',
+    extra:'Cambiar cada 24 h como máximo. Conservar en frío hasta colocación.'
+  },
+  'estable+domicilio+estable_mix':{
+    icon:'🏡',
+    title:'Recomendación: Infusor de 48–72h',
+    text:'Paciente estable en domicilio con mezcla segura. infusor <strong>Baxter LV5 (5 ml/h · 240 ml · 48 h)</strong> si la mezcla es estable 48 h. El LV2 (120 h) supera las 72 h de estabilidad que indica la app, y cargarlo con 96 ml queda por debajo de su mínimo de 216 ml. Reduce visitas de enfermería y mejora calidad de vida familiar.',
+    extra:'Mezcla morfina + buscapina estable hasta 72h a 2–8°C. Enseñar a familia a vigilar el globo.'
+  },
+  'estable+hospital+inestable_mix':{
+    icon:'🏥',
+    title:'Recomendación: Bomba de jeringa o 24h',
+    text:'En entorno hospitalario con mezcla compleja, valorar <strong>McKinley T34 o Perfusor</strong> (mayor control de caudal y alarmas). Si elastomérico, máx 24h.',
+    extra:'Las bombas de jeringa permiten ajustar caudal en tiempo real, ideal si dosis inestables.'
+  },
+  'estable+hospital+estable_mix':{
+    icon:'🏥',
+    title:'Recomendación: 48h o bomba de jeringa',
+    text:'En hospital con mezcla estable, tanto <strong>elastomérico (Baxter LV2, 50 h)</strong> como <strong>bomba de jeringa</strong> son válidos. Elegir según disponibilidad y preferencia del equipo.',
+    extra:'Con bomba de jeringa se puede ajustar caudal y añadir bolos de rescate desde la misma bomba.'
+  },
+};
+
+let dtreeAnswers={};
+function buildDtree(){
+  const c=document.getElementById('dtree-container');
+  c.innerHTML=DTREE.map(q=>`
+    <div class="dtree-q" id="dq-${q.id}">
+      <div class="dtree-q-text">${q.text}</div>
+      <div class="dtree-opts">
+        ${q.opts.map(o=>`<div class="dtree-opt" id="do-${q.id}-${o.val}" onclick="dtreeSelect('${q.id}','${o.val}')">
+          <div class="dot"></div>${o.label}
+        </div>`).join('')}
+      </div>
+    </div>`).join('');
+}
+
+function dtreeSelect(qid,val){
+  // Marcar seleccionada
+  const q=DTREE.find(x=>x.id===qid);
+  q.opts.forEach(o=>{
+    const el=document.getElementById(`do-${qid}-${o.val}`);
+    el.classList.toggle('sel',o.val===val);
+  });
+  dtreeAnswers[qid]=val;
+
+  // Calcular recomendación
+  const q1=dtreeAnswers['q1'],q2=dtreeAnswers['q2'],q3=dtreeAnswers['q3'];
+  let recKey=null;
+  if(q1==='inestable') recKey='inestable';
+  else if(q1==='estable'&&q2&&q3) recKey=`estable+${q2}+${q3}`;
+
+  const recBox=document.getElementById('dtree-rec');
+  if(recKey&&DTREE_RECS[recKey]){
+    const r=DTREE_RECS[recKey];
+    recBox.style.display='block';
+    recBox.innerHTML=`<div class="dtree-rec">
+      <div class="dtree-rec-title">${r.icon} ${r.title}</div>
+      <div class="dtree-rec-body">${r.text}<br><span style="font-size:11px;color:var(--text3);margin-top:4px;display:block;">📐 ${r.extra}</span></div>
+    </div>`;
+  } else {
+    recBox.style.display='none';
+  }
+}
+
+
+function showToast(msg){
+  let t=document.getElementById('toast');
+  if(!t){t=document.createElement('div');t.id='toast';Object.assign(t.style,{position:'fixed',bottom:'24px',left:'50%',transform:'translateX(-50%)',background:'rgba(26,10,15,0.97)',color:'var(--acc2)',border:'1px solid rgba(240,192,96,0.4)',borderRadius:'20px',padding:'9px 18px',fontSize:'13px',fontWeight:'600',zIndex:'9999',boxShadow:'0 4px 20px rgba(0,0,0,0.5)',transition:'opacity .3s',opacity:'0',backdropFilter:'blur(10px)',whiteSpace:'nowrap'});document.body.appendChild(t);}
+  t.textContent=msg;t.style.opacity='1';
+  clearTimeout(toastT);toastT=setTimeout(()=>t.style.opacity='0',2800);
+}
+</script>
+
+
+<script>
+/* PaliaCalc PWA */
+(function(){
+if(!('serviceWorker' in navigator)) return;
+if(location.protocol!=='https:'&&location.hostname!=='localhost'&&location.hostname!=='127.0.0.1') return;
+var swUrl='sw.js';
+window.addEventListener('load',function(){navigator.serviceWorker.register(swUrl,{scope:'./'}).then(function(reg){reg.addEventListener('updatefound',function(){var nw=reg.installing;nw.addEventListener('statechange',function(){if(nw.state==='installed'&&navigator.serviceWorker.controller) showUpdateBanner();});});}).catch(function(e){console.info('[PaliaCalc] SW:',e.message);});var refreshing=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!refreshing){refreshing=true;window.location.reload();}});});
+})();
+function showUpdateBanner(){var b=document.createElement('div');b.id='update-banner';Object.assign(b.style,{position:'fixed',bottom:'0',left:'0',right:'0',background:'#1a3860',borderTop:'1px solid rgba(45,212,191,0.4)',padding:'12px 16px',display:'flex',alignItems:'center',justifyContent:'space-between',zIndex:'9999',fontFamily:'Inter,system-ui,sans-serif',fontSize:'13px',color:'#e4eefb',boxShadow:'0 -4px 20px rgba(0,0,0,0.4)'});b.innerHTML='<span>🔄 Nueva versión disponible</span><button onclick="applyUpdate()" style="background:#2dd4bf;color:#0c1e35;border:none;border-radius:6px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:12px;">Actualizar</button>';document.body.appendChild(b);}
+function applyUpdate(){if(navigator.serviceWorker&&navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({type:'SKIP_WAITING'});var b=document.getElementById('update-banner');if(b)b.remove();}
+var deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;var btn=document.getElementById('install-btn');if(btn&&!window.matchMedia('(display-mode: standalone)').matches) btn.style.display='flex';});
+function installApp(){if(!deferredPrompt) return;deferredPrompt.prompt();deferredPrompt.userChoice.then(function(c){if(c.outcome==='accepted') showToast('✅ PaliaCalc instalada');deferredPrompt=null;var btn=document.getElementById('install-btn');if(btn) btn.style.display='none';});}
+window.addEventListener('appinstalled',function(){showToast('✅ PaliaCalc instalada');deferredPrompt=null;});
+</script>
+</body>
+<script>
+function toggleTheme(){
+  var isLight=document.body.classList.toggle('light-mode');
+  document.getElementById('theme-btn').querySelector('.tt-icon').textContent=isLight?'🌙':'☀️';
+  try{localStorage.setItem('paliaTheme',isLight?'light':'dark');}catch(e){}
+}
+// Restaurar preferencia guardada
+(function(){
+  try{
+    var saved=localStorage.getItem('paliaTheme');
+    if(saved==='light'){
+      document.body.classList.add('light-mode');
+      document.addEventListener('DOMContentLoaded',function(){
+        var btn=document.getElementById('theme-btn');
+        if(btn) btn.querySelector('.tt-icon').textContent='🌙';
+      });
+    }
+  }catch(e){}
+})();
+</script>
+<script id="autotest">
+'use strict';
+/* ═══ AUTOTEST — verificación del motor, con semáforo ═══
+   T(nombre, ok, detalle, nivel): registra un caso. nivel 'aviso' = discrepancia conocida que no se corrige aquí (amarillo, no rojo).
+   Los casos «a mano» llevan escrito el cálculo; los de fuente, el documento y la página abiertos. Nada de esto modifica el estado de la app. */
+const AutoTest=(function(){
+  let R=[];
+  function T(nombre,ok,detalle,nivel){R.push({nombre:nombre,ok:!!ok,detalle:detalle||'',nivel:nivel||'error'});}
+  function G(grupo,fn){try{fn();}catch(e){T(grupo+' — excepción',false,String((e&&e.message)||e));}}
+  const near=(a,b,tol)=>Math.abs(a-b)<=(tol==null?1e-9:tol)*Math.max(1,Math.abs(b));
+  const D=id=>DRUGS.find(d=>d.id===id);
+  const item=(id,dose,sel)=>({drug:D(id),dose:dose,selConc:sel||0});
+  const mez=(inf,arr,x)=>Motor.calcMezcla(Object.assign({infusorId:inf,diluente:'SF',drugs:arr,durBomba:24},x||{}));
+  const has=(r,tipo,txt)=>r.alerts.some(a=>a.type===tipo&&a.msg.indexOf(txt)>=0);
+  const sinFlujo=r=>!r.alerts.some(a=>a.msg.indexOf('Caudal ')===0);
+
+  function casos(){
+    /* ── A. Mezcla: casos resueltos a mano ── */
+    G('A',()=>{
+      const r=mez('d24',[item('morfina',60)]);
+      T('A1 Morfina 60 mg/24 h en infusor 24 h → 6 ml',near(r.results[0].vol,6),'A mano: 60 mg × 24/24 = 60 mg en el infusor; concentración 10 mg/ml → 60/10 = 6 ml');
+      T('A2 Diluyente = 48 − 6 = 42 ml',near(r.volDil,42)&&near(r.totalVol,6),'A mano: volumen del infusor 48 ml − fármaco 6 ml = 42 ml');
+      T('A3 Ampollas morfina 10 mg/1 ml = 6',r.results[0].numAmps===6,'A mano: ceil(6 ml / 1 ml por ampolla) = 6');
+      const rc=mez('d24',[item('morfina',52)]);
+      T('A3b Ampollas morfina 52 mg: 5,2 ml → 6 ampollas (redondeo hacia arriba)',near(rc.results[0].vol,5.2)&&rc.results[0].numAmps===6,'A mano: 52/10 = 5,2 ml; ceil(5,2) = 6 (round daría 5)');
+      const r2=mez('d24',[item('morfina',60,1)]);
+      T('A4 Morfina 20 mg/ml (2 ml): 3 ml y 2 ampollas',near(r2.results[0].vol,3)&&r2.results[0].numAmps===2,'A mano: 60/20 = 3 ml; ceil(3/2) = 2 ampollas');
+      const r3=mez('d24',[item('midazolam',60)]);
+      T('A5 Midazolam 60 mg/24 h → 12 ml y 4 ampollas de 3 ml',near(r3.results[0].vol,12)&&r3.results[0].numAmps===4,'A mano: 60/5 mg/ml = 12 ml; ceil(12/3) = 4');
+      const r4=mez('d24',[item('morfina',60),item('midazolam',60)]);
+      T('A6 Morfina + midazolam: fármacos 18 ml, diluyente 30 ml',near(r4.totalVol,18)&&near(r4.volDil,30),'A mano: 6 + 12 = 18 ml; 48 − 18 = 30 ml');
+      const r5=mez('mckinley',[item('morfina',60)],{durBomba:48});
+      T('A7 Bomba 48 h: 120 mg → 12 ml; caudal 1 ml/h',near(r5.results[0].vol,12)&&near(r5.flujo,1)&&r5.infDur===48,'A mano: 60 mg × 48/24 = 120 mg; 120/10 = 12 ml; 48 ml / 48 h = 1 ml/h');
+      const r6=mez('mckinley',[item('morfina',60)],{durBomba:12});
+      T('A8 Bomba 12 h: 30 mg → 3 ml; caudal 4 ml/h (aviso ámbar)',near(r6.results[0].vol,3)&&near(r6.flujo,4)&&has(r6,'amber','Caudal 4.0'),'A mano: 60 × 12/24 = 30 mg; 30/10 = 3 ml; 48/12 = 4 ml/h > 3');
+      const k=mez('d24',[item('ketamina',100)]);
+      T('A9 Ketamina 100 mg/24 h con 50 mg/ml → 2 ml',near(k.results[0].vol,2),'A mano: 100 mg / 50 mg/ml = 2 ml');
+    });
+    /* ── B. Umbrales de caudal y duración ── */
+    G('B',()=>{
+      const c=(v,f)=>mez('custom',[item('morfina',60)],{customVol:v,customFlujo:f});
+      T('B1 Infusor 24 h (2 ml/h): sin aviso de caudal',sinFlujo(mez('d24',[item('morfina',60)])),'2 ml/h ≤ 3');
+      T('B2 Caudal exactamente 3 ml/h: sin aviso',sinFlujo(c(72,3)),'Umbral estricto: se avisa solo si > 3');
+      T('B3 Caudal 3,5 ml/h: ámbar',has(c(84,3.5),'amber','Caudal 3.5')&&!has(c(84,3.5),'red','Caudal'),'3 < 3,5 ≤ 7');
+      T('B4 Caudal exactamente 7 ml/h: ámbar, no rojo',has(c(168,7),'amber','Caudal 7.0')&&!has(c(168,7),'red','Caudal'),'Umbral estricto: rojo solo si > 7');
+      T('B5 Caudal 7,5 ml/h: rojo',has(c(180,7.5),'red','por encima de 7 ml/h'),'7,5 > 7');
+      T('B6 LV5 (5 ml/h): ámbar',has(mez('lv5',[item('morfina',60)]),'amber','Caudal 5.0'),'3 < 5 ≤ 7');
+      T('B7 LV10 (10 ml/h): rojo',has(mez('lv10',[item('morfina',60)]),'red','por encima de 7 ml/h'),'10 > 7');
+      T('B8 Duración 72 h exacta (custom 144 ml a 2 ml/h): sin aviso de 72 h',!has(c(144,2),'amber','72 h'),'Umbral estricto: se avisa solo si > 72 h');
+      T('B9 Duración 73 h (custom 146 ml a 2 ml/h): aviso',has(c(146,2),'amber','72 h'),'146/2 = 73 h > 72');
+      T('B10 LV2 (120 h): aviso de 72 h',has(mez('lv2',[item('morfina',60)]),'amber','72 h'),'120 h > 72');
+      T('B11 Easypump (120 h, larga duración): sin aviso de 72 h pero con aviso propio',!has(mez('easypump',[item('morfina',60)]),'amber','supera el máximo de 72 h')&&has(mez('easypump',[item('morfina',60)]),'amber','Easypump LT'),'Excepción longTerm');
+      T('B12 Haloperidol en infusor >24 h (LV5, 48 h): aviso de estabilidad',has(mez('lv5',[item('haloperidol',5)]),'amber','estabilidad limitada'),'48 h > 24 h con fármaco inestable');
+      T('B13 Haloperidol en infusor 24 h: sin aviso de estabilidad',!has(mez('d24',[item('haloperidol',5)]),'amber','estabilidad limitada'),'24 h no supera 24 h');
+      const e=mez('custom',[item('morfina',60)],{customVol:'',customFlujo:''});
+      T('B14 Infusor personalizado vacío: usa 100 ml y 2 ml/h → 50 h',near(e.volTotal,100)&&near(e.flujo,2)&&near(e.infDur,50),'Valores por defecto del código: 100 ml, 2 ml/h; 100/2 = 50 h');
+    });
+    /* ── C. Límites de dosis y alertas por fármaco ── */
+    G('C',()=>{
+      const m=(dose,id)=>mez('d24',[item(id||'morfina',dose)]);
+      T('C1 Morfina 301 (máx. 300): rojo',has(m(301),'red','supera máximo'),'301 > 300');
+      T('C2 Morfina 300: sin aviso de máximo',!has(m(300),'red','supera máximo'),'300 no supera 300');
+      T('C3 Morfina 19 (mín. 20): ámbar',has(m(19),'amber','inferior al mínimo'),'19 < 20');
+      T('C4 Morfina 20: sin aviso de mínimo',!has(m(20),'amber','inferior al mínimo'),'20 no es < 20');
+      const z=m(0);
+      T('C5 Dosis 0: excluida y en rojo',z.results.length===0&&has(z,'red','NO incluido'),'Dosis 0 no entra en el cálculo');
+      T('C6 Ketamina 301: texto de rango habitual',has(m(301,'ketamina'),'red','rango habitual'),'Alerta específica de ketamina');
+      T('C7 Fenobarbital: jeringa separada (rojo)',has(m(400,'fenobarbital'),'red','JERINGA SEPARADA'),'Texto de la app');
+      const p=m(1000,'paracetamol');
+      T('C8 Paracetamol no entra en el infusor',p.results.length===0&&has(p,'blue','Paracetamol'),'Frasco independiente');
+      const noSG5=DRUGS.filter(d=>!d.sg5Ok&&d.id!=='paracetamol');
+      T('C9 Fármacos con sg5Ok=false avisan en SG5% y no en SF',noSG5.every(d=>{
+        const a=Motor.calcMezcla({infusorId:'d24',diluente:'SG5',drugs:[{drug:d,dose:d.dInicial,selConc:0}],durBomba:24});
+        const b=Motor.calcMezcla({infusorId:'d24',diluente:'SF',drugs:[{drug:d,dose:d.dInicial,selConc:0}],durBomba:24});
+        return has(a,'amber','SG5%')&&!has(b,'amber','SG5%');}),'Recorre '+noSG5.length+' fármacos');
+    });
+    /* ── D. Compatibilidad ── */
+    G('D',()=>{
+      const cc=(a,b)=>checkCompat([D(a),D(b)]);
+      T('D1 Ketorolaco + morfina: rojo',cc('ketorolaco','morfina').some(x=>x.type==='red'),'Fila ketorolaco de la matriz = E');
+      T('D2 Morfina + buscapina: sin alerta',cc('morfina','buscapina').length===0,'Matriz: O');
+      T('D3 Levomepromazina + dexametasona: rojo',cc('levomepromazina','dexametasona').some(x=>x.type==='red'),'Matriz: E');
+      T('D4 Ketamina + levomepromazina: ámbar',cc('ketamina','levomepromazina').some(x=>x.type==='amber'),'Matriz: W');
+      T('D5 Fentanilo + midazolam: sin alerta (par publicado)',cc('fentanilo','midazolam').length===0,'PAIR_OK');
+      T('D6 Octreotida + morfina: sin datos (ámbar)',cc('octreotida','morfina').some(x=>x.type==='amber'&&x.msg.indexOf('Sin datos')>=0),'Fuera de matriz y de PAIR_OK');
+      T('D7 Dexketoprofeno + morfina: rojo',cc('dexketoprofeno','morfina').some(x=>x.type==='red'),'Regla específica');
+      T('D9 Fentanilo + butilescopolamina: sin alerta (par publicado)',cc('fentanilo','buscapina').length===0,'SEFH p. 32, ficha de fentanilo, compatibilidad: «Butilescopolamina»');
+      T('D10 Tramadol + buscapina sin alerta; octreotida + buscapina solo el aviso azul de octreótido',cc('tramadol','buscapina').length===0&&cc('octreotida','buscapina').every(x=>x.type==='blue'),'Mismos pares de PAIR_OK; el nombre debe ser el id del catálogo (buscapina)');
+      T('D11 Octreótido en mezcla: un aviso suave (azul), sin rojo ni ámbar',(()=>{const a=checkCompat([D('fentanilo'),D('buscapina'),D('octreotida')]);return a.length===1&&a[0].type==='blue'&&/anexo 9/.test(a[0].msg)&&/p\. 159/.test(a[0].msg)&&/p\. 43/.test(a[0].msg)&&/p\. 54/.test(a[0].msg);})(),'Anexo 9 GPC SNS p. 159 (mezcla triple; ref. 235, Arán 2019, no abierta); FarmaElx 2014 p. 43 y GPC Huesca 2021 p. 54 (PDF p. 55): no mezclar octreótido. FarmaElx no recoge la triple');
+      T('D8 Fenobarbital y ketorolaco: E con todos los demás',[8,9].every(i=>CM[i].every((c,j)=>j===i?c==='N':c==='E')),'Filas 8 y 9 de la matriz');
+    });
+    /* ── E. Conversor de opioides ── */
+    G('E',()=>{
+      const cv=(t,x)=>Motor.convertir(t,x);
+      const v=(r,i)=>r.rows[i].val;
+      const a=cv('morfina_oral',60);
+      T('E1 Morfina oral 60 → SC 30',near(v(a,1),30),'A mano: 60 / 2 (oral→SC 2:1; Asturias 2025 p. 17)');
+      T('E2 Morfina oral 60 → IV 20',near(v(a,2),20),'A mano: 60 / 3 = 20 (FACTOR_IV = 1/3 exacto)');
+      T('E3 Morfina oral 60 → fentanilo SC 300 µg',near(v(a,3),300),'A mano: SC 30 mg × 10 = 300 µg (SEFH p. 32: 100:1)');
+      T('E4 Morfina oral 60 → rescates 10 / 5 / 3,33',near(v(a,5),10)&&near(v(a,6),5)&&near(v(a,7),20/6),'A mano: 60/6 = 10; 30/6 = 5; 20/6 = 3,33');
+      T('E5 Morfina SC 30 → oral 60',near(cv('morfina_sc',30).me,60),'A mano: 30 × 2');
+      T('E6 Morfina IV 20 → oral 60',near(cv('morfina_iv',20).me,60),'A mano: 20 × 3');
+      T('E7 Oxicodona oral 30 → morfina oral 60',near(cv('oxicodona_oral',30).me,60),'A mano: 30 × 2 (factor de la app)');
+      T('E8 Parche fentanilo 25 µg/h → morfina oral 60',near(cv('fentanilo_tts',25).me,60),'A mano: 25 × 2,4 (factor de la app)');
+      T('E9 Tramadol oral 100 → morfina oral 10',near(cv('tramadol_oral',100).me,10),'A mano: 100 × 0,1');
+      T('E10 Hidromorfona oral 12 → 60; SC 6 → 60',near(cv('hidromorfona_oral',12).me,60)&&near(cv('hidromorfona_sc',6).me,60),'A mano: 12 × 5; 6 × 10');
+      const r=cv('oxicodona_oral',30);
+      T('E11 Rotación −25–30 % sobre morfina SC 30: 21,0–22,5 mg; fentanilo 210–225 µg',near(r.rot.mSC[0],21)&&near(r.rot.mSC[1],22.5)&&near(r.rot.fent[0],210)&&near(r.rot.fent[1],225),'A mano: SC 30 × 0,70 = 21; × 0,75 = 22,5; fentanilo 300 × 0,70 = 210; × 0,75 = 225');
+      T('E12 Metadona: sin conversión automática',CONV_FACTORS.metadona_oral.meta===true&&CONV_FACTORS.metadona_oral.factor===null,'Decisión de diseño (el ratio depende de la dosis previa)');
+    });
+    /* ── F. Sedación, rescates, globitos, ketamina por peso ── */
+    G('F',()=>{
+      const s=Motor.sedacion(5);
+      T('F1 Midazolam inducción 5 mg → 30 mg/24 h; 1,25 mg/h; rescate 5',near(s.mant,30)&&near(s.vel,1.25)&&near(s.rescate,5)&&s.aviso===null,'Asturias 2025 p. 12: «Dosis de inducción final × 6 en 24 horas». A mano: 5×6 = 30; 30/24 = 1,25; 30/6 = 5');
+      T('F2 Aviso de sedación: 30→ninguno; 156→ninguno; 165→ámbar; 240→ámbar; 246→máx.',Motor.sedacion(5).aviso===null&&Motor.sedacion(27.5).aviso==='amber'&&Motor.sedacion(40).aviso==='amber'&&Motor.sedacion(41).aviso==='max'&&Motor.sedacion(26).aviso===null,'Asturias 2025 p. 13: agitación paradójica «a partir de 160 mg»; «más de 240 mg» → levomepromazina. A mano: 26×6 = 156; 27,5×6 = 165; 40×6 = 240; 41×6 = 246');
+      const q=Motor.rescates(30);
+      T('F3 Rescates desde dosis SC 30: oral 10; SC 5; IV 3,33',near(q.oral,10)&&near(q.sc,5)&&near(q.iv,30*2/3/6),'A mano: 30/6×2 = 10; 30/6 = 5; 30×(2/3)/6 = 3,33');
+      const k=Motor.ketaminaKg(70),k2=Motor.ketaminaKg(65);
+      T('F4 Ketamina por peso: 70 kg → 70–175; 65 kg → 65–163',k.min==='70'&&k.max==='175'&&k2.min==='65'&&k2.max==='163','A mano: 1×70, 2,5×70 = 175; 2,5×65 = 162,5 → 163. LOROS 2018: «Start at 1 to 2.5mg/kg/24hours»');
+    });
+    G('F2',()=>{
+      const g=(f,h)=>Motor.globito(f,h);
+      const a=g(2,24);
+      T('F5 Globito 2 ml/h × 24 h: 48 ml; infusor 24 h; dura 24 h; sin aviso',near(a.volCarga,48)&&/^Infusor 24/.test(a.match.label)&&a.dur==='24'&&a.llenado===null,'A mano: 2×24 = 48 ml');
+      const b=g(5,48);
+      T('F6 5 ml/h × 48 h: 240 ml en LV5 lleno; sin aviso',near(b.volCarga,240)&&/LV5/.test(b.match.label)&&b.llenado===null&&b.dur==='48','A mano: 5×48 = 240 = nominal');
+      T('F7 LV5 con 120 ml (50 %): aviso Baxter',g(5,24).llenado==='baxter'&&g(5,24).pct==='50','A mano: 5×24 = 120 ml; 120/240 = 50 % < 90 %. Baxter Canadá: «Do not fill with less than the minimum fill volume»');
+      T('F8 LV2 con 216 ml (90 % exacto): sin aviso; con 215: aviso',g(2,108).llenado===null&&g(2,107.5).llenado==='baxter','A mano: 2×108 = 216 = mínimo rotulado (BC Cancer); 2×107,5 = 215 < 216');
+      T('F9 LV2 con 220 ml (91,7 %): sin aviso; 200 ml (83 %): aviso',g(2,110).llenado===null&&g(2,100).llenado==='baxter','A mano: 220/240 = 0,917; 200/240 = 0,833');
+      T('F10 Infusor 24 h con 24 ml (50 %): aviso genérico',g(2,12).llenado==='generico','A mano: 24/48 = 50 % < 60 %');
+      T('F11 Caudal 11 → rojo; 10 → ninguno; 0,9 → ámbar; 1 → ninguno',g(11,24).caudal==='red'&&g(10,24).caudal===null&&g(0.9,24).caudal==='amber'&&g(1,24).caudal===null,'Umbrales estrictos de la app: >10 y <1 ml/h');
+      T('F12 Volumen necesario mayor que la capacidad: excede',g(5,60).excede===true,'A mano: 5×60 = 300 > 240');
+    });
+    /* ── G. Propiedades que deben cumplirse siempre ── */
+    G('G',()=>{
+      const tipos=Object.keys(CONV_FACTORS).filter(t=>CONV_FACTORS[t].factor!=null);
+      T('G1 Ida y vuelta de factores: dosis → equivalente oral → dosis',tipos.every(t=>near(Motor.convertir(t,37.5).me/CONV_FACTORS[t].factor,37.5)),'Recorre '+tipos.length+' tipos: me/factor = dosis');
+      T('G2 Ida y vuelta TTS: µg/h → mg oral → µg/h',near(Motor.convertir('fentanilo_tts',37.5).me/2.4,37.5),'37,5 × 2,4 / 2,4');
+      const c=Motor.convertir('morfina_oral',48);
+      T('G3 Ida y vuelta oral → SC → oral (2:1)',near(c.rows[1].val*2,48),'48/2×2 = 48');
+      T('G4 Ida y vuelta oral → IV → oral (3:1) con tolerancia 0,1 %',near(c.rows[2].val*3,48,1e-3),'48 × (1/3) × 3 = 48');
+      T('G5 Rescate IV = 2/3 del rescate SC con tolerancia 0,1 %',near(Motor.rescates(30).iv,Motor.rescates(30).sc*2/3,1e-3),'30/6 × 2/3 = 3,333');
+      const ds=DRUGS.filter(d=>d.id!=='paracetamol');
+      T('G6 Monotonía: más dosis ⇒ más volumen y no menos ampollas',ds.every(d=>{let pv=-1,pa=-1;for(let k=1;k<=4;k++){const r=Motor.calcMezcla({infusorId:'d24',diluente:'SF',drugs:[{drug:d,dose:d.dInicial*k,selConc:0}],durBomba:24}).results[0];if(!(r.vol>pv)||r.numAmps<pa)return false;pv=r.vol;pa=r.numAmps;}return true;}),'Dosis ×1…×4 en '+ds.length+' fármacos');
+      T('G7 Proporcionalidad: vol(2·dosis) = 2·vol(dosis)',ds.every(d=>{const f=x=>Motor.calcMezcla({infusorId:'d24',diluente:'SF',drugs:[{drug:d,dose:x,selConc:0}],durBomba:24}).results[0].vol;return near(f(2*d.dInicial),2*f(d.dInicial),1e-12);}),'Lineal en la dosis');
+      const bomb=h=>mez('mckinley',[item('morfina',60)],{durBomba:h}).results[0].vol;
+      T('G8 Proporcionalidad con la duración: 12/24/48 h → 3/6/12 ml',near(bomb(12),3)&&near(bomb(24),6)&&near(bomb(48),12),'A mano: 60 mg × h/24 / 10');
+      const sum=mez('d24',[item('morfina',60),item('midazolam',60),item('haloperidol',5)]);
+      const ind=['morfina:60','midazolam:60','haloperidol:5'].map(s=>{const[x,y]=s.split(':');return mez('d24',[item(x,+y)]).totalVol;}).reduce((a,b)=>a+b,0);
+      T('G9 Aditividad: volumen de la mezcla = suma de volúmenes individuales',near(sum.totalVol,ind),'Sin interacción entre fármacos');
+      T('G10 Identidad: fármacos + diluyente = volumen del infusor',['d24','lv5','mckinley','easypump'].every(i=>{const r=mez(i,[item('morfina',60)]);return near(r.totalVol+r.volDil,r.volTotal);}),'Cuatro infusores');
+      T('G11 Dosis ≤0, NaN o indefinida: excluidas, nunca NaN en el volumen',[0,-5,NaN,undefined].every(x=>{const r=mez('d24',[item('morfina',x)]);return r.results.length===0&&r.totalVol===0&&has(r,'red','NO incluido');}),'Entradas inválidas');
+      T('G12 Dosis máxima de cada fármaco: volumen finito > 0 y ≥1 ampolla entera',ds.every(d=>{const r=Motor.calcMezcla({infusorId:'d24',diluente:'SF',drugs:[{drug:d,dose:d.dMax,selConc:0}],durBomba:24}).results[0];return isFinite(r.vol)&&r.vol>0&&(r.numAmps==null||(r.numAmps>=1&&Number.isInteger(r.numAmps)));}),'Sin NaN/Infinity en el límite superior');
+      T('G13 El motor no modifica el catálogo (custom)',(()=>{const b=JSON.stringify(INFUSORES);mez('custom',[item('morfina',60)],{customVol:80,customFlujo:4});return b===JSON.stringify(INFUSORES);})(),'calcMezcla trabaja con una copia');
+      const fx=INFUSORES.filter(i=>i.flujo&&i.id!=='custom');
+      T('G14 Catálogo: duración = volumen / caudal en los infusores de caudal fijo',fx.every(i=>near(i.vol/i.flujo,i.dur,1e-9)),'Recorre '+fx.length+' infusores (p. ej. 240/2 = 120)');
+      const bx=[['lv15',252,1.5],['lv2',240,2],['lv5',240,5],['lv10',240,10]];
+      T('G15 Catálogo Baxter = tabla del fabricante (volumen nominal y caudal)',bx.every(([id,v,f])=>{const i=INFUSORES.find(x=>x.id===id);return i&&i.vol===v&&i.flujo===f;}),'Baxter Canadá, Elastomerics Clinician Guide (nov. 2023), tabla de especificaciones: LV1.5 252 mL; LV2/LV5/LV10 240 mL');
+      T('G16 Globito: carga a duración nominal de cada Baxter = sin aviso y mismo modelo',bx.every(([id,v,f])=>{const g=Motor.globito(f,v/f);return g.llenado===null&&near(g.volCarga,v)&&g.match&&g.match.vol===v;}),'Lleno al 100 %');
+      T('G17 Globito: el volumen crece con las horas',[6,12,24,48].every((h,i,a)=>i===0||Motor.globito(2,h).volCarga>Motor.globito(2,a[i-1]).volCarga),'2 ml/h × h');
+      T('G18 Datos: conc > 0 y mín ≤ inicial ≤ máx en todos los fármacos',DRUGS.every(d=>d.conc>0&&d.dMin<=d.dInicial&&d.dInicial<=d.dMax),'Recorre '+DRUGS.length+' fármacos');
+      const pr=[];DRUGS.forEach(d=>(d.presentaciones||[]).forEach(p=>pr.push([d,p])));
+      T('G19 Presentaciones: mg por ampolla = conc × volumen de ampolla',pr.every(([d,p])=>near(p.conc*p.ampVol,p.mgPerAmp,1e-9)),'Recorre '+pr.length+' presentaciones');
+      const n=CM.length;
+      T('G20 Matriz de compatibilidad: cuadrada, simétrica, códigos válidos, diagonal N',n===CM_NAMES.length&&CM.every((f,i)=>f.length===n&&f.every((c,j)=>'OWEN'.indexOf(c)>=0&&c===CM[j][i]&&(i!==j||c==='N'))),n+'×'+n);
+      T('G22 Cada clave de PAIR_OK apunta a fármacos que existen en el catálogo',Object.keys(PAIR_OK).every(k=>k.split('|').every(id=>!!D(id))),'Claves no válidas: '+Object.keys(PAIR_OK).filter(k=>k.split('|').some(id=>!D(id))).join(', '));
+      T('G21 CM_ID_MAP apunta a filas existentes con el nombre del fármaco',Object.keys(CM_ID_MAP).every(id=>{const i=CM_ID_MAP[id];return i>=0&&i<n&&CM_NAMES[i].toLowerCase().slice(0,5)===id.slice(0,5);}),'Índices y nombres coherentes (CM_NAMES ↔ id del fármaco)');
+    });
+    /* ── H. Contraste con fuentes abiertas (valores de la app vs. documento) ── */
+    G('H',()=>{
+      T('H1 Midazolam: máximo 240 mg/24 h (Asturias 2025, p. 13)',D('midazolam').dMax===240,'«Si se necesitan más de 240 mg de midazolam diarios, asociar levomepromazina.»');
+      T('H2 Levomepromazina: máximo 300 mg/24 h (Asturias 2025, p. 13)',D('levomepromazina').dMax===300,'«…aproximadamente 100 mg diarios. Máximo 300 mg.»');
+      T('H3 Butilescopolamina: 20–40 mg/8 h = 60–120 mg/24 h (Asturias 2025, p. 17)',D('buscapina').dMin===60&&D('buscapina').dMax===120,'«20 mg – 40 mg c/ 8 horas. Dosis máxima: 120 mg/día.»');
+      T('H4 Presentaciones: midazolam 5 mg/ml, levomepromazina 25 mg/ml, buscapina 20 mg/ml, haloperidol 5 mg/ml, fentanilo 50 µg/ml, metoclopramida 5 mg/ml',D('midazolam').conc===5&&D('levomepromazina').conc===25&&D('buscapina').conc===20&&D('haloperidol').conc===5&&near(D('fentanilo').conc,0.05)&&D('metoclopramida').conc===5,'Asturias p. 12–13, 17; GPC SC p. 47–48, 52; SEFH p. 32 («Fentanest® amp 0,15 mg/3mL») y p. 41 («Primperan® amp 10 mg/2mL»)');
+      T('H5 Ketamina 50 mg/ml (CIMA Ketolar reg. 47034, FT 2 y 6.5: 500 mg por vial de 10 ml)',D('ketamina').conc===50&&/500 mg/.test(D('ketamina').ampola),'La guía SEFH p. 36 escribe «50 mg/10mL»; la ficha técnica confirma 50 mg/ml');
+      T('H6 Parche fentanilo: 25 µg/h → 60 mg oral (AEMPS Durogesic Matrix, 100:1, tabla 3)',near(CONV_FACTORS.fentanilo_tts.ttsConv(25),60),'A mano: 25 × 2,4 = 60. SEFH p. 32 (12,5 µg/h ↔ 60 mg) implica 4,8; no se usa');
+      T('H7 Morfina oral → parche, tabla 2 AEMPS (150:1): 60→12; 90→25; 134→25; 135→50; 1124→300',[[60,12],[90,25],[134,25],[135,50],[1124,300]].every(([m,u])=>Motor.morfinaAParche(m)===u)&&Motor.morfinaAParche(1125)===null,'Tabla 2: <90→12; 90–134→25; 135–224→50 … 1035–1124→300');
+      T('H8 Morfina oral → parche, tabla 3 AEMPS (100:1): 44→12; 45→25; 89→25; 90→50; 149→50; 150→75; 749→300',[[44,12],[45,25],[89,25],[90,50],[149,50],[150,75],[749,300]].every(([m,u])=>Motor.morfinaAParche3(m)===u)&&Motor.morfinaAParche3(750)===null,'Tabla 3: ≤44→12; 45–89→25; 90–149→50 … 690–749→300');
+      T('H9 Parche desde oxicodona oral 40 mg: tabla 1 ×1,5 = 60 mg → rotación 12 µg/h, estable 25 µg/h (no el factor 2 de la app)',(()=>{const r=Motor.parcheDesde('oxicodona_oral',40);return r.meq===60&&r.t2===12&&r.t3===25;})(),'A mano: 40 × 1,5 = 60; tabla 2 (<90) → 12; tabla 3 (45–89) → 25. Con 2 daría 80 mg: misma fila aquí, pero distinta en otras dosis');
+      T('H10 Rotaciones generales conservan los factores de la app (oxicodona oral 2; tramadol 0,1)',Motor.convertir('oxicodona_oral',10).me===20&&near(Motor.convertir('tramadol_oral',100).me,10),'A mano: 10×2 = 20; 100×0,1 = 10');
+      T('H11 Tabla 1 AEMPS, todos los factores a mano: 10 mg de cada uno → morfina oral',(()=>{const e={morfina_oral:10,morfina_sc:30,morfina_iv:30,oxicodona_oral:15,tramadol_oral:2.5,tramadol_iv:3,tapentadol_oral:4,hidromorfona_oral:40,hidromorfona_sc:200};return Object.keys(e).every(k=>near(Motor.parcheDesde(k,10).meq,e[k]))&&Object.keys(Motor.TABLA1_AEMPS).length===9;})(),'A mano: 10 × (1; 3; 3; 1,5; 0,25; 0,3; 0,4; 4; 20)');
+      T('H12 Tabla 2 completa: 13 filas, cada tramo por su valor inferior',(()=>{const lo=[[0,12],[90,25],[135,50],[225,75],[315,100],[405,125],[495,150],[585,175],[675,200],[765,225],[855,250],[945,275],[1035,300]];return lo.every(([m,u])=>Motor.morfinaAParche(m)===u);})(),'Tabla 2: <90→12; 90; 135; 225; 315; 405; 495; 585; 675; 765; 855; 945; 1035');
+      T('H13 Tabla 3 completa: 13 filas, cada tramo por su valor inferior',(()=>{const lo=[[0,12],[45,25],[90,50],[150,75],[210,100],[270,125],[330,150],[390,175],[450,200],[510,225],[570,250],[630,275],[690,300]];return lo.every(([m,u])=>Motor.morfinaAParche3(m)===u);})(),'Tabla 3: ≤44→12; 45; 90; 150; 210; 270; 330; 390; 450; 510; 570; 630; 690');
+    });
+  }
+
+  /* ── Mutantes: se estropea el motor a propósito y debe fallar algún test ── */
+  function setv(o,k,v){const old=o[k];o[k]=v;return()=>{o[k]=old;};}
+  function wrap(o,k,fn){const old=o[k];o[k]=function(){return fn(old.apply(this,arguments),arguments);};return()=>{o[k]=old;};}
+  const MUT=[
+    {id:'M01',tipo:'factor',desc:'morfina_sc: factor 2 → 3',ap:()=>setv(CONV_FACTORS.morfina_sc,'factor',3)},
+    {id:'M02',tipo:'factor',desc:'morfina_iv: factor 3 → 2',ap:()=>setv(CONV_FACTORS.morfina_iv,'factor',2)},
+    {id:'M03',tipo:'factor',desc:'oxicodona_oral: factor 2 → 1,5',ap:()=>setv(CONV_FACTORS.oxicodona_oral,'factor',1.5)},
+    {id:'M04',tipo:'factor',desc:'hidromorfona_oral: factor 5 → 4',ap:()=>setv(CONV_FACTORS.hidromorfona_oral,'factor',4)},
+    {id:'M05',tipo:'factor',desc:'parche fentanilo: ×2,4 → ×2,0',ap:()=>setv(CONV_FACTORS.fentanilo_tts,'ttsConv',d=>d*2.0)},
+    {id:'M06',tipo:'factor',desc:'fentanilo SC: morfina SC ×10 → ×100',ap:()=>wrap(Motor,'convertir',(r)=>{r.rows[3].val*=10;return r;})},
+    {id:'M07',tipo:'factor',desc:'sedación: infusión ×6 → ×5',ap:()=>wrap(Motor,'sedacion',(r,a)=>{const m=a[0]*5;return {mant:m,vel:m/24,rescate:m/6,aviso:r.aviso};})},
+    {id:'M08',tipo:'factor',desc:'sedación: rescate 1/6 → 1/5',ap:()=>wrap(Motor,'sedacion',(r)=>{r.rescate=r.mant/5;return r;})},
+    {id:'M09',tipo:'factor',desc:'rescate IV: ×2/3 → ×0,5',ap:()=>wrap(Motor,'rescates',(r,a)=>{r.iv=a[0]*0.5/6;return r;})},
+    {id:'M10',tipo:'factor',desc:'rotación: reducción 0,70 → 0,80',ap:()=>wrap(Motor,'convertir',(r)=>{r.rot.mSC[0]=r.me*0.5*0.8;r.rot.fent[0]=r.me*0.5*10*0.8;return r;})},
+    {id:'M11',tipo:'unidad',desc:'morfina: 10 mg/ml → 1 mg/ml',ap:()=>{const u=[setv(D('morfina'),'conc',1),setv(D('morfina').presentaciones[0],'conc',1)];return()=>u.forEach(f=>f());}},
+    {id:'M12',tipo:'unidad',desc:'midazolam: 5 mg/ml → 1 mg/ml',ap:()=>setv(D('midazolam'),'conc',1)},
+    {id:'M13',tipo:'unidad',desc:'fentanilo: 0,05 mg/ml → 50 (µg tratados como mg)',ap:()=>setv(D('fentanilo'),'conc',50)},
+    {id:'M14',tipo:'unidad',desc:'ketamina: 50 mg/ml → 5 mg/ml',ap:()=>setv(D('ketamina'),'conc',5)},
+    {id:'M15',tipo:'unidad',desc:'morfina 20 mg/ml: volumen de ampolla 2 → 1 ml',ap:()=>setv(D('morfina').presentaciones[1],'ampVol',1)},
+    {id:'M16',tipo:'redondeo',desc:'ampollas: ceil → floor',ap:()=>setv(Motor.R,'amp',Math.floor)},
+    {id:'M17',tipo:'redondeo',desc:'ampollas: ceil → round',ap:()=>setv(Motor.R,'amp',Math.round)},
+    {id:'M18',tipo:'redondeo',desc:'ketamina por peso: 0 decimales → 1',ap:()=>wrap(Motor,'ketaminaKg',(r,a)=>({min:(1*a[0]).toFixed(1),max:(2.5*a[0]).toFixed(1)}))},
+    {id:'M19',tipo:'umbral',desc:'caudal ámbar: 3 → 4 ml/h',ap:()=>setv(Motor.UMBRAL,'flujoAmber',4)},
+    {id:'M20',tipo:'umbral',desc:'caudal rojo: 7 → 8 ml/h',ap:()=>setv(Motor.UMBRAL,'flujoRojo',8)},
+    {id:'M21',tipo:'umbral',desc:'duración máxima: 72 → 96 h',ap:()=>setv(Motor.UMBRAL,'horasMax',96)},
+    {id:'M22',tipo:'umbral',desc:'llenado mínimo Baxter: 0,9 → 0,8',ap:()=>setv(Motor.UMBRAL,'llenadoBaxter',0.8)},
+    {id:'M23',tipo:'umbral',desc:'llenado mínimo Baxter: 0,9 → 0,95',ap:()=>setv(Motor.UMBRAL,'llenadoBaxter',0.95)},
+    {id:'M24',tipo:'umbral',desc:'llenado mínimo genérico: 0,6 → 0,5',ap:()=>setv(Motor.UMBRAL,'llenadoGenerico',0.5)},
+    {id:'M25',tipo:'umbral',desc:'caudal globito máximo: 10 → 12',ap:()=>setv(Motor.UMBRAL,'caudalMax',12)},
+    {id:'M26',tipo:'umbral',desc:'caudal globito mínimo: 1 → 0,5',ap:()=>setv(Motor.UMBRAL,'caudalMin',0.5)},
+    {id:'M27',tipo:'umbral',desc:'sedación ámbar: 160 → 200 mg',ap:()=>setv(Motor.UMBRAL,'sedAmber',200)},
+    {id:'M28',tipo:'umbral',desc:'sedación máximo: 240 → 300 mg',ap:()=>setv(Motor.UMBRAL,'sedMax',300)},
+    {id:'M29',tipo:'catálogo',desc:'infusor 24 h: 48 → 50 ml',ap:()=>setv(INFUSORES.find(i=>i.id==='d24'),'vol',50)},
+    {id:'M30',tipo:'catálogo',desc:'LV5: 240 → 100 ml',ap:()=>setv(INFUSORES.find(i=>i.id==='lv5'),'vol',100)},
+    {id:'M31',tipo:'catálogo',desc:'LV2: 2 → 2,5 ml/h',ap:()=>setv(INFUSORES.find(i=>i.id==='lv2'),'flujo',2.5)},
+    {id:'M32',tipo:'catálogo',desc:'LV5: duración 48 → 24 h',ap:()=>setv(INFUSORES.find(i=>i.id==='lv5'),'dur',24)},
+    {id:'M33',tipo:'dato',desc:'midazolam: máximo 240 → 300',ap:()=>setv(D('midazolam'),'dMax',300)},
+    {id:'M34',tipo:'dato',desc:'matriz: fenobarbital + morfina E → O',ap:()=>setv(CM[8],0,'O')},
+    {id:'M35',tipo:'dato',desc:'matriz: midazolam + dexametasona E → O',ap:()=>setv(CM[1],5,'O')},
+    {id:'M37',tipo:'dato',desc:'PAIR_OK: clave fentanilo|buscapina eliminada',ap:()=>{const old=PAIR_OK['fentanilo|buscapina'];delete PAIR_OK['fentanilo|buscapina'];return()=>{PAIR_OK['fentanilo|buscapina']=old;};}},
+    {id:'M38',tipo:'dato',desc:'tabla 1: oxicodona oral 1,5 → 2',ap:()=>{const o=Motor.TABLA1_AEMPS['oxicodona_oral'];Motor.TABLA1_AEMPS['oxicodona_oral']=2;return()=>{Motor.TABLA1_AEMPS['oxicodona_oral']=o;};}},
+    {id:'M39',tipo:'dato',desc:'tabla 1: tramadol oral 0,25 → 0,1',ap:()=>{const o=Motor.TABLA1_AEMPS['tramadol_oral'];Motor.TABLA1_AEMPS['tramadol_oral']=0.1;return()=>{Motor.TABLA1_AEMPS['tramadol_oral']=o;};}},
+    {id:'M40',tipo:'dato',desc:'tabla 1: tapentadol 0,4 → 0,33',ap:()=>{const o=Motor.TABLA1_AEMPS['tapentadol_oral'];Motor.TABLA1_AEMPS['tapentadol_oral']=0.33;return()=>{Motor.TABLA1_AEMPS['tapentadol_oral']=o;};}},
+    {id:'M41',tipo:'dato',desc:'tabla 1: hidromorfona oral 4 → 5',ap:()=>{const o=Motor.TABLA1_AEMPS['hidromorfona_oral'];Motor.TABLA1_AEMPS['hidromorfona_oral']=5;return()=>{Motor.TABLA1_AEMPS['hidromorfona_oral']=o;};}},
+    {id:'M42',tipo:'dato',desc:'tabla 1: morfina SC 3 → 2',ap:()=>{const o=Motor.TABLA1_AEMPS['morfina_sc'];Motor.TABLA1_AEMPS['morfina_sc']=2;return()=>{Motor.TABLA1_AEMPS['morfina_sc']=o;};}},
+    {id:'M43',tipo:'dato',desc:'tabla 1: tramadol IV 0,3 → 0,15',ap:()=>{const o=Motor.TABLA1_AEMPS['tramadol_iv'];Motor.TABLA1_AEMPS['tramadol_iv']=0.15;return()=>{Motor.TABLA1_AEMPS['tramadol_iv']=o;};}},
+    {id:'M44',tipo:'dato',desc:'tabla 1: hidromorfona SC 20 → 10',ap:()=>{const o=Motor.TABLA1_AEMPS['hidromorfona_sc'];Motor.TABLA1_AEMPS['hidromorfona_sc']=10;return()=>{Motor.TABLA1_AEMPS['hidromorfona_sc']=o;};}},
+    {id:'M45',tipo:'dato',desc:'tabla 3: fila 90–149 → 25 µg/h (array)',ap:()=>{const r=Motor.TTS_T3[2],o=r[1];r[1]=25;return()=>{r[1]=o;};}},
+    {id:'M46',tipo:'dato',desc:'tabla 2: fila 135–224 → 25 µg/h (array)',ap:()=>{const r=Motor.TTS_T2[2],o=r[1];r[1]=25;return()=>{r[1]=o;};}},
+    {id:'M47',tipo:'dato',desc:'tabla 3: límite 150 → 160 (array)',ap:()=>{const r=Motor.TTS_T3[2],o=r[0];r[0]=160;return()=>{r[0]=o;};}},
+    {id:'M36',tipo:'dato',desc:'par fentanilo|midazolam eliminado de PAIR_OK',ap:()=>{const old=PAIR_OK['fentanilo|midazolam'];delete PAIR_OK['fentanilo|midazolam'];return()=>{PAIR_OK['fentanilo|midazolam']=old;};}},
+  ];
+
+  function correr(){R=[];casos();return R.slice();}
+  function mutantes(base){
+    const falla0=new Set(base.filter(r=>!r.ok).map(r=>r.nombre));
+    return MUT.map(m=>{
+      let undo;try{undo=m.ap();}catch(e){return {id:m.id,tipo:m.tipo,desc:m.desc,detectado:false,por:['no se pudo aplicar: '+e.message]};}
+      let res;try{res=correr();}finally{undo();}
+      const nuevos=res.filter(r=>!r.ok&&!falla0.has(r.nombre)).map(r=>r.nombre.split(' ')[0]);
+      return {id:m.id,tipo:m.tipo,desc:m.desc,detectado:nuevos.length>0,por:nuevos.slice(0,4)};
+    });
+  }
+
+  /* ── Tabla de referencia: solo lo abierto en esta sesión; el resto, «sin contrastar» ── */
+  const REF=[
+    ['Midazolam SC: inducción 5 mg (5–10 mg si BZD previa)','Guía de Sedación Paliativa en Asturias 2025','p. 12','«Bolo de inducción inicial: 5 mg. Si tomaba previamente benzodiacepinas: 5 – 10 mg.»','contrastado'],
+    ['Midazolam: infusión = dosis de inducción final × 6 / 24 h','Asturias 2025','p. 12','«Dosis de inducción final × 6 en 24 horas.»','contrastado'],
+    ['Rescate = 1/6 de la dosis total diaria','Asturias 2025 p. 12; GPC ACIS p. 5; OMC-SECPAL 2021 p. 25','p. 12 / 5 / 25','«Ajustar la dosis de rescate a 1/6 de la nueva dosis total.» · «(equivalente a 1/6 de la dosis total diaria)» · «Las dosis extra de rescate serán de aproximadamente 1/6 de la dosis total diaria»','contrastado'],
+    ['Midazolam: >240 mg/día → asociar levomepromazina; ≥160 mg, agitación paradójica','Asturias 2025','p. 13','«Si se necesitan más de 240 mg de midazolam diarios, asociar levomepromazina.» · «(a partir de 160 mg)»','contrastado'],
+    ['Levomepromazina: inducción × 3, ≈100 mg/día, máx. 300 mg','Asturias 2025','p. 13','«Dosis de inducción final × 3 en 24 horas, siendo habitualmente esta dosis de aproximadamente 100 mg diarios. Máximo 300 mg.»','contrastado'],
+    ['Butilescopolamina: 20–40 mg/8 h, máx. 120 mg/día','Asturias 2025','p. 17','«20 mg – 40 mg c/ 8 horas. Dosis máxima: 120 mg/día.»','contrastado'],
+    ['Morfina oral→SC 2:1; oral→IV 3:1','Asturias 2025 p. 17; GPC SC p. 44; SEFH p. 29','p. 17 / 44 / 29','«Oral→ Subcutánea → 2:1 / Oral→ Intravenosa → 3:1» · SEFH: «Equivalencia oral: SC 2:1 o 3:1 (30mg morfina oral = 10‐15mg morfina SC)»','contrastado'],
+    ['Fentanilo SC: morfina SC (mg) × 10 = µg','Guía SC en cuidados paliativos (SEFH), ficha de fentanilo','p. 32','«Equivalencia morfina subcutánea a fentanilo subcutáneo: 100:1 (1000mcg) morfina subcutánea/IV=10mcg fentanilo subcutáneo/IV)»','contrastado'],
+    ['Parche de fentanilo → morfina oral: 2,4 mg por µg/h (100:1); ≈60 mg a 25 µg/h es el valor central del rango 45–89 mg (criterio de la app)','AEMPS/CIMA, Durogesic Matrix reg. 61959, FT 4.2, tabla 3','FT 4.2','Tabla 3 (100:1, terapia estable): 45–89 mg/día → 25 µg/h (rango; ≈60 mg es el valor central, criterio de la app, no lo dice la tabla). SEFH p. 32 (12,5 µg/h ↔ 60 mg, implica 4,8) no se usa','contrastado'],
+    ['Morfina oral → parche de fentanilo (tabla 2, 150:1)','AEMPS/CIMA, Durogesic Matrix reg. 61959, FT 4.2, tabla 2','FT 4.2','«<90 → 12 µg/h; 90-134 → 25; 135-224 → 50; … 1035-1124 → 300»','contrastado'],
+    ['Opioide previo → morfina oral para calcular el parche (oxicodona 1,5; tramadol 0,25/0,3; tapentadol 0,4; hidromorfona 4/20; morfina parenteral 3)','AEMPS/CIMA, Durogesic Matrix reg. 61959, FT 4.2, tabla 1','FT 4.2','«mg/día del opioide previo x factor = dosis equianalgésica de morfina oral cada 24 horas». Solo se usa hacia el parche, seguido de tabla 2 o 3; el SC de morfina y la hidromorfona SC se tratan como «parenteral»','contrastado'],
+    ['Factores de rotaciones generales (oxicodona oral 2; tramadol 0,1/0,15; tapentadol 0,33; hidromorfona 5/10)','—','—','No son los de la tabla 1 de Durogesic, que sirve solo hacia el parche. Sin fuente española localizada en lo abierto','sin contrastar'],
+    ['Caudal SC ≤3 ml/h (hasta 5–7 según autores)','GPC ACIS p. 4; GPC Vía subcutánea p. 21','p. 4 / 21','ACIS: «se recomienda no superar [lo]s 3 ml/h (mediante infusores). Algunos autores amplían este margen a los 5-7cc/h.» · GPC SC: «velocidad de administración no supere los 3 ml/h, aunque… hasta 7 ml/h»','contrastado'],
+    ['Baxter: volumen mínimo de llenado = 90 % del nominal (LV2/LV5/LV10: 216 de 240 ml)','BC Cancer Pharmacy, «Pharmacy FAQ: Infusor Selection» (pregunta 2 y tabla)','sin nº de página','«Minimum Volume 216 mL. Defined as the minimum fill volume (90% of the nominal volume) recommended to allow 5 mL/hour flow rate»','contrastado'],
+    ['Baxter: llenar por debajo del mínimo acelera la infusión','Baxter Canada, Elastomerics Clinician Guide (nov. 2023), apdo. 5','p. 4 (según el propio documento)','«Filling under the minimum fill volume will result in a faster infusion rate and decreased delivery time. Do not fill with less than the minimum fill volume.»','contrastado'],
+    ['Catálogo Baxter: LV1.5 252 ml · LV2/LV5/LV10 240 ml; 1,5/2/5/10 ml/h','Baxter Canada, Elastomerics Clinician Guide, tabla de especificaciones','sin nº de página','Tabla: LV 1.5 «252 mL + 3 mL»; LV 2, LV 5, LV 10 «240 mL + 3 mL»; mínimos 227 / 216 mL','contrastado'],
+    ['Ketamina SC continua: 1–2,5 mg/kg/24 h; habitual 100–300 mg/24 h; subir 50–100 mg/día','LOROS, Palliative Care Prescribing: ketamine (2018)','sin nº de página (web)','«Start at 1 to 2.5mg/kg/24hours. Typically 100 to 300mg over 24 hours. If necessary increase by 50-100mg daily.»','contrastado'],
+    ['Ketamina SC: intervalo de infusión 0,125–0,3 mg/kg/h (≈3–7 mg/kg/24 h); bajo especialista; IV = SC','SEFH/FarmaElx, ficha de ketamina; Farm Hosp 2015;39(2), tabla 1','p. 36 (SEFH); tabla 1, sin nº de página comprobado (Farm Hosp)','«Dosis: 0.125-0.3mg/kg/h» · «Administrar bajo supervisión de un especialista» · «Dosis IV = dosis subcutánea»','contrastado'],
+    ['Ketamina: presentación 50 mg/ml (vial 10 ml = 500 mg)','CIMA, Ketolar reg. 47034, FT 2 y 6.5; prospecto 6','FT 2, 6.5','«Cada ml de KETOLAR contiene 57,67 mg de ketamina hidrocloruro, equivalentes a 50 mg de ketamina» · «Cada vial, que contiene 10 ml de solución, contiene 500 mg de ketamina». SEFH p. 36 «50 mg/10mL» se considera forma abreviada','contrastado'],
+    ['Presentaciones: midazolam, levomepromazina, buscapina, haloperidol, fentanilo, metoclopramida','Asturias p. 12–13, 17; GPC SC p. 47–48, 52; SEFH p. 32, 41','varias','«15 mg/3 ml» · «Sinogan ® 25 mg amp. 1 ml» · «Buscapina ® 20 mg amp. 1 ml» · «Haloperidol EFG amp. 5mg/1ml» · «Fentanest® amp 0,15 mg/3mL» · «Primperan® amp 10 mg/2mL»','contrastado'],
+    ['Oxicodona oral = 2 × morfina oral (factor 2)','—','—','SEFH p. 32 solo da oxicodona SC 30 mg ↔ morfina SC 30 mg','sin contrastar'],
+    ['Tramadol oral 0,1 · SC/IV 0,15; tapentadol 0,33; hidromorfona oral 5 / SC 10; parche de buprenorfina 1,7','—','—','No localizado en los documentos abiertos','sin contrastar'],
+    ['Metadona: razones 4:1 / 8:1 / 12:1 (tabla informativa, sin cálculo)','—','—','SEFH p. 40 da metadona:fentanilo 4:1 (rango 1,6–16:1), no esta tabla','sin contrastar'],
+    ['Rotación de opioides: reducción de 25–30 %','—','—','No reabierto en esta sesión','sin contrastar'],
+    ['Máximo de 72 h de estabilidad de la mezcla','—','—','Criterio de la propia app; no localizado en los documentos abiertos','sin contrastar'],
+    ['Easypump LT: 2,25 ml/h, 270 ml, 120 h','—','—','Ficha del fabricante no abierta','sin contrastar'],
+    ['Aviso de globito: >10 ml/h y <1 ml/h; rescate IV ×0,66','—','—','Criterios de la app; sin fuente localizada','sin contrastar'],
+    ['Matriz de compatibilidad (CM) y PAIR_OK','—','—','No reabiertas en esta sesión','sin contrastar'],
+    ['Dosis mín./máx. de los demás fármacos (morfina, haloperidol, dexametasona, etc.)','—','—','No contrastadas fila a fila','sin contrastar'],
+  ];
+
+  function resumen(res,mut){
+    const err=res.filter(r=>!r.ok&&r.nivel==='error').length,av=res.filter(r=>!r.ok&&r.nivel==='aviso').length;
+    const sup=mut.filter(m=>!m.detectado).length;
+    const estado=err>0?'rojo':(av>0||sup>0)?'amarillo':'verde';
+    return {estado,total:res.length,ok:res.filter(r=>r.ok).length,err,av,mutTotal:mut.length,mutDet:mut.length-sup,sup};
+  }
+  function todo(){const base=correr();const mut=mutantes(base);R=base;const s=resumen(base,mut);return {res:base,mut,ref:REF,s};}
+  return {T,correr,mutantes,todo,REF,MUT};
+})();
+
+/* ═══ Semáforo visible + panel ═══ */
+(function(){
+  function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+  function pintar(out){
+    const s=out.s,ic={verde:'🟢',amarillo:'🟡',rojo:'🔴'}[s.estado];
+    const pill=document.getElementById('at-pill');
+    pill.textContent=ic+' Autotest '+s.ok+'/'+s.total+' · mutantes '+s.mutDet+'/'+s.mutTotal;
+    pill.dataset.estado=s.estado;
+    pill.style.borderColor=s.estado==='verde'?'var(--green)':s.estado==='amarillo'?'var(--amber)':'var(--red)';
+    const f=out.res.filter(r=>!r.ok);
+    let h='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><strong style="font-size:15px;">'+ic+' Autotest del motor</strong><button id="at-close" style="background:none;border:1px solid var(--border2);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;">Cerrar</button></div>';
+    h+='<div style="font-size:12px;line-height:1.6;color:var(--text2);margin-bottom:10px;">'+s.ok+' de '+s.total+' casos correctos · '+s.err+' errores · '+s.av+' avisos (discrepancias conocidas no corregidas) · mutantes detectados '+s.mutDet+' de '+s.mutTotal+'.</div>';
+    if(f.length){h+='<div class="section-label">Casos que no cumplen</div>';f.forEach(r=>{h+='<div style="border-left:3px solid '+(r.nivel==='aviso'?'var(--amber)':'var(--red)')+';padding:4px 8px;margin:4px 0;font-size:12px;"><strong>'+esc(r.nombre)+'</strong><br><span style="color:var(--text2);">'+esc(r.detalle)+'</span></div>';});}
+    h+='<details style="margin-top:10px;"><summary style="cursor:pointer;font-weight:600;">Todos los casos ('+s.total+')</summary>';
+    out.res.forEach(r=>{h+='<div style="font-size:11.5px;padding:3px 0;border-bottom:1px solid var(--border);">'+(r.ok?'✅':(r.nivel==='aviso'?'🟡':'❌'))+' <strong>'+esc(r.nombre)+'</strong><br><span style="color:var(--text3);">'+esc(r.detalle)+'</span></div>';});
+    h+='</details><details style="margin-top:10px;"><summary style="cursor:pointer;font-weight:600;">Mutantes ('+s.mutDet+'/'+s.mutTotal+' detectados)</summary>';
+    out.mut.forEach(m=>{h+='<div style="font-size:11.5px;padding:3px 0;border-bottom:1px solid var(--border);">'+(m.detectado?'✅':'⚠️')+' '+esc(m.id)+' · '+esc(m.tipo)+' · '+esc(m.desc)+'<br><span style="color:var(--text3);">'+(m.detectado?'detectado por: '+esc(m.por.join(', ')):'NO detectado por ningún test')+'</span></div>';});
+    h+='</details><details style="margin-top:10px;"><summary style="cursor:pointer;font-weight:600;">Valores de referencia y fuentes ('+out.ref.length+')</summary><div style="font-size:11px;color:var(--text3);margin:4px 0;">Solo se cita lo abierto durante la verificación. «sin contrastar» = no localizado en un documento abierto.</div>';
+    out.ref.forEach(x=>{const c=x[4]==='contrastado'?'var(--green)':x[4]==='discrepancia'?'var(--red)':'var(--amber)';h+='<div style="font-size:11.5px;padding:5px 0;border-bottom:1px solid var(--border);"><span style="color:'+c+';font-weight:700;">['+esc(x[4])+']</span> <strong>'+esc(x[0])+'</strong><br><span style="color:var(--text2);">'+esc(x[1])+(x[2]&&x[2]!=='—'?' · '+esc(x[2]):'')+'</span><br><span style="color:var(--text3);">'+esc(x[3])+'</span></div>';});
+    h+='</details>';
+    const p=document.getElementById('at-panel');p.innerHTML=h;
+    document.getElementById('at-close').onclick=()=>{p.style.display='none';};
+  }
+  function iniciar(){
+    const pill=document.createElement('button');pill.id='at-pill';pill.type='button';
+    pill.style.cssText='position:fixed;left:8px;bottom:8px;z-index:9990;background:var(--card);color:var(--text);border:1.5px solid var(--border2);border-radius:20px;padding:5px 11px;font-size:11px;cursor:pointer;font-family:inherit;box-shadow:0 2px 8px rgba(0,0,0,.35);';
+    pill.textContent='⏳ Autotest…';
+    const panel=document.createElement('div');panel.id='at-panel';
+    panel.style.cssText='display:none;position:fixed;inset:0;z-index:9995;overflow:auto;background:var(--bg);color:var(--text);padding:16px;max-width:760px;margin:0 auto;';
+    pill.onclick=()=>{panel.style.display=panel.style.display==='none'?'block':'none';};
+    document.body.appendChild(pill);document.body.appendChild(panel);
+    try{const out=AutoTest.todo();window.__autotest=out;pintar(out);}
+    catch(e){pill.textContent='🔴 Autotest: fallo al ejecutarse';pill.dataset.estado='rojo';panel.innerHTML='<pre>'+esc(e&&e.stack||e)+'</pre>';window.__autotest={error:String(e)};}
+  }
+  if(document.readyState==='complete')setTimeout(iniciar,50);else window.addEventListener('load',()=>setTimeout(iniciar,50));
+})();
+</script>
+
+</body>
+</html>
