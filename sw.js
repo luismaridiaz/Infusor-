@@ -3,7 +3,7 @@
    Estrategia: Cache-First con actualización en background
 ═══════════════════════════════════════════════════════ */
 
-const CACHE_NAME = 'paliacalc-v3.8';
+const CACHE_NAME = 'paliacalc-v3.9';
 const CACHE_STATIC = 'paliacalc-static-v2.1';
 
 // Recursos a cachear en instalación
